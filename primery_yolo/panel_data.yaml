@@ -1,0 +1,7 @@
+path: ../dataset/New folder (5)/dataset_1/output
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: panel

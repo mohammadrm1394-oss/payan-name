@@ -1,0 +1,7 @@
+ultralytics
+PyYAML
+opencv-python
+numpy
+matplotlib
+Pillow
+tqdm
