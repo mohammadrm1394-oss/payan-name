@@ -1,0 +1,94 @@
+{
+  "key": {
+    "protocol_sha256": "6cda9340b8a996fbb29104f0977e15865e83b590f4e40862d8c47a07f8d20c7a",
+    "dataset": "2",
+    "outer": 2,
+    "role": "inner",
+    "seed": 2026,
+    "lr": 0.001,
+    "epochs": 30,
+    "fit_id_sha256": "c9ef6613d3ab754ae0e0f48e285a0d0cfd8ceec0ac20abd63ff1e7e94e7b93cf",
+    "held_id_sha256": "611a711ed6523f8a6d9b8095933510ad702530bcc6eae50ced62728a8c73752a",
+    "selection_sha256": null
+  },
+  "inner_metrics": {
+    "15": {
+      "accuracy": 0.7258333333333333,
+      "balanced_accuracy": 0.5352850877192983,
+      "macro_f1": 0.5440363230501181,
+      "confusion": [
+        [
+          501,
+          14,
+          2,
+          83
+        ],
+        [
+          13,
+          103,
+          0,
+          74
+        ],
+        [
+          7,
+          7,
+          2,
+          14
+        ],
+        [
+          65,
+          49,
+          1,
+          265
+        ]
+      ]
+    },
+    "30": {
+      "accuracy": 0.6866666666666666,
+      "balanced_accuracy": 0.6907675438596492,
+      "macro_f1": 0.5684131442255108,
+      "confusion": [
+        [
+          511,
+          4,
+          72,
+          13
+        ],
+        [
+          21,
+          145,
+          9,
+          15
+        ],
+        [
+          3,
+          1,
+          23,
+          3
+        ],
+        [
+          91,
+          111,
+          33,
+          145
+        ]
+      ]
+    }
+  },
+  "fit_counts": {
+    "Healthy": 1800,
+    "CellFamily": 570,
+    "HotSpotFamily": 90,
+    "OtherAnomaly": 1140
+  },
+  "weights": {
+    "Healthy": 0.47027045488357544,
+    "CellFamily": 0.8356925249099731,
+    "HotSpotFamily": 2.1031134128570557,
+    "OtherAnomaly": 0.5909238457679749
+  },
+  "elapsed_seconds": 11.195181300001423,
+  "files": {
+    "loss.csv": "6c8367b23a7a2b40c91799077ad05a6e258d70f083f4bd013abc987c02798310"
+  }
+}

@@ -1,0 +1,85 @@
+﻿dataset,code,workload,rating,evidence
+0,A,PV panel detection,LOW,Cropped panels lack full-scene panel boxes
+0,B,ROI extraction,LOW,"Pre-cut ROI inputs, not ROI localization ground truth"
+0,C,Binary healthy/faulty classification,HIGH,Named healthy panel and nine fault-category labels
+0,D,Binary hotspot/non-hotspot classification,MEDIUM,hot cell can be a narrow image-level target; other classes are not proven cold
+0,E,Multi-class fault classification,HIGH,Ten explicit image classes with original split
+0,F,Hotspot localization,LOW,No pixel or box location for the hot cell
+0,G,Pixel-level thermal analysis,LOW,"Relative imagery possible, but RGB rendering and resampling limit numerical analysis"
+0,H,Temperature-based anomaly detection,UNKNOWN,No validated temperature calibration or radiometry
+0,I,Temporal consistency analysis,LOW,Capture keys and timing clues exist; no repeated-module tracks
+0,J,Lightweight CNN training,HIGH,Thousands of module crops and small inputs
+0,K,Cross-dataset generalization evaluation,MEDIUM,Class crosswalk and site/representation independence required
+0,L,Raspberry Pi 4 deployment research,HIGH,Small crops for edge classification; target timing requires Pi
+1,A,PV panel detection,NOT APPLICABLE,Dataset 1 not available
+1,B,ROI extraction,NOT APPLICABLE,Dataset 1 not available
+1,C,Binary healthy/faulty classification,NOT APPLICABLE,Dataset 1 not available
+1,D,Binary hotspot/non-hotspot classification,NOT APPLICABLE,Dataset 1 not available
+1,E,Multi-class fault classification,NOT APPLICABLE,Dataset 1 not available
+1,F,Hotspot localization,NOT APPLICABLE,Dataset 1 not available
+1,G,Pixel-level thermal analysis,NOT APPLICABLE,Dataset 1 not available
+1,H,Temperature-based anomaly detection,NOT APPLICABLE,Dataset 1 not available
+1,I,Temporal consistency analysis,NOT APPLICABLE,Dataset 1 not available
+1,J,Lightweight CNN training,NOT APPLICABLE,Dataset 1 not available
+1,K,Cross-dataset generalization evaluation,NOT APPLICABLE,Dataset 1 not available
+1,L,Raspberry Pi 4 deployment research,NOT APPLICABLE,Dataset 1 not available
+2,A,PV panel detection,LOW,"Only module crops, no scene boxes"
+2,B,ROI extraction,LOW,"Input ROI exists, but no ROI extraction ground truth"
+2,C,Binary healthy/faulty classification,HIGH,Explicit No-Anomaly and anomaly categories
+2,D,Binary hotspot/non-hotspot classification,HIGH,Two explicit hotspot classes with imbalance; define negatives carefully
+2,E,Multi-class fault classification,HIGH,Twelve categorical labels
+2,F,Hotspot localization,LOW,No hotspot geometry
+2,G,Pixel-level thermal analysis,LOW,24x40 grayscale intensity only
+2,H,Temperature-based anomaly detection,UNKNOWN,No calibration or radiometric payload confirmed
+2,I,Temporal consistency analysis,LOW,No verified ordered observations or grouping metadata
+2,J,Lightweight CNN training,HIGH,"20,000 compact labeled examples"
+2,K,Cross-dataset generalization evaluation,MEDIUM,Useful crop-domain contrast after taxonomy harmonization
+2,L,Raspberry Pi 4 deployment research,HIGH,Compact classifier inputs; evaluate preprocessing and latency on target
+3,A,PV panel detection,MEDIUM,Full aerial scenes; add panel boxes
+3,B,ROI extraction,MEDIUM,Scene panels and acquisition groups; add reference ROIs
+3,C,Binary healthy/faulty classification,LOW,No locally recoverable per-image fault labels
+3,D,Binary hotspot/non-hotspot classification,LOW,No hotspot-specific ground truth
+3,E,Multi-class fault classification,LOW,Related paper classes do not provide labels for the local files
+3,F,Hotspot localization,LOW,Requires new hotspot geometry
+3,G,Pixel-level thermal analysis,MEDIUM,FLIR payload signatures in exploratory scenes; verify extraction and physics
+3,H,Temperature-based anomaly detection,UNKNOWN,Calibration and weather alignment not validated
+3,I,Temporal consistency analysis,HIGH,Seven dated groups and ordered filenames; repeat panel identity still needed
+3,J,Lightweight CNN training,MEDIUM,Scenes useful after task-specific labels are added
+3,K,Cross-dataset generalization evaluation,MEDIUM,Distinct capture dates/sites are useful if provenance and independence are established
+3,L,Raspberry Pi 4 deployment research,MEDIUM,Scene-level stress samples; add ground truth for accuracy measurement
+4,A,PV panel detection,LOW,"Module-scale experimental views, no panel boxes"
+4,B,ROI extraction,LOW,Paired crops but no ROI ground truth
+4,C,Binary healthy/faulty classification,LOW,Electrical metrics and capture conditions do not define health class
+4,D,Binary hotspot/non-hotspot classification,LOW,No hotspot labels
+4,E,Multi-class fault classification,LOW,Condition folders are not fault classes
+4,F,Hotspot localization,LOW,No hotspot geometry
+4,G,Pixel-level thermal analysis,MEDIUM,FLIR payload signatures in sampled IR; EL is a distinct modality
+4,H,Temperature-based anomaly detection,UNKNOWN,No validated temperature conversion pipeline
+4,I,Temporal consistency analysis,LOW,Condition pairs share module IDs; no time series established
+4,J,Lightweight CNN training,LOW,Only 11 module IDs and no task labels
+4,K,Cross-dataset generalization evaluation,LOW,Small paired collection; IR and EL cannot be pooled as independent domain tests
+4,L,Raspberry Pi 4 deployment research,LOW,Exploratory bench inputs; no independent performance protocol
+5,A,PV panel detection,HIGH,Scene-level panel polygons and matching YOLO panel boxes
+5,B,ROI extraction,HIGH,Panel corners allow panel ROI and rectification evaluation
+5,C,Binary healthy/faulty classification,MEDIUM,Generic module flag exists in original JSON; definition/validation unknown
+5,D,Binary hotspot/non-hotspot classification,LOW,Generic defect flag cannot establish hotspot classes
+5,E,Multi-class fault classification,LOW,No local fault taxonomy
+5,F,Hotspot localization,LOW,Panel coordinates are not hotspot coordinates
+5,G,Pixel-level thermal analysis,MEDIUM,FLIR signatures seen in inspected imagery; extraction needs validation
+5,H,Temperature-based anomaly detection,UNKNOWN,No verified calibrated conversion
+5,I,Temporal consistency analysis,MEDIUM,Numbered aerial frames/timestamp names provide clues; no panel track IDs
+5,J,Lightweight CNN training,MEDIUM,"Useful for lightweight panel detector, not supervised hotspot classifier without labeling"
+5,K,Cross-dataset generalization evaluation,MEDIUM,Separate subsets can test shift after provenance and overlap checks
+5,L,Raspberry Pi 4 deployment research,HIGH,Relevant full-scene input and panel targets; re-evaluate with independent groups
+6,A,PV panel detection,HIGH,PV polygons in eligible training files can supply derived bounding boxes
+6,B,ROI extraction,HIGH,Panel polygon vertices are direct ROI targets
+6,C,Binary healthy/faulty classification,LOW,PV class has no health label
+6,D,Binary hotspot/non-hotspot classification,LOW,No hotspot class in schema
+6,E,Multi-class fault classification,LOW,One PV detection class only
+6,F,Hotspot localization,LOW,No hotspot-specific geometry
+6,G,Pixel-level thermal analysis,LOW,Stretched display JPEGs and intensity augmentations
+6,H,Temperature-based anomaly detection,UNKNOWN,No calibrated radiometry in extracted exports
+6,I,Temporal consistency analysis,LOW,"Timestamp-like source keys, no verified panel tracks or contiguous acquisition series"
+6,J,Lightweight CNN training,MEDIUM,Useful for lightweight panel models; count independent sources rather than derivatives
+6,K,Cross-dataset generalization evaluation,MEDIUM,Potential scene-domain contrast after grouping both export versions by source
+6,L,Raspberry Pi 4 deployment research,MEDIUM,Useful additional benchmark for panel detection with transformation control

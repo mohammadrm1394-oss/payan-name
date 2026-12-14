@@ -1,0 +1,90 @@
+﻿dataset,split,representation,original_label_or_condition,count,unit,notes
+0,g_test,PVF_10_112x112,electrical,108,image files,Directory labels only; class prefixes vary across splits.
+0,g_test,PVF_10_112x112,healthy,151,image files,Directory labels only; class prefixes vary across splits.
+0,g_test,PVF_10_112x112,surface,121,image files,Directory labels only; class prefixes vary across splits.
+0,g_test,PVF_10_112x112,thermal,174,image files,Directory labels only; class prefixes vary across splits.
+0,test,PVF_10_110x60,01substring open circuit,59,image files,Directory labels only; class prefixes vary across splits.
+0,test,PVF_10_110x60,02short circuit panel,42,image files,Directory labels only; class prefixes vary across splits.
+0,test,PVF_10_110x60,03string short circuit,7,image files,Directory labels only; class prefixes vary across splits.
+0,test,PVF_10_110x60,04Debris cover,41,image files,Directory labels only; class prefixes vary across splits.
+0,test,PVF_10_110x60,05shadow,30,image files,Directory labels only; class prefixes vary across splits.
+0,test,PVF_10_110x60,06bottom dirt,37,image files,Directory labels only; class prefixes vary across splits.
+0,test,PVF_10_110x60,07break,13,image files,Directory labels only; class prefixes vary across splits.
+0,test,PVF_10_110x60,08junction box heat,80,image files,Directory labels only; class prefixes vary across splits.
+0,test,PVF_10_110x60,09hot cell,94,image files,Directory labels only; class prefixes vary across splits.
+0,test,PVF_10_110x60,10healthy panel,151,image files,Directory labels only; class prefixes vary across splits.
+0,test,PVF_10_112x112,01substring open circuit,59,image files,Directory labels only; class prefixes vary across splits.
+0,test,PVF_10_112x112,02short circuit panel,42,image files,Directory labels only; class prefixes vary across splits.
+0,test,PVF_10_112x112,03string short circuit,7,image files,Directory labels only; class prefixes vary across splits.
+0,test,PVF_10_112x112,04Debris cover,41,image files,Directory labels only; class prefixes vary across splits.
+0,test,PVF_10_112x112,05shadow,30,image files,Directory labels only; class prefixes vary across splits.
+0,test,PVF_10_112x112,06bottom dirt,37,image files,Directory labels only; class prefixes vary across splits.
+0,test,PVF_10_112x112,07break,13,image files,Directory labels only; class prefixes vary across splits.
+0,test,PVF_10_112x112,08junction box heat,80,image files,Directory labels only; class prefixes vary across splits.
+0,test,PVF_10_112x112,09hot cell,94,image files,Directory labels only; class prefixes vary across splits.
+0,test,PVF_10_112x112,10healthy panel,151,image files,Directory labels only; class prefixes vary across splits.
+0,test,PVF_10_Ori,01substring open circuit,59,image files,Directory labels only; class prefixes vary across splits.
+0,test,PVF_10_Ori,02short circuit panel,42,image files,Directory labels only; class prefixes vary across splits.
+0,test,PVF_10_Ori,03string short circuit,7,image files,Directory labels only; class prefixes vary across splits.
+0,test,PVF_10_Ori,04Debris cover,41,image files,Directory labels only; class prefixes vary across splits.
+0,test,PVF_10_Ori,05shadow,30,image files,Directory labels only; class prefixes vary across splits.
+0,test,PVF_10_Ori,06bottom dirt,37,image files,Directory labels only; class prefixes vary across splits.
+0,test,PVF_10_Ori,07break,13,image files,Directory labels only; class prefixes vary across splits.
+0,test,PVF_10_Ori,08junction box heat,80,image files,Directory labels only; class prefixes vary across splits.
+0,test,PVF_10_Ori,09hot cell,94,image files,Directory labels only; class prefixes vary across splits.
+0,test,PVF_10_Ori,10healthy panel,151,image files,Directory labels only; class prefixes vary across splits.
+0,train,PVF_10_110x60,01bottom dirt,340,image files,Directory labels only; class prefixes vary across splits.
+0,train,PVF_10_110x60,02break,118,image files,Directory labels only; class prefixes vary across splits.
+0,train,PVF_10_110x60,03Debris cover,369,image files,Directory labels only; class prefixes vary across splits.
+0,train,PVF_10_110x60,04junction box heat,720,image files,Directory labels only; class prefixes vary across splits.
+0,train,PVF_10_110x60,05hot cell,852,image files,Directory labels only; class prefixes vary across splits.
+0,train,PVF_10_110x60,06shadow,273,image files,Directory labels only; class prefixes vary across splits.
+0,train,PVF_10_110x60,07short circuit panel,385,image files,Directory labels only; class prefixes vary across splits.
+0,train,PVF_10_110x60,08string short circuit,64,image files,Directory labels only; class prefixes vary across splits.
+0,train,PVF_10_110x60,09substring open circuit,536,image files,Directory labels only; class prefixes vary across splits.
+0,train,PVF_10_110x60,10healthy panel,1368,image files,Directory labels only; class prefixes vary across splits.
+0,train,PVF_10_112x112,01bottom dirt,340,image files,Directory labels only; class prefixes vary across splits.
+0,train,PVF_10_112x112,02break,118,image files,Directory labels only; class prefixes vary across splits.
+0,train,PVF_10_112x112,03Debris cover,369,image files,Directory labels only; class prefixes vary across splits.
+0,train,PVF_10_112x112,04junction box heat,720,image files,Directory labels only; class prefixes vary across splits.
+0,train,PVF_10_112x112,05hot cell,852,image files,Directory labels only; class prefixes vary across splits.
+0,train,PVF_10_112x112,06shadow,273,image files,Directory labels only; class prefixes vary across splits.
+0,train,PVF_10_112x112,07short circuit panel,385,image files,Directory labels only; class prefixes vary across splits.
+0,train,PVF_10_112x112,08string short circuit,64,image files,Directory labels only; class prefixes vary across splits.
+0,train,PVF_10_112x112,09substring open circuit,536,image files,Directory labels only; class prefixes vary across splits.
+0,train,PVF_10_112x112,10healthy panel,1368,image files,Directory labels only; class prefixes vary across splits.
+0,train,PVF_10_112x112,ref_images,21,image files,Directory labels only; class prefixes vary across splits.
+0,train,PVF_10_Ori,01bottom dirt,340,image files,Directory labels only; class prefixes vary across splits.
+0,train,PVF_10_Ori,02break,118,image files,Directory labels only; class prefixes vary across splits.
+0,train,PVF_10_Ori,03Debris cover,369,image files,Directory labels only; class prefixes vary across splits.
+0,train,PVF_10_Ori,04junction box heat,720,image files,Directory labels only; class prefixes vary across splits.
+0,train,PVF_10_Ori,05hot cell,852,image files,Directory labels only; class prefixes vary across splits.
+0,train,PVF_10_Ori,06shadow,273,image files,Directory labels only; class prefixes vary across splits.
+0,train,PVF_10_Ori,07short circuit panel,385,image files,Directory labels only; class prefixes vary across splits.
+0,train,PVF_10_Ori,08string short circuit,64,image files,Directory labels only; class prefixes vary across splits.
+0,train,PVF_10_Ori,09substring open circuit,536,image files,Directory labels only; class prefixes vary across splits.
+0,train,PVF_10_Ori,10healthy panel,1368,image files,Directory labels only; class prefixes vary across splits.
+1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,fault classes,Unspecified or not available; modality is not a fault label.
+2,unsplit,module_metadata.json,Cell,1877,metadata records,Publisher class strings from local metadata.
+2,unsplit,module_metadata.json,Cell-Multi,1288,metadata records,Publisher class strings from local metadata.
+2,unsplit,module_metadata.json,Cracking,940,metadata records,Publisher class strings from local metadata.
+2,unsplit,module_metadata.json,Diode,1499,metadata records,Publisher class strings from local metadata.
+2,unsplit,module_metadata.json,Diode-Multi,175,metadata records,Publisher class strings from local metadata.
+2,unsplit,module_metadata.json,Hot-Spot,249,metadata records,Publisher class strings from local metadata.
+2,unsplit,module_metadata.json,Hot-Spot-Multi,246,metadata records,Publisher class strings from local metadata.
+2,unsplit,module_metadata.json,No-Anomaly,10000,metadata records,Publisher class strings from local metadata.
+2,unsplit,module_metadata.json,Offline-Module,827,metadata records,Publisher class strings from local metadata.
+2,unsplit,module_metadata.json,Shadowing,1056,metadata records,Publisher class strings from local metadata.
+2,unsplit,module_metadata.json,Soiling,204,metadata records,Publisher class strings from local metadata.
+2,unsplit,module_metadata.json,Vegetation,1639,metadata records,Publisher class strings from local metadata.
+3,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,fault classes,Unspecified or not available; modality is not a fault label.
+4,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,fault classes,Unspecified or not available; modality is not a fault label.
+4,unsplit,experiments.csv,Eletroluminescence,11,modality/condition record,Not a fault class
+4,unsplit,experiments.csv,Open_circuited,11,modality/condition record,Not a fault class
+4,unsplit,experiments.csv,Short_circuited,11,modality/condition record,Not a fault class
+5,dataset_1/train,JSON,defected_module=false,2856,instances,Permitted scope only; no held-out annotation content read.
+5,dataset_1/train,JSON,defected_module=true,19,instances,Permitted scope only; no held-out annotation content read.
+5,dataset_1/train,YOLO TXT,0,2875,instances,Permitted scope only; no held-out annotation content read.
+5,dataset_2/exploratory/unsplit,JSON,defected_module=false,577,instances,Permitted scope only; no held-out annotation content read.
+5,dataset_2/exploratory/unsplit,JSON,defected_module=true,23,instances,Permitted scope only; no held-out annotation content read.
+6,train/eligible,YOLO TXT,PV (0): polygon,1922,instances,Permitted scope only; no held-out annotation content read.

@@ -1,0 +1,33 @@
+{
+  "key": {
+    "protocol_sha256": "6cda9340b8a996fbb29104f0977e15865e83b590f4e40862d8c47a07f8d20c7a",
+    "dataset": "2",
+    "outer": 1,
+    "role": "S",
+    "seed": 42,
+    "lr": 0.0003,
+    "epochs": 30,
+    "fit_id_sha256": "01bc5043f855a003a28965af2a4ee9ca437ae902a972a479a158de8c0c841cbf",
+    "held_id_sha256": "fb43a45d67b0f775d3cc8b234047b80f0c79947368153882762111cb3fc84e77",
+    "selection_sha256": "6f0bbb17877ed2f47f0f6f80630ac3abe53c0ad7e5b2a6aecaf69c81ffc68552"
+  },
+  "inner_metrics": {},
+  "fit_counts": {
+    "Healthy": 2400,
+    "CellFamily": 759,
+    "HotSpotFamily": 119,
+    "OtherAnomaly": 1522
+  },
+  "weights": {
+    "Healthy": 0.4692170023918152,
+    "CellFamily": 0.8343695998191833,
+    "HotSpotFamily": 2.1072006225585938,
+    "OtherAnomaly": 0.5892125964164734
+  },
+  "elapsed_seconds": 15.94771050000054,
+  "files": {
+    "loss.csv": "75c34953d2e5b1f284267cf35c995f0c24b21675f5f9143f67d4a5e935780ba1",
+    "oof.csv": "5f1d6d5829c0ac018a38f128544b4bda841d4dac48deef382bb99c2bfa9a12a9",
+    "final_state.pt": "ab647e85271ca8538ebd757c200aba9971a0e205582df0582ecef4386995a418"
+  }
+}
