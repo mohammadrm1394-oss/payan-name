@@ -1,0 +1,551 @@
+dataset,outer_fold,inner_fold,layout,role,original_label,n
+0,1,2,inner_selection,fit,Debris cover,221
+0,1,2,inner_selection,fit,bottom dirt,204
+0,1,2,inner_selection,fit,break,70
+0,1,2,inner_selection,fit,healthy panel,821
+0,1,2,inner_selection,fit,hot cell,512
+0,1,2,inner_selection,fit,junction box heat,432
+0,1,2,inner_selection,fit,shadow,164
+0,1,2,inner_selection,fit,short circuit panel,231
+0,1,2,inner_selection,fit,string short circuit,38
+0,1,2,inner_selection,fit,substring open circuit,322
+0,1,2,inner_selection,outer,Debris cover,74
+0,1,2,inner_selection,outer,bottom dirt,68
+0,1,2,inner_selection,outer,break,24
+0,1,2,inner_selection,outer,healthy panel,273
+0,1,2,inner_selection,outer,hot cell,170
+0,1,2,inner_selection,outer,junction box heat,144
+0,1,2,inner_selection,outer,shadow,55
+0,1,2,inner_selection,outer,short circuit panel,77
+0,1,2,inner_selection,outer,string short circuit,13
+0,1,2,inner_selection,outer,substring open circuit,107
+0,1,2,inner_selection,inner,Debris cover,74
+0,1,2,inner_selection,inner,bottom dirt,68
+0,1,2,inner_selection,inner,break,24
+0,1,2,inner_selection,inner,healthy panel,274
+0,1,2,inner_selection,inner,hot cell,170
+0,1,2,inner_selection,inner,junction box heat,144
+0,1,2,inner_selection,inner,shadow,54
+0,1,2,inner_selection,inner,short circuit panel,77
+0,1,2,inner_selection,inner,string short circuit,13
+0,1,2,inner_selection,inner,substring open circuit,107
+0,1,,outer_refit,fit,Debris cover,295
+0,1,,outer_refit,fit,bottom dirt,272
+0,1,,outer_refit,fit,break,94
+0,1,,outer_refit,fit,healthy panel,1095
+0,1,,outer_refit,fit,hot cell,682
+0,1,,outer_refit,fit,junction box heat,576
+0,1,,outer_refit,fit,shadow,218
+0,1,,outer_refit,fit,short circuit panel,308
+0,1,,outer_refit,fit,string short circuit,51
+0,1,,outer_refit,fit,substring open circuit,429
+0,1,,outer_refit,outer,Debris cover,74
+0,1,,outer_refit,outer,bottom dirt,68
+0,1,,outer_refit,outer,break,24
+0,1,,outer_refit,outer,healthy panel,273
+0,1,,outer_refit,outer,hot cell,170
+0,1,,outer_refit,outer,junction box heat,144
+0,1,,outer_refit,outer,shadow,55
+0,1,,outer_refit,outer,short circuit panel,77
+0,1,,outer_refit,outer,string short circuit,13
+0,1,,outer_refit,outer,substring open circuit,107
+0,2,3,inner_selection,fit,Debris cover,221
+0,2,3,inner_selection,fit,bottom dirt,204
+0,2,3,inner_selection,fit,break,70
+0,2,3,inner_selection,fit,healthy panel,821
+0,2,3,inner_selection,fit,hot cell,512
+0,2,3,inner_selection,fit,junction box heat,432
+0,2,3,inner_selection,fit,shadow,164
+0,2,3,inner_selection,fit,short circuit panel,231
+0,2,3,inner_selection,fit,string short circuit,38
+0,2,3,inner_selection,fit,substring open circuit,322
+0,2,3,inner_selection,outer,Debris cover,74
+0,2,3,inner_selection,outer,bottom dirt,68
+0,2,3,inner_selection,outer,break,24
+0,2,3,inner_selection,outer,healthy panel,274
+0,2,3,inner_selection,outer,hot cell,170
+0,2,3,inner_selection,outer,junction box heat,144
+0,2,3,inner_selection,outer,shadow,54
+0,2,3,inner_selection,outer,short circuit panel,77
+0,2,3,inner_selection,outer,string short circuit,13
+0,2,3,inner_selection,outer,substring open circuit,107
+0,2,3,inner_selection,inner,Debris cover,74
+0,2,3,inner_selection,inner,bottom dirt,68
+0,2,3,inner_selection,inner,break,24
+0,2,3,inner_selection,inner,healthy panel,273
+0,2,3,inner_selection,inner,hot cell,170
+0,2,3,inner_selection,inner,junction box heat,144
+0,2,3,inner_selection,inner,shadow,55
+0,2,3,inner_selection,inner,short circuit panel,77
+0,2,3,inner_selection,inner,string short circuit,13
+0,2,3,inner_selection,inner,substring open circuit,107
+0,2,,outer_refit,fit,Debris cover,295
+0,2,,outer_refit,fit,bottom dirt,272
+0,2,,outer_refit,fit,break,94
+0,2,,outer_refit,fit,healthy panel,1094
+0,2,,outer_refit,fit,hot cell,682
+0,2,,outer_refit,fit,junction box heat,576
+0,2,,outer_refit,fit,shadow,219
+0,2,,outer_refit,fit,short circuit panel,308
+0,2,,outer_refit,fit,string short circuit,51
+0,2,,outer_refit,fit,substring open circuit,429
+0,2,,outer_refit,outer,Debris cover,74
+0,2,,outer_refit,outer,bottom dirt,68
+0,2,,outer_refit,outer,break,24
+0,2,,outer_refit,outer,healthy panel,274
+0,2,,outer_refit,outer,hot cell,170
+0,2,,outer_refit,outer,junction box heat,144
+0,2,,outer_refit,outer,shadow,54
+0,2,,outer_refit,outer,short circuit panel,77
+0,2,,outer_refit,outer,string short circuit,13
+0,2,,outer_refit,outer,substring open circuit,107
+0,3,4,inner_selection,fit,Debris cover,222
+0,3,4,inner_selection,fit,bottom dirt,204
+0,3,4,inner_selection,fit,break,71
+0,3,4,inner_selection,fit,healthy panel,821
+0,3,4,inner_selection,fit,hot cell,511
+0,3,4,inner_selection,fit,junction box heat,432
+0,3,4,inner_selection,fit,shadow,163
+0,3,4,inner_selection,fit,short circuit panel,231
+0,3,4,inner_selection,fit,string short circuit,38
+0,3,4,inner_selection,fit,substring open circuit,322
+0,3,4,inner_selection,outer,Debris cover,74
+0,3,4,inner_selection,outer,bottom dirt,68
+0,3,4,inner_selection,outer,break,24
+0,3,4,inner_selection,outer,healthy panel,273
+0,3,4,inner_selection,outer,hot cell,170
+0,3,4,inner_selection,outer,junction box heat,144
+0,3,4,inner_selection,outer,shadow,55
+0,3,4,inner_selection,outer,short circuit panel,77
+0,3,4,inner_selection,outer,string short circuit,13
+0,3,4,inner_selection,outer,substring open circuit,107
+0,3,4,inner_selection,inner,Debris cover,73
+0,3,4,inner_selection,inner,bottom dirt,68
+0,3,4,inner_selection,inner,break,23
+0,3,4,inner_selection,inner,healthy panel,274
+0,3,4,inner_selection,inner,hot cell,171
+0,3,4,inner_selection,inner,junction box heat,144
+0,3,4,inner_selection,inner,shadow,55
+0,3,4,inner_selection,inner,short circuit panel,77
+0,3,4,inner_selection,inner,string short circuit,13
+0,3,4,inner_selection,inner,substring open circuit,107
+0,3,,outer_refit,fit,Debris cover,295
+0,3,,outer_refit,fit,bottom dirt,272
+0,3,,outer_refit,fit,break,94
+0,3,,outer_refit,fit,healthy panel,1095
+0,3,,outer_refit,fit,hot cell,682
+0,3,,outer_refit,fit,junction box heat,576
+0,3,,outer_refit,fit,shadow,218
+0,3,,outer_refit,fit,short circuit panel,308
+0,3,,outer_refit,fit,string short circuit,51
+0,3,,outer_refit,fit,substring open circuit,429
+0,3,,outer_refit,outer,Debris cover,74
+0,3,,outer_refit,outer,bottom dirt,68
+0,3,,outer_refit,outer,break,24
+0,3,,outer_refit,outer,healthy panel,273
+0,3,,outer_refit,outer,hot cell,170
+0,3,,outer_refit,outer,junction box heat,144
+0,3,,outer_refit,outer,shadow,55
+0,3,,outer_refit,outer,short circuit panel,77
+0,3,,outer_refit,outer,string short circuit,13
+0,3,,outer_refit,outer,substring open circuit,107
+0,4,5,inner_selection,fit,Debris cover,222
+0,4,5,inner_selection,fit,bottom dirt,204
+0,4,5,inner_selection,fit,break,72
+0,4,5,inner_selection,fit,healthy panel,820
+0,4,5,inner_selection,fit,hot cell,510
+0,4,5,inner_selection,fit,junction box heat,432
+0,4,5,inner_selection,fit,shadow,164
+0,4,5,inner_selection,fit,short circuit panel,231
+0,4,5,inner_selection,fit,string short circuit,39
+0,4,5,inner_selection,fit,substring open circuit,321
+0,4,5,inner_selection,outer,Debris cover,73
+0,4,5,inner_selection,outer,bottom dirt,68
+0,4,5,inner_selection,outer,break,23
+0,4,5,inner_selection,outer,healthy panel,274
+0,4,5,inner_selection,outer,hot cell,171
+0,4,5,inner_selection,outer,junction box heat,144
+0,4,5,inner_selection,outer,shadow,55
+0,4,5,inner_selection,outer,short circuit panel,77
+0,4,5,inner_selection,outer,string short circuit,13
+0,4,5,inner_selection,outer,substring open circuit,107
+0,4,5,inner_selection,inner,Debris cover,74
+0,4,5,inner_selection,inner,bottom dirt,68
+0,4,5,inner_selection,inner,break,23
+0,4,5,inner_selection,inner,healthy panel,274
+0,4,5,inner_selection,inner,hot cell,171
+0,4,5,inner_selection,inner,junction box heat,144
+0,4,5,inner_selection,inner,shadow,54
+0,4,5,inner_selection,inner,short circuit panel,77
+0,4,5,inner_selection,inner,string short circuit,12
+0,4,5,inner_selection,inner,substring open circuit,108
+0,4,,outer_refit,fit,Debris cover,296
+0,4,,outer_refit,fit,bottom dirt,272
+0,4,,outer_refit,fit,break,95
+0,4,,outer_refit,fit,healthy panel,1094
+0,4,,outer_refit,fit,hot cell,681
+0,4,,outer_refit,fit,junction box heat,576
+0,4,,outer_refit,fit,shadow,218
+0,4,,outer_refit,fit,short circuit panel,308
+0,4,,outer_refit,fit,string short circuit,51
+0,4,,outer_refit,fit,substring open circuit,429
+0,4,,outer_refit,outer,Debris cover,73
+0,4,,outer_refit,outer,bottom dirt,68
+0,4,,outer_refit,outer,break,23
+0,4,,outer_refit,outer,healthy panel,274
+0,4,,outer_refit,outer,hot cell,171
+0,4,,outer_refit,outer,junction box heat,144
+0,4,,outer_refit,outer,shadow,55
+0,4,,outer_refit,outer,short circuit panel,77
+0,4,,outer_refit,outer,string short circuit,13
+0,4,,outer_refit,outer,substring open circuit,107
+0,5,1,inner_selection,fit,Debris cover,221
+0,5,1,inner_selection,fit,bottom dirt,204
+0,5,1,inner_selection,fit,break,71
+0,5,1,inner_selection,fit,healthy panel,821
+0,5,1,inner_selection,fit,hot cell,511
+0,5,1,inner_selection,fit,junction box heat,432
+0,5,1,inner_selection,fit,shadow,164
+0,5,1,inner_selection,fit,short circuit panel,231
+0,5,1,inner_selection,fit,string short circuit,39
+0,5,1,inner_selection,fit,substring open circuit,321
+0,5,1,inner_selection,outer,Debris cover,74
+0,5,1,inner_selection,outer,bottom dirt,68
+0,5,1,inner_selection,outer,break,23
+0,5,1,inner_selection,outer,healthy panel,274
+0,5,1,inner_selection,outer,hot cell,171
+0,5,1,inner_selection,outer,junction box heat,144
+0,5,1,inner_selection,outer,shadow,54
+0,5,1,inner_selection,outer,short circuit panel,77
+0,5,1,inner_selection,outer,string short circuit,12
+0,5,1,inner_selection,outer,substring open circuit,108
+0,5,1,inner_selection,inner,Debris cover,74
+0,5,1,inner_selection,inner,bottom dirt,68
+0,5,1,inner_selection,inner,break,24
+0,5,1,inner_selection,inner,healthy panel,273
+0,5,1,inner_selection,inner,hot cell,170
+0,5,1,inner_selection,inner,junction box heat,144
+0,5,1,inner_selection,inner,shadow,55
+0,5,1,inner_selection,inner,short circuit panel,77
+0,5,1,inner_selection,inner,string short circuit,13
+0,5,1,inner_selection,inner,substring open circuit,107
+0,5,,outer_refit,fit,Debris cover,295
+0,5,,outer_refit,fit,bottom dirt,272
+0,5,,outer_refit,fit,break,95
+0,5,,outer_refit,fit,healthy panel,1094
+0,5,,outer_refit,fit,hot cell,681
+0,5,,outer_refit,fit,junction box heat,576
+0,5,,outer_refit,fit,shadow,219
+0,5,,outer_refit,fit,short circuit panel,308
+0,5,,outer_refit,fit,string short circuit,52
+0,5,,outer_refit,fit,substring open circuit,428
+0,5,,outer_refit,outer,Debris cover,74
+0,5,,outer_refit,outer,bottom dirt,68
+0,5,,outer_refit,outer,break,23
+0,5,,outer_refit,outer,healthy panel,274
+0,5,,outer_refit,outer,hot cell,171
+0,5,,outer_refit,outer,junction box heat,144
+0,5,,outer_refit,outer,shadow,54
+0,5,,outer_refit,outer,short circuit panel,77
+0,5,,outer_refit,outer,string short circuit,12
+0,5,,outer_refit,outer,substring open circuit,108
+2,1,2,inner_selection,fit,Cell,339
+2,1,2,inner_selection,fit,Cell-Multi,231
+2,1,2,inner_selection,fit,Cracking,169
+2,1,2,inner_selection,fit,Diode,270
+2,1,2,inner_selection,fit,Diode-Multi,32
+2,1,2,inner_selection,fit,Hot-Spot,45
+2,1,2,inner_selection,fit,Hot-Spot-Multi,45
+2,1,2,inner_selection,fit,No-Anomaly,1800
+2,1,2,inner_selection,fit,Offline-Module,149
+2,1,2,inner_selection,fit,Shadowing,189
+2,1,2,inner_selection,fit,Soiling,37
+2,1,2,inner_selection,fit,Vegetation,294
+2,1,2,inner_selection,outer,Cell,112
+2,1,2,inner_selection,outer,Cell-Multi,78
+2,1,2,inner_selection,outer,Cracking,56
+2,1,2,inner_selection,outer,Diode,90
+2,1,2,inner_selection,outer,Diode-Multi,10
+2,1,2,inner_selection,outer,Hot-Spot,15
+2,1,2,inner_selection,outer,Hot-Spot-Multi,15
+2,1,2,inner_selection,outer,No-Anomaly,600
+2,1,2,inner_selection,outer,Offline-Module,49
+2,1,2,inner_selection,outer,Shadowing,64
+2,1,2,inner_selection,outer,Soiling,12
+2,1,2,inner_selection,outer,Vegetation,99
+2,1,2,inner_selection,inner,Cell,112
+2,1,2,inner_selection,inner,Cell-Multi,77
+2,1,2,inner_selection,inner,Cracking,57
+2,1,2,inner_selection,inner,Diode,90
+2,1,2,inner_selection,inner,Diode-Multi,10
+2,1,2,inner_selection,inner,Hot-Spot,15
+2,1,2,inner_selection,inner,Hot-Spot-Multi,14
+2,1,2,inner_selection,inner,No-Anomaly,600
+2,1,2,inner_selection,inner,Offline-Module,50
+2,1,2,inner_selection,inner,Shadowing,64
+2,1,2,inner_selection,inner,Soiling,12
+2,1,2,inner_selection,inner,Vegetation,99
+2,1,,outer_refit,fit,Cell,451
+2,1,,outer_refit,fit,Cell-Multi,308
+2,1,,outer_refit,fit,Cracking,226
+2,1,,outer_refit,fit,Diode,360
+2,1,,outer_refit,fit,Diode-Multi,42
+2,1,,outer_refit,fit,Hot-Spot,60
+2,1,,outer_refit,fit,Hot-Spot-Multi,59
+2,1,,outer_refit,fit,No-Anomaly,2400
+2,1,,outer_refit,fit,Offline-Module,199
+2,1,,outer_refit,fit,Shadowing,253
+2,1,,outer_refit,fit,Soiling,49
+2,1,,outer_refit,fit,Vegetation,393
+2,1,,outer_refit,outer,Cell,112
+2,1,,outer_refit,outer,Cell-Multi,78
+2,1,,outer_refit,outer,Cracking,56
+2,1,,outer_refit,outer,Diode,90
+2,1,,outer_refit,outer,Diode-Multi,10
+2,1,,outer_refit,outer,Hot-Spot,15
+2,1,,outer_refit,outer,Hot-Spot-Multi,15
+2,1,,outer_refit,outer,No-Anomaly,600
+2,1,,outer_refit,outer,Offline-Module,49
+2,1,,outer_refit,outer,Shadowing,64
+2,1,,outer_refit,outer,Soiling,12
+2,1,,outer_refit,outer,Vegetation,99
+2,2,3,inner_selection,fit,Cell,338
+2,2,3,inner_selection,fit,Cell-Multi,232
+2,2,3,inner_selection,fit,Cracking,169
+2,2,3,inner_selection,fit,Diode,270
+2,2,3,inner_selection,fit,Diode-Multi,31
+2,2,3,inner_selection,fit,Hot-Spot,45
+2,2,3,inner_selection,fit,Hot-Spot-Multi,45
+2,2,3,inner_selection,fit,No-Anomaly,1800
+2,2,3,inner_selection,fit,Offline-Module,148
+2,2,3,inner_selection,fit,Shadowing,190
+2,2,3,inner_selection,fit,Soiling,37
+2,2,3,inner_selection,fit,Vegetation,295
+2,2,3,inner_selection,outer,Cell,112
+2,2,3,inner_selection,outer,Cell-Multi,77
+2,2,3,inner_selection,outer,Cracking,57
+2,2,3,inner_selection,outer,Diode,90
+2,2,3,inner_selection,outer,Diode-Multi,10
+2,2,3,inner_selection,outer,Hot-Spot,15
+2,2,3,inner_selection,outer,Hot-Spot-Multi,14
+2,2,3,inner_selection,outer,No-Anomaly,600
+2,2,3,inner_selection,outer,Offline-Module,50
+2,2,3,inner_selection,outer,Shadowing,64
+2,2,3,inner_selection,outer,Soiling,12
+2,2,3,inner_selection,outer,Vegetation,99
+2,2,3,inner_selection,inner,Cell,113
+2,2,3,inner_selection,inner,Cell-Multi,77
+2,2,3,inner_selection,inner,Cracking,56
+2,2,3,inner_selection,inner,Diode,90
+2,2,3,inner_selection,inner,Diode-Multi,11
+2,2,3,inner_selection,inner,Hot-Spot,15
+2,2,3,inner_selection,inner,Hot-Spot-Multi,15
+2,2,3,inner_selection,inner,No-Anomaly,600
+2,2,3,inner_selection,inner,Offline-Module,50
+2,2,3,inner_selection,inner,Shadowing,63
+2,2,3,inner_selection,inner,Soiling,12
+2,2,3,inner_selection,inner,Vegetation,98
+2,2,,outer_refit,fit,Cell,451
+2,2,,outer_refit,fit,Cell-Multi,309
+2,2,,outer_refit,fit,Cracking,225
+2,2,,outer_refit,fit,Diode,360
+2,2,,outer_refit,fit,Diode-Multi,42
+2,2,,outer_refit,fit,Hot-Spot,60
+2,2,,outer_refit,fit,Hot-Spot-Multi,60
+2,2,,outer_refit,fit,No-Anomaly,2400
+2,2,,outer_refit,fit,Offline-Module,198
+2,2,,outer_refit,fit,Shadowing,253
+2,2,,outer_refit,fit,Soiling,49
+2,2,,outer_refit,fit,Vegetation,393
+2,2,,outer_refit,outer,Cell,112
+2,2,,outer_refit,outer,Cell-Multi,77
+2,2,,outer_refit,outer,Cracking,57
+2,2,,outer_refit,outer,Diode,90
+2,2,,outer_refit,outer,Diode-Multi,10
+2,2,,outer_refit,outer,Hot-Spot,15
+2,2,,outer_refit,outer,Hot-Spot-Multi,14
+2,2,,outer_refit,outer,No-Anomaly,600
+2,2,,outer_refit,outer,Offline-Module,50
+2,2,,outer_refit,outer,Shadowing,64
+2,2,,outer_refit,outer,Soiling,12
+2,2,,outer_refit,outer,Vegetation,99
+2,3,4,inner_selection,fit,Cell,337
+2,3,4,inner_selection,fit,Cell-Multi,232
+2,3,4,inner_selection,fit,Cracking,170
+2,3,4,inner_selection,fit,Diode,270
+2,3,4,inner_selection,fit,Diode-Multi,30
+2,3,4,inner_selection,fit,Hot-Spot,45
+2,3,4,inner_selection,fit,Hot-Spot-Multi,44
+2,3,4,inner_selection,fit,No-Anomaly,1800
+2,3,4,inner_selection,fit,Offline-Module,148
+2,3,4,inner_selection,fit,Shadowing,191
+2,3,4,inner_selection,fit,Soiling,37
+2,3,4,inner_selection,fit,Vegetation,296
+2,3,4,inner_selection,outer,Cell,113
+2,3,4,inner_selection,outer,Cell-Multi,77
+2,3,4,inner_selection,outer,Cracking,56
+2,3,4,inner_selection,outer,Diode,90
+2,3,4,inner_selection,outer,Diode-Multi,11
+2,3,4,inner_selection,outer,Hot-Spot,15
+2,3,4,inner_selection,outer,Hot-Spot-Multi,15
+2,3,4,inner_selection,outer,No-Anomaly,600
+2,3,4,inner_selection,outer,Offline-Module,50
+2,3,4,inner_selection,outer,Shadowing,63
+2,3,4,inner_selection,outer,Soiling,12
+2,3,4,inner_selection,outer,Vegetation,98
+2,3,4,inner_selection,inner,Cell,113
+2,3,4,inner_selection,inner,Cell-Multi,77
+2,3,4,inner_selection,inner,Cracking,56
+2,3,4,inner_selection,inner,Diode,90
+2,3,4,inner_selection,inner,Diode-Multi,11
+2,3,4,inner_selection,inner,Hot-Spot,15
+2,3,4,inner_selection,inner,Hot-Spot-Multi,15
+2,3,4,inner_selection,inner,No-Anomaly,600
+2,3,4,inner_selection,inner,Offline-Module,50
+2,3,4,inner_selection,inner,Shadowing,63
+2,3,4,inner_selection,inner,Soiling,12
+2,3,4,inner_selection,inner,Vegetation,98
+2,3,,outer_refit,fit,Cell,450
+2,3,,outer_refit,fit,Cell-Multi,309
+2,3,,outer_refit,fit,Cracking,226
+2,3,,outer_refit,fit,Diode,360
+2,3,,outer_refit,fit,Diode-Multi,41
+2,3,,outer_refit,fit,Hot-Spot,60
+2,3,,outer_refit,fit,Hot-Spot-Multi,59
+2,3,,outer_refit,fit,No-Anomaly,2400
+2,3,,outer_refit,fit,Offline-Module,198
+2,3,,outer_refit,fit,Shadowing,254
+2,3,,outer_refit,fit,Soiling,49
+2,3,,outer_refit,fit,Vegetation,394
+2,3,,outer_refit,outer,Cell,113
+2,3,,outer_refit,outer,Cell-Multi,77
+2,3,,outer_refit,outer,Cracking,56
+2,3,,outer_refit,outer,Diode,90
+2,3,,outer_refit,outer,Diode-Multi,11
+2,3,,outer_refit,outer,Hot-Spot,15
+2,3,,outer_refit,outer,Hot-Spot-Multi,15
+2,3,,outer_refit,outer,No-Anomaly,600
+2,3,,outer_refit,outer,Offline-Module,50
+2,3,,outer_refit,outer,Shadowing,63
+2,3,,outer_refit,outer,Soiling,12
+2,3,,outer_refit,outer,Vegetation,98
+2,4,5,inner_selection,fit,Cell,337
+2,4,5,inner_selection,fit,Cell-Multi,232
+2,4,5,inner_selection,fit,Cracking,169
+2,4,5,inner_selection,fit,Diode,270
+2,4,5,inner_selection,fit,Diode-Multi,31
+2,4,5,inner_selection,fit,Hot-Spot,45
+2,4,5,inner_selection,fit,Hot-Spot-Multi,44
+2,4,5,inner_selection,fit,No-Anomaly,1800
+2,4,5,inner_selection,fit,Offline-Module,149
+2,4,5,inner_selection,fit,Shadowing,191
+2,4,5,inner_selection,fit,Soiling,36
+2,4,5,inner_selection,fit,Vegetation,296
+2,4,5,inner_selection,outer,Cell,113
+2,4,5,inner_selection,outer,Cell-Multi,77
+2,4,5,inner_selection,outer,Cracking,56
+2,4,5,inner_selection,outer,Diode,90
+2,4,5,inner_selection,outer,Diode-Multi,11
+2,4,5,inner_selection,outer,Hot-Spot,15
+2,4,5,inner_selection,outer,Hot-Spot-Multi,15
+2,4,5,inner_selection,outer,No-Anomaly,600
+2,4,5,inner_selection,outer,Offline-Module,50
+2,4,5,inner_selection,outer,Shadowing,63
+2,4,5,inner_selection,outer,Soiling,12
+2,4,5,inner_selection,outer,Vegetation,98
+2,4,5,inner_selection,inner,Cell,113
+2,4,5,inner_selection,inner,Cell-Multi,77
+2,4,5,inner_selection,inner,Cracking,57
+2,4,5,inner_selection,inner,Diode,90
+2,4,5,inner_selection,inner,Diode-Multi,10
+2,4,5,inner_selection,inner,Hot-Spot,15
+2,4,5,inner_selection,inner,Hot-Spot-Multi,15
+2,4,5,inner_selection,inner,No-Anomaly,600
+2,4,5,inner_selection,inner,Offline-Module,49
+2,4,5,inner_selection,inner,Shadowing,63
+2,4,5,inner_selection,inner,Soiling,13
+2,4,5,inner_selection,inner,Vegetation,98
+2,4,,outer_refit,fit,Cell,450
+2,4,,outer_refit,fit,Cell-Multi,309
+2,4,,outer_refit,fit,Cracking,226
+2,4,,outer_refit,fit,Diode,360
+2,4,,outer_refit,fit,Diode-Multi,41
+2,4,,outer_refit,fit,Hot-Spot,60
+2,4,,outer_refit,fit,Hot-Spot-Multi,59
+2,4,,outer_refit,fit,No-Anomaly,2400
+2,4,,outer_refit,fit,Offline-Module,198
+2,4,,outer_refit,fit,Shadowing,254
+2,4,,outer_refit,fit,Soiling,49
+2,4,,outer_refit,fit,Vegetation,394
+2,4,,outer_refit,outer,Cell,113
+2,4,,outer_refit,outer,Cell-Multi,77
+2,4,,outer_refit,outer,Cracking,56
+2,4,,outer_refit,outer,Diode,90
+2,4,,outer_refit,outer,Diode-Multi,11
+2,4,,outer_refit,outer,Hot-Spot,15
+2,4,,outer_refit,outer,Hot-Spot-Multi,15
+2,4,,outer_refit,outer,No-Anomaly,600
+2,4,,outer_refit,outer,Offline-Module,50
+2,4,,outer_refit,outer,Shadowing,63
+2,4,,outer_refit,outer,Soiling,12
+2,4,,outer_refit,outer,Vegetation,98
+2,5,1,inner_selection,fit,Cell,338
+2,5,1,inner_selection,fit,Cell-Multi,231
+2,5,1,inner_selection,fit,Cracking,169
+2,5,1,inner_selection,fit,Diode,270
+2,5,1,inner_selection,fit,Diode-Multi,32
+2,5,1,inner_selection,fit,Hot-Spot,45
+2,5,1,inner_selection,fit,Hot-Spot-Multi,44
+2,5,1,inner_selection,fit,No-Anomaly,1800
+2,5,1,inner_selection,fit,Offline-Module,150
+2,5,1,inner_selection,fit,Shadowing,190
+2,5,1,inner_selection,fit,Soiling,36
+2,5,1,inner_selection,fit,Vegetation,295
+2,5,1,inner_selection,outer,Cell,113
+2,5,1,inner_selection,outer,Cell-Multi,77
+2,5,1,inner_selection,outer,Cracking,57
+2,5,1,inner_selection,outer,Diode,90
+2,5,1,inner_selection,outer,Diode-Multi,10
+2,5,1,inner_selection,outer,Hot-Spot,15
+2,5,1,inner_selection,outer,Hot-Spot-Multi,15
+2,5,1,inner_selection,outer,No-Anomaly,600
+2,5,1,inner_selection,outer,Offline-Module,49
+2,5,1,inner_selection,outer,Shadowing,63
+2,5,1,inner_selection,outer,Soiling,13
+2,5,1,inner_selection,outer,Vegetation,98
+2,5,1,inner_selection,inner,Cell,112
+2,5,1,inner_selection,inner,Cell-Multi,78
+2,5,1,inner_selection,inner,Cracking,56
+2,5,1,inner_selection,inner,Diode,90
+2,5,1,inner_selection,inner,Diode-Multi,10
+2,5,1,inner_selection,inner,Hot-Spot,15
+2,5,1,inner_selection,inner,Hot-Spot-Multi,15
+2,5,1,inner_selection,inner,No-Anomaly,600
+2,5,1,inner_selection,inner,Offline-Module,49
+2,5,1,inner_selection,inner,Shadowing,64
+2,5,1,inner_selection,inner,Soiling,12
+2,5,1,inner_selection,inner,Vegetation,99
+2,5,,outer_refit,fit,Cell,450
+2,5,,outer_refit,fit,Cell-Multi,309
+2,5,,outer_refit,fit,Cracking,225
+2,5,,outer_refit,fit,Diode,360
+2,5,,outer_refit,fit,Diode-Multi,42
+2,5,,outer_refit,fit,Hot-Spot,60
+2,5,,outer_refit,fit,Hot-Spot-Multi,59
+2,5,,outer_refit,fit,No-Anomaly,2400
+2,5,,outer_refit,fit,Offline-Module,199
+2,5,,outer_refit,fit,Shadowing,254
+2,5,,outer_refit,fit,Soiling,48
+2,5,,outer_refit,fit,Vegetation,394
+2,5,,outer_refit,outer,Cell,113
+2,5,,outer_refit,outer,Cell-Multi,77
+2,5,,outer_refit,outer,Cracking,57
+2,5,,outer_refit,outer,Diode,90
+2,5,,outer_refit,outer,Diode-Multi,10
+2,5,,outer_refit,outer,Hot-Spot,15
+2,5,,outer_refit,outer,Hot-Spot-Multi,15
+2,5,,outer_refit,outer,No-Anomaly,600
+2,5,,outer_refit,outer,Offline-Module,49
+2,5,,outer_refit,outer,Shadowing,63
+2,5,,outer_refit,outer,Soiling,13
+2,5,,outer_refit,outer,Vegetation,98

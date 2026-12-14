@@ -1,0 +1,30 @@
+{
+  "protocol_sha256": "6cda9340b8a996fbb29104f0977e15865e83b590f4e40862d8c47a07f8d20c7a",
+  "datasets": {
+    "0": {
+      "training_batch_seconds": 0.022712976923055697,
+      "validation_batch_seconds": 0.006633056249938818,
+      "estimate_seconds": 2592.268974362876,
+      "shape": [
+        1,
+        64,
+        64
+      ],
+      "smoke_training_batches": 16
+    },
+    "2": {
+      "training_batch_seconds": 0.0048461769231205555,
+      "validation_batch_seconds": 0.0026350999999067426,
+      "estimate_seconds": 660.2445740311443,
+      "shape": [
+        1,
+        40,
+        24
+      ],
+      "smoke_training_batches": 16
+    }
+  },
+  "estimate_seconds": 3372.5135483940203,
+  "peak_working_set_bytes": 524001280,
+  "passed": true
+}

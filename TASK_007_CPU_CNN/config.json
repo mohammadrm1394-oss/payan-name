@@ -1,0 +1,68 @@
+{
+  "experiment_hash": "01ec0e4dd5a698a8f20c2f94c68466db24dbf2afe014b79c444d6ace25b70503",
+  "fixed": {
+    "seed": 42,
+    "device": "cpu",
+    "threads": 8,
+    "interop": 1,
+    "workers": 0,
+    "batch": 64,
+    "epochs": 15,
+    "adamw_lr": 0.001,
+    "weight_decay": 0.0001,
+    "convolution_widths": [
+      16,
+      32,
+      64,
+      128
+    ],
+    "kernel": 3,
+    "stride": 1,
+    "padding": 1,
+    "bias": false,
+    "max_pool_after": [
+      1,
+      2,
+      3
+    ],
+    "dropout": 0.2,
+    "adaptive_average_pool": [
+      1,
+      1
+    ],
+    "class_weights": "sqrt(N/(K*n)), mean normalized",
+    "d0_input": "gray_raw/255, bilinear fit to 64x64 and centered edge padding",
+    "d2_input": "gray_raw/255, native H40 W24",
+    "use_augmentation": false,
+    "seed_reset": "each fold",
+    "channels_last": true,
+    "class_order": {
+      "0": [
+        "Healthy",
+        "HotCell",
+        "OtherFault"
+      ],
+      "2": [
+        "Healthy",
+        "CellFamily",
+        "HotSpotFamily",
+        "OtherAnomaly"
+      ]
+    },
+    "smoke_batches": 16,
+    "time_limit_seconds": 10800
+  },
+  "input_sha256": {
+    "TASK_006_FEATURE_ANALYSIS/manifests/cross_validation_folds.csv": "d26182d672af6f771225730c0ef2d853902cc46246ee242737380445ca1dc75b",
+    "TASK_006_FEATURE_ANALYSIS/manifests/duplicate_groups.csv": "4b88d39cb78b047a5d0c7331dd86465a4b6c2e6074dda19d52e4f5eded12aef6",
+    "TASK_006_FEATURE_ANALYSIS/results/threshold_folds.csv": "ca797f61107541bb842ff1cdb42ef872f7f94979044bd3a35f477278cd4bbb1d",
+    "TASK_006_FEATURE_ANALYSIS/scripts/extract_features.py": "1f4f2881f47dad424b4813e7b45cb8dd54f4e6ec22cf2e01ba502d758e4d7d52",
+    "TASK_006_FEATURE_ANALYSIS/scripts/prepare_subset.py": "cddd1b5406f5a15207b4085b78ce121189a96d6b787e76e983b600818e320712",
+    "TASK_006_FEATURE_ANALYSIS/manifests/dataset_0_training_ids.csv": "94e0a92e925ffefefcc5465634b8e4ca97037394e46f81eaffb6e9a7c6147c64",
+    "TASK_006_FEATURE_ANALYSIS/results/image_integrity_0.csv": "e481b15b6f566d5461b8ca30c9075ed1fcccbc3c1700c5fd0034e52e138e80d6",
+    "TASK_006_FEATURE_ANALYSIS/results/dataset_0_features.csv": "23416e73d7a2a29e211a99523c3cc9db5e5f32ef373b10b0114160f388b74e14",
+    "TASK_006_FEATURE_ANALYSIS/manifests/dataset_2_exploratory_ids.csv": "732a44b3e8515a1f123517bb2cacde7197a0c27566e80016be118806df7f075c",
+    "TASK_006_FEATURE_ANALYSIS/results/image_integrity_2.csv": "fae361b84ee1ec8f42e96caafb64df17618db1b134fa4c4d174b742dc3851421",
+    "TASK_006_FEATURE_ANALYSIS/results/dataset_2_features.csv": "1e6f1f76765a22d30fef4cb89f1262545a428e4b60759fca5fda2174c794e2e0"
+  }
+}

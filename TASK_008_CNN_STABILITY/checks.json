@@ -1,0 +1,891 @@
+{
+  "audit": {
+    "counts": {
+      "0": {
+        "1": {
+          "n": 1005,
+          "original": {
+            "bottom dirt": 68,
+            "break": 24,
+            "Debris cover": 74,
+            "junction box heat": 144,
+            "hot cell": 170,
+            "shadow": 55,
+            "short circuit panel": 77,
+            "string short circuit": 13,
+            "substring open circuit": 107,
+            "healthy panel": 273
+          },
+          "mapped": {
+            "Healthy": 273,
+            "HotCell": 170,
+            "OtherFault": 562
+          }
+        },
+        "2": {
+          "n": 1005,
+          "original": {
+            "bottom dirt": 68,
+            "break": 24,
+            "Debris cover": 74,
+            "junction box heat": 144,
+            "hot cell": 170,
+            "shadow": 54,
+            "short circuit panel": 77,
+            "string short circuit": 13,
+            "substring open circuit": 107,
+            "healthy panel": 274
+          },
+          "mapped": {
+            "Healthy": 274,
+            "HotCell": 170,
+            "OtherFault": 561
+          }
+        },
+        "3": {
+          "n": 1005,
+          "original": {
+            "bottom dirt": 68,
+            "break": 24,
+            "Debris cover": 74,
+            "junction box heat": 144,
+            "hot cell": 170,
+            "shadow": 55,
+            "short circuit panel": 77,
+            "string short circuit": 13,
+            "substring open circuit": 107,
+            "healthy panel": 273
+          },
+          "mapped": {
+            "Healthy": 273,
+            "HotCell": 170,
+            "OtherFault": 562
+          }
+        },
+        "4": {
+          "n": 1005,
+          "original": {
+            "bottom dirt": 68,
+            "break": 23,
+            "Debris cover": 73,
+            "junction box heat": 144,
+            "hot cell": 171,
+            "shadow": 55,
+            "short circuit panel": 77,
+            "string short circuit": 13,
+            "substring open circuit": 107,
+            "healthy panel": 274
+          },
+          "mapped": {
+            "Healthy": 274,
+            "HotCell": 171,
+            "OtherFault": 560
+          }
+        },
+        "5": {
+          "n": 1005,
+          "original": {
+            "bottom dirt": 68,
+            "break": 23,
+            "Debris cover": 74,
+            "junction box heat": 144,
+            "hot cell": 171,
+            "shadow": 54,
+            "short circuit panel": 77,
+            "string short circuit": 12,
+            "substring open circuit": 108,
+            "healthy panel": 274
+          },
+          "mapped": {
+            "Healthy": 274,
+            "HotCell": 171,
+            "OtherFault": 560
+          }
+        }
+      },
+      "2": {
+        "1": {
+          "n": 1200,
+          "original": {
+            "Cell": 112,
+            "Cell-Multi": 78,
+            "Cracking": 56,
+            "Diode": 90,
+            "Diode-Multi": 10,
+            "Hot-Spot": 15,
+            "Hot-Spot-Multi": 15,
+            "No-Anomaly": 600,
+            "Offline-Module": 49,
+            "Shadowing": 64,
+            "Soiling": 12,
+            "Vegetation": 99
+          },
+          "mapped": {
+            "CellFamily": 190,
+            "Healthy": 600,
+            "HotSpotFamily": 30,
+            "OtherAnomaly": 380
+          }
+        },
+        "2": {
+          "n": 1200,
+          "original": {
+            "Cell": 112,
+            "Cell-Multi": 77,
+            "Cracking": 57,
+            "Diode": 90,
+            "Diode-Multi": 10,
+            "Hot-Spot": 15,
+            "Hot-Spot-Multi": 14,
+            "No-Anomaly": 600,
+            "Offline-Module": 50,
+            "Shadowing": 64,
+            "Soiling": 12,
+            "Vegetation": 99
+          },
+          "mapped": {
+            "CellFamily": 189,
+            "Healthy": 600,
+            "HotSpotFamily": 29,
+            "OtherAnomaly": 382
+          }
+        },
+        "3": {
+          "n": 1200,
+          "original": {
+            "Cell": 113,
+            "Cell-Multi": 77,
+            "Cracking": 56,
+            "Diode": 90,
+            "Diode-Multi": 11,
+            "Hot-Spot": 15,
+            "Hot-Spot-Multi": 15,
+            "No-Anomaly": 600,
+            "Offline-Module": 50,
+            "Shadowing": 63,
+            "Soiling": 12,
+            "Vegetation": 98
+          },
+          "mapped": {
+            "CellFamily": 190,
+            "Healthy": 600,
+            "HotSpotFamily": 30,
+            "OtherAnomaly": 380
+          }
+        },
+        "4": {
+          "n": 1200,
+          "original": {
+            "Cell": 113,
+            "Cell-Multi": 77,
+            "Cracking": 56,
+            "Diode": 90,
+            "Diode-Multi": 11,
+            "Hot-Spot": 15,
+            "Hot-Spot-Multi": 15,
+            "No-Anomaly": 600,
+            "Offline-Module": 50,
+            "Shadowing": 63,
+            "Soiling": 12,
+            "Vegetation": 98
+          },
+          "mapped": {
+            "CellFamily": 190,
+            "Healthy": 600,
+            "HotSpotFamily": 30,
+            "OtherAnomaly": 380
+          }
+        },
+        "5": {
+          "n": 1200,
+          "original": {
+            "Cell": 113,
+            "Cell-Multi": 77,
+            "Cracking": 57,
+            "Diode": 90,
+            "Diode-Multi": 10,
+            "Hot-Spot": 15,
+            "Hot-Spot-Multi": 15,
+            "No-Anomaly": 600,
+            "Offline-Module": 49,
+            "Shadowing": 63,
+            "Soiling": 13,
+            "Vegetation": 98
+          },
+          "mapped": {
+            "CellFamily": 190,
+            "Healthy": 600,
+            "HotSpotFamily": 30,
+            "OtherAnomaly": 380
+          }
+        }
+      }
+    },
+    "input_sha256": {
+      "TASK_006_FEATURE_ANALYSIS/manifests/cross_validation_folds.csv": "d26182d672af6f771225730c0ef2d853902cc46246ee242737380445ca1dc75b",
+      "TASK_006_FEATURE_ANALYSIS/manifests/duplicate_groups.csv": "4b88d39cb78b047a5d0c7331dd86465a4b6c2e6074dda19d52e4f5eded12aef6",
+      "TASK_006_FEATURE_ANALYSIS/results/threshold_folds.csv": "ca797f61107541bb842ff1cdb42ef872f7f94979044bd3a35f477278cd4bbb1d",
+      "TASK_006_FEATURE_ANALYSIS/scripts/extract_features.py": "1f4f2881f47dad424b4813e7b45cb8dd54f4e6ec22cf2e01ba502d758e4d7d52",
+      "TASK_006_FEATURE_ANALYSIS/scripts/prepare_subset.py": "cddd1b5406f5a15207b4085b78ce121189a96d6b787e76e983b600818e320712",
+      "TASK_006_FEATURE_ANALYSIS/manifests/dataset_0_training_ids.csv": "94e0a92e925ffefefcc5465634b8e4ca97037394e46f81eaffb6e9a7c6147c64",
+      "TASK_006_FEATURE_ANALYSIS/results/image_integrity_0.csv": "e481b15b6f566d5461b8ca30c9075ed1fcccbc3c1700c5fd0034e52e138e80d6",
+      "TASK_006_FEATURE_ANALYSIS/results/dataset_0_features.csv": "23416e73d7a2a29e211a99523c3cc9db5e5f32ef373b10b0114160f388b74e14",
+      "TASK_006_FEATURE_ANALYSIS/manifests/dataset_2_exploratory_ids.csv": "732a44b3e8515a1f123517bb2cacde7197a0c27566e80016be118806df7f075c",
+      "TASK_006_FEATURE_ANALYSIS/results/image_integrity_2.csv": "fae361b84ee1ec8f42e96caafb64df17618db1b134fa4c4d174b742dc3851421",
+      "TASK_006_FEATURE_ANALYSIS/results/dataset_2_features.csv": "1e6f1f76765a22d30fef4cb89f1262545a428e4b60759fca5fda2174c794e2e0"
+    },
+    "duplicate_groups": {
+      "0|file_sha256": 6,
+      "0|pixel_sha256": 6,
+      "2|file_sha256": 2,
+      "2|pixel_sha256": 2
+    },
+    "label_conflict": {
+      "ids": [
+        "3915",
+        "7027"
+      ],
+      "fold": "2",
+      "cv_group": "3915",
+      "labels": [
+        "Cell-Multi",
+        "Cracking"
+      ],
+      "retained": true,
+      "influence": "Same pixels get different targets in training folds containing both; both are evaluated together in their held-out fold."
+    }
+  },
+  "decode_verification": [
+    {
+      "dataset": "0",
+      "image_id": "DJI_20230222130057_0210_T_000003",
+      "original_label": "bottom dirt",
+      "native_hw": [
+        67,
+        53
+      ]
+    },
+    {
+      "dataset": "0",
+      "image_id": "DJI_20230223104039_0171_T_000001",
+      "original_label": "break",
+      "native_hw": [
+        96,
+        83
+      ]
+    },
+    {
+      "dataset": "0",
+      "image_id": "DJI_20230222132022_0755_T_000013",
+      "original_label": "Debris cover",
+      "native_hw": [
+        67,
+        53
+      ]
+    },
+    {
+      "dataset": "0",
+      "image_id": "DJI_20230223113816_0762_T_000005",
+      "original_label": "junction box heat",
+      "native_hw": [
+        105,
+        79
+      ]
+    },
+    {
+      "dataset": "0",
+      "image_id": "DJI_20230222130057_0210_T_000004",
+      "original_label": "hot cell",
+      "native_hw": [
+        68,
+        52
+      ]
+    },
+    {
+      "dataset": "0",
+      "image_id": "DJI_20230222132420_0852_T_000007",
+      "original_label": "shadow",
+      "native_hw": [
+        69,
+        54
+      ]
+    },
+    {
+      "dataset": "0",
+      "image_id": "DJI_20230222135852_0613_T_000002",
+      "original_label": "short circuit panel",
+      "native_hw": [
+        77,
+        61
+      ]
+    },
+    {
+      "dataset": "0",
+      "image_id": "DJI_20230222131631_0659_T_000007",
+      "original_label": "string short circuit",
+      "native_hw": [
+        67,
+        54
+      ]
+    },
+    {
+      "dataset": "0",
+      "image_id": "DJI_20230222130253_0277_T_000007",
+      "original_label": "substring open circuit",
+      "native_hw": [
+        65,
+        51
+      ]
+    },
+    {
+      "dataset": "0",
+      "image_id": "DJI_20230222130057_0210_T_000002",
+      "original_label": "healthy panel",
+      "native_hw": [
+        68,
+        52
+      ]
+    },
+    {
+      "dataset": "2",
+      "image_id": "4846",
+      "original_label": "Cell",
+      "native_hw": [
+        40,
+        24
+      ]
+    },
+    {
+      "dataset": "2",
+      "image_id": "3557",
+      "original_label": "Cell-Multi",
+      "native_hw": [
+        40,
+        24
+      ]
+    },
+    {
+      "dataset": "2",
+      "image_id": "6972",
+      "original_label": "Cracking",
+      "native_hw": [
+        40,
+        24
+      ]
+    },
+    {
+      "dataset": "2",
+      "image_id": "1007",
+      "original_label": "Diode",
+      "native_hw": [
+        40,
+        24
+      ]
+    },
+    {
+      "dataset": "2",
+      "image_id": "831",
+      "original_label": "Diode-Multi",
+      "native_hw": [
+        40,
+        24
+      ]
+    },
+    {
+      "dataset": "2",
+      "image_id": "6728",
+      "original_label": "Hot-Spot",
+      "native_hw": [
+        40,
+        24
+      ]
+    },
+    {
+      "dataset": "2",
+      "image_id": "7915",
+      "original_label": "Hot-Spot-Multi",
+      "native_hw": [
+        40,
+        24
+      ]
+    },
+    {
+      "dataset": "2",
+      "image_id": "10001",
+      "original_label": "No-Anomaly",
+      "native_hw": [
+        40,
+        24
+      ]
+    },
+    {
+      "dataset": "2",
+      "image_id": "6",
+      "original_label": "Offline-Module",
+      "native_hw": [
+        40,
+        24
+      ]
+    },
+    {
+      "dataset": "2",
+      "image_id": "2501",
+      "original_label": "Shadowing",
+      "native_hw": [
+        40,
+        24
+      ]
+    },
+    {
+      "dataset": "2",
+      "image_id": "8158",
+      "original_label": "Soiling",
+      "native_hw": [
+        40,
+        24
+      ]
+    },
+    {
+      "dataset": "2",
+      "image_id": "8361",
+      "original_label": "Vegetation",
+      "native_hw": [
+        40,
+        24
+      ]
+    }
+  ],
+  "prior_confusion_by_original": {
+    "0": {
+      "class_order": [
+        "Healthy",
+        "HotCell",
+        "OtherFault"
+      ],
+      "matrix": [
+        [
+          1187,
+          37,
+          144
+        ],
+        [
+          106,
+          581,
+          165
+        ],
+        [
+          353,
+          246,
+          2206
+        ]
+      ],
+      "original_counts": [
+        {
+          "original": "Debris cover",
+          "predicted": "Healthy",
+          "count": 142
+        },
+        {
+          "original": "Debris cover",
+          "predicted": "HotCell",
+          "count": 49
+        },
+        {
+          "original": "Debris cover",
+          "predicted": "OtherFault",
+          "count": 178
+        },
+        {
+          "original": "bottom dirt",
+          "predicted": "Healthy",
+          "count": 84
+        },
+        {
+          "original": "bottom dirt",
+          "predicted": "HotCell",
+          "count": 47
+        },
+        {
+          "original": "bottom dirt",
+          "predicted": "OtherFault",
+          "count": 209
+        },
+        {
+          "original": "break",
+          "predicted": "HotCell",
+          "count": 30
+        },
+        {
+          "original": "break",
+          "predicted": "OtherFault",
+          "count": 88
+        },
+        {
+          "original": "healthy panel",
+          "predicted": "Healthy",
+          "count": 1187
+        },
+        {
+          "original": "healthy panel",
+          "predicted": "HotCell",
+          "count": 37
+        },
+        {
+          "original": "healthy panel",
+          "predicted": "OtherFault",
+          "count": 144
+        },
+        {
+          "original": "hot cell",
+          "predicted": "Healthy",
+          "count": 106
+        },
+        {
+          "original": "hot cell",
+          "predicted": "HotCell",
+          "count": 581
+        },
+        {
+          "original": "hot cell",
+          "predicted": "OtherFault",
+          "count": 165
+        },
+        {
+          "original": "junction box heat",
+          "predicted": "Healthy",
+          "count": 65
+        },
+        {
+          "original": "junction box heat",
+          "predicted": "HotCell",
+          "count": 54
+        },
+        {
+          "original": "junction box heat",
+          "predicted": "OtherFault",
+          "count": 601
+        },
+        {
+          "original": "shadow",
+          "predicted": "Healthy",
+          "count": 27
+        },
+        {
+          "original": "shadow",
+          "predicted": "HotCell",
+          "count": 17
+        },
+        {
+          "original": "shadow",
+          "predicted": "OtherFault",
+          "count": 229
+        },
+        {
+          "original": "short circuit panel",
+          "predicted": "HotCell",
+          "count": 12
+        },
+        {
+          "original": "short circuit panel",
+          "predicted": "OtherFault",
+          "count": 373
+        },
+        {
+          "original": "string short circuit",
+          "predicted": "Healthy",
+          "count": 1
+        },
+        {
+          "original": "string short circuit",
+          "predicted": "HotCell",
+          "count": 20
+        },
+        {
+          "original": "string short circuit",
+          "predicted": "OtherFault",
+          "count": 43
+        },
+        {
+          "original": "substring open circuit",
+          "predicted": "Healthy",
+          "count": 34
+        },
+        {
+          "original": "substring open circuit",
+          "predicted": "HotCell",
+          "count": 17
+        },
+        {
+          "original": "substring open circuit",
+          "predicted": "OtherFault",
+          "count": 485
+        }
+      ]
+    },
+    "2": {
+      "class_order": [
+        "Healthy",
+        "CellFamily",
+        "HotSpotFamily",
+        "OtherAnomaly"
+      ],
+      "matrix": [
+        [
+          2645,
+          41,
+          129,
+          185
+        ],
+        [
+          129,
+          447,
+          36,
+          337
+        ],
+        [
+          36,
+          0,
+          91,
+          22
+        ],
+        [
+          415,
+          259,
+          109,
+          1119
+        ]
+      ],
+      "original_counts": [
+        {
+          "original": "Cell",
+          "predicted": "CellFamily",
+          "count": 272
+        },
+        {
+          "original": "Cell",
+          "predicted": "Healthy",
+          "count": 98
+        },
+        {
+          "original": "Cell",
+          "predicted": "HotSpotFamily",
+          "count": 20
+        },
+        {
+          "original": "Cell",
+          "predicted": "OtherAnomaly",
+          "count": 173
+        },
+        {
+          "original": "Cell-Multi",
+          "predicted": "CellFamily",
+          "count": 175
+        },
+        {
+          "original": "Cell-Multi",
+          "predicted": "Healthy",
+          "count": 31
+        },
+        {
+          "original": "Cell-Multi",
+          "predicted": "HotSpotFamily",
+          "count": 16
+        },
+        {
+          "original": "Cell-Multi",
+          "predicted": "OtherAnomaly",
+          "count": 164
+        },
+        {
+          "original": "Cracking",
+          "predicted": "CellFamily",
+          "count": 66
+        },
+        {
+          "original": "Cracking",
+          "predicted": "Healthy",
+          "count": 5
+        },
+        {
+          "original": "Cracking",
+          "predicted": "HotSpotFamily",
+          "count": 12
+        },
+        {
+          "original": "Cracking",
+          "predicted": "OtherAnomaly",
+          "count": 199
+        },
+        {
+          "original": "Diode",
+          "predicted": "CellFamily",
+          "count": 7
+        },
+        {
+          "original": "Diode",
+          "predicted": "Healthy",
+          "count": 76
+        },
+        {
+          "original": "Diode",
+          "predicted": "HotSpotFamily",
+          "count": 7
+        },
+        {
+          "original": "Diode",
+          "predicted": "OtherAnomaly",
+          "count": 360
+        },
+        {
+          "original": "Diode-Multi",
+          "predicted": "CellFamily",
+          "count": 3
+        },
+        {
+          "original": "Diode-Multi",
+          "predicted": "Healthy",
+          "count": 5
+        },
+        {
+          "original": "Diode-Multi",
+          "predicted": "OtherAnomaly",
+          "count": 44
+        },
+        {
+          "original": "Hot-Spot",
+          "predicted": "Healthy",
+          "count": 24
+        },
+        {
+          "original": "Hot-Spot",
+          "predicted": "HotSpotFamily",
+          "count": 41
+        },
+        {
+          "original": "Hot-Spot",
+          "predicted": "OtherAnomaly",
+          "count": 10
+        },
+        {
+          "original": "Hot-Spot-Multi",
+          "predicted": "Healthy",
+          "count": 12
+        },
+        {
+          "original": "Hot-Spot-Multi",
+          "predicted": "HotSpotFamily",
+          "count": 50
+        },
+        {
+          "original": "Hot-Spot-Multi",
+          "predicted": "OtherAnomaly",
+          "count": 12
+        },
+        {
+          "original": "No-Anomaly",
+          "predicted": "CellFamily",
+          "count": 41
+        },
+        {
+          "original": "No-Anomaly",
+          "predicted": "Healthy",
+          "count": 2645
+        },
+        {
+          "original": "No-Anomaly",
+          "predicted": "HotSpotFamily",
+          "count": 129
+        },
+        {
+          "original": "No-Anomaly",
+          "predicted": "OtherAnomaly",
+          "count": 185
+        },
+        {
+          "original": "Offline-Module",
+          "predicted": "CellFamily",
+          "count": 12
+        },
+        {
+          "original": "Offline-Module",
+          "predicted": "Healthy",
+          "count": 132
+        },
+        {
+          "original": "Offline-Module",
+          "predicted": "HotSpotFamily",
+          "count": 27
+        },
+        {
+          "original": "Offline-Module",
+          "predicted": "OtherAnomaly",
+          "count": 77
+        },
+        {
+          "original": "Shadowing",
+          "predicted": "CellFamily",
+          "count": 26
+        },
+        {
+          "original": "Shadowing",
+          "predicted": "Healthy",
+          "count": 131
+        },
+        {
+          "original": "Shadowing",
+          "predicted": "HotSpotFamily",
+          "count": 40
+        },
+        {
+          "original": "Shadowing",
+          "predicted": "OtherAnomaly",
+          "count": 120
+        },
+        {
+          "original": "Soiling",
+          "predicted": "CellFamily",
+          "count": 15
+        },
+        {
+          "original": "Soiling",
+          "predicted": "Healthy",
+          "count": 9
+        },
+        {
+          "original": "Soiling",
+          "predicted": "HotSpotFamily",
+          "count": 5
+        },
+        {
+          "original": "Soiling",
+          "predicted": "OtherAnomaly",
+          "count": 32
+        },
+        {
+          "original": "Vegetation",
+          "predicted": "CellFamily",
+          "count": 130
+        },
+        {
+          "original": "Vegetation",
+          "predicted": "Healthy",
+          "count": 57
+        },
+        {
+          "original": "Vegetation",
+          "predicted": "HotSpotFamily",
+          "count": 18
+        },
+        {
+          "original": "Vegetation",
+          "predicted": "OtherAnomaly",
+          "count": 287
+        }
+      ]
+    }
+  },
+  "ordered_id_sha256": {
+    "0": "aac8f5898b74988881717121ac21eda5b0615a35e9738ed804dc6e9dd72c1e7d",
+    "2": "edf82bfaace36aaf3999a44210ab8c08f56f200f6e0e77540030ec24cf6b3d05"
+  }
+}

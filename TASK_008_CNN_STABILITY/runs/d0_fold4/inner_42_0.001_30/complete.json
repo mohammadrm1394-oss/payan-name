@@ -1,0 +1,74 @@
+{
+  "key": {
+    "protocol_sha256": "6cda9340b8a996fbb29104f0977e15865e83b590f4e40862d8c47a07f8d20c7a",
+    "dataset": "0",
+    "outer": 4,
+    "role": "inner",
+    "seed": 42,
+    "lr": 0.001,
+    "epochs": 30,
+    "fit_id_sha256": "e8fc20161d5306bb0bbf7ce9fd71f473b1cc5f1ecf3403d5517b1bc13fa8ae49",
+    "held_id_sha256": "5cc98d5390230bc3ca605fc9dec0fc43695593f7d129fbc8bf615ca330b7b865",
+    "selection_sha256": null
+  },
+  "inner_metrics": {
+    "15": {
+      "accuracy": 0.6935323383084577,
+      "balanced_accuracy": 0.7733671160870546,
+      "macro_f1": 0.6903724129817709,
+      "confusion": [
+        [
+          237,
+          34,
+          3
+        ],
+        [
+          11,
+          156,
+          4
+        ],
+        [
+          64,
+          192,
+          304
+        ]
+      ]
+    },
+    "30": {
+      "accuracy": 0.8348258706467662,
+      "balanced_accuracy": 0.805193285321983,
+      "macro_f1": 0.8070384704524316,
+      "confusion": [
+        [
+          235,
+          6,
+          33
+        ],
+        [
+          11,
+          118,
+          42
+        ],
+        [
+          36,
+          38,
+          486
+        ]
+      ]
+    }
+  },
+  "fit_counts": {
+    "Healthy": 820,
+    "HotCell": 510,
+    "OtherFault": 1685
+  },
+  "weights": {
+    "Healthy": 1.0115967988967896,
+    "HotCell": 1.282712459564209,
+    "OtherFault": 0.7056907415390015
+  },
+  "elapsed_seconds": 33.29188299999987,
+  "files": {
+    "loss.csv": "ee03fab9e38163f679c3a21e32ec3567b31454d6b9153a41a74baf811b6661cb"
+  }
+}

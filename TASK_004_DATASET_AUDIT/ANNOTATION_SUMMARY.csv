@@ -1,0 +1,8 @@
+﻿dataset,annotation,geometry_and_scope,healthy_label,explicit_hotspot_label,severity_and_multilabel
+0,Image-level class directories,No standalone box or mask annotations found,10healthy panel,05hot cell (train); 09hot cell (test),"Severity, multilabel and repairability UNKNOWN"
+1,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
+2,Image-level JSON anomaly_class,Single categorical value per record; no geometry,No-Anomaly,Hot-Spot; Hot-Spot-Multi,Multi in a class name is not a multi-label schema; severity UNKNOWN
+3,"Environmental CSVs, not visible image fault annotations",No local image-to-fault or bounding-box manifest found,UNKNOWN,UNKNOWN,Paper's proposed fault classes are not annotations in this local copy
+4,CSV links paired IR/EL images and electrical measurements by module ID,Open/short circuit are measurement conditions; no box or mask labels found,UNKNOWN,UNKNOWN,Electrical measurements are not class or severity labels
+5,Original instance JSON plus single-class YOLO TXT for dataset_1,"JSON corner quadrilaterals, center and defected_module flag; YOLO panel boxes","defected_module=false (module flag, not validated health ground truth)",UNKNOWN,"Generic boolean flag, not hotspot type/severity. No pixel masks found."
+6,Instance-level YOLO segmentation TXT,Single PV class; normalized polygon vertices on inspected training files; no standalone raster masks,UNKNOWN,UNKNOWN,Dataset title does not establish hotspot or bird-dropping labels; severity UNKNOWN

@@ -1,0 +1,139 @@
+{
+  "design": {
+    "seeds": [
+      42,
+      123,
+      2026
+    ],
+    "lrs": [
+      0.001,
+      0.0003
+    ],
+    "inner_checkpoints": [
+      15,
+      30
+    ],
+    "inner_fold": "1+(outer_fold mod 5)",
+    "selection": "highest mean inner macro-F1 over 3 seeds; within 1e-8 fewer epochs then LR 0.001",
+    "reference": {
+      "lr": 0.001,
+      "epochs": 15,
+      "reuse_seed_42": true
+    },
+    "outer_reuse": "Only when S matches R; reuse identical predictions",
+    "max_train_seconds": 10800,
+    "minimum_available_ram_gib": 4,
+    "minimum_free_disk_gib": 1,
+    "inputs": {
+      "seed": 42,
+      "device": "cpu",
+      "threads": 8,
+      "interop": 1,
+      "workers": 0,
+      "batch": 64,
+      "epochs": 15,
+      "adamw_lr": 0.001,
+      "weight_decay": 0.0001,
+      "convolution_widths": [
+        16,
+        32,
+        64,
+        128
+      ],
+      "kernel": 3,
+      "stride": 1,
+      "padding": 1,
+      "bias": false,
+      "max_pool_after": [
+        1,
+        2,
+        3
+      ],
+      "dropout": 0.2,
+      "adaptive_average_pool": [
+        1,
+        1
+      ],
+      "class_weights": "sqrt(N/(K*n)), mean normalized",
+      "d0_input": "gray_raw/255, bilinear fit to 64x64 and centered edge padding",
+      "d2_input": "gray_raw/255, native H40 W24",
+      "use_augmentation": false,
+      "seed_reset": "each fold",
+      "channels_last": true,
+      "class_order": {
+        "0": [
+          "Healthy",
+          "HotCell",
+          "OtherFault"
+        ],
+        "2": [
+          "Healthy",
+          "CellFamily",
+          "HotSpotFamily",
+          "OtherAnomaly"
+        ]
+      },
+      "smoke_batches": 16,
+      "time_limit_seconds": 10800
+    },
+    "prior_exploration_informed_design": true
+  },
+  "task006_sha256": {
+    "TASK_006_FEATURE_ANALYSIS/manifests/cross_validation_folds.csv": "d26182d672af6f771225730c0ef2d853902cc46246ee242737380445ca1dc75b",
+    "TASK_006_FEATURE_ANALYSIS/manifests/duplicate_groups.csv": "4b88d39cb78b047a5d0c7331dd86465a4b6c2e6074dda19d52e4f5eded12aef6",
+    "TASK_006_FEATURE_ANALYSIS/results/threshold_folds.csv": "ca797f61107541bb842ff1cdb42ef872f7f94979044bd3a35f477278cd4bbb1d",
+    "TASK_006_FEATURE_ANALYSIS/scripts/extract_features.py": "1f4f2881f47dad424b4813e7b45cb8dd54f4e6ec22cf2e01ba502d758e4d7d52",
+    "TASK_006_FEATURE_ANALYSIS/scripts/prepare_subset.py": "cddd1b5406f5a15207b4085b78ce121189a96d6b787e76e983b600818e320712",
+    "TASK_006_FEATURE_ANALYSIS/manifests/dataset_0_training_ids.csv": "94e0a92e925ffefefcc5465634b8e4ca97037394e46f81eaffb6e9a7c6147c64",
+    "TASK_006_FEATURE_ANALYSIS/results/image_integrity_0.csv": "e481b15b6f566d5461b8ca30c9075ed1fcccbc3c1700c5fd0034e52e138e80d6",
+    "TASK_006_FEATURE_ANALYSIS/results/dataset_0_features.csv": "23416e73d7a2a29e211a99523c3cc9db5e5f32ef373b10b0114160f388b74e14",
+    "TASK_006_FEATURE_ANALYSIS/manifests/dataset_2_exploratory_ids.csv": "732a44b3e8515a1f123517bb2cacde7197a0c27566e80016be118806df7f075c",
+    "TASK_006_FEATURE_ANALYSIS/results/image_integrity_2.csv": "fae361b84ee1ec8f42e96caafb64df17618db1b134fa4c4d174b742dc3851421",
+    "TASK_006_FEATURE_ANALYSIS/results/dataset_2_features.csv": "1e6f1f76765a22d30fef4cb89f1262545a428e4b60759fca5fda2174c794e2e0"
+  },
+  "task007_sha256": {
+    "TASK_007_CPU_CNN/README.md": "3e32a069aa0982f80213480989312f20575212453dd2d0cb4251cf09281cc72d",
+    "TASK_007_CPU_CNN/config.json": "00a436b83a8605a53abb1815fdce1a67848eff75a624142f0da56f0d2802599e",
+    "TASK_007_CPU_CNN/preflight.py": "fba5ae6540a261767da6f426c6743ed9a3b04e6076fe81c471f9c775930a6452",
+    "TASK_007_CPU_CNN/train.py": "e1c4d2daa36330a72dfb35d5428eac77f9db8f5235d83c235828393f6f275819",
+    "TASK_007_CPU_CNN/report.py": "6cba2c3603f56872807b13d41c2c5a8025a1e751ca306865af08ebea4e7c5a71",
+    "TASK_007_CPU_CNN/preflight.json": "b215c9e1917bce55e68a6fd78bc1cfb7fa4dc2907745a0b87e722af489019e84",
+    "TASK_007_CPU_CNN/environment.json": "08988fa9673ee1dc31fbf9018a7d4cb447d23f82ffc07efc87154ec7cf5a72ad",
+    "TASK_007_CPU_CNN/metrics/multiclass.csv": "aff297d21d4ed14e0b3f4bb20c7f86aa7509f35b52eaf7285040ad9198e9737c",
+    "TASK_007_CPU_CNN/metrics/confusion.csv": "9ee0644670c392c2d0913256f006d6836987e80f6fcb6cc10fbad6acb3c9aacb",
+    "TASK_007_CPU_CNN/predictions/dataset_0_oof.csv": "8f23750cf34786d5eedd04b97e7894178dd22ffe31b11800fc5a7b52c8d054a9",
+    "TASK_007_CPU_CNN/runs/dataset_0/fold_1/loss.csv": "0260475cbd38aeeb52816f761b174b4857ddde8408e45f02cf65b5b3f88f3cdb",
+    "TASK_007_CPU_CNN/runs/dataset_0/fold_1/oof.csv": "eeeecd25669a6869da5c881dbafe6a77453cb81e58efb54bf5ca7ca52146a92b",
+    "TASK_007_CPU_CNN/runs/dataset_0/fold_1/complete.json": "55507fad255de9f6eba520c893ad979e5509baaf581b306f923f76b93a3b264f",
+    "TASK_007_CPU_CNN/runs/dataset_0/fold_2/loss.csv": "8a949751d999ddfd52867a679c34ac1bba1dd4e3a24f6a7d79ae804a0871c632",
+    "TASK_007_CPU_CNN/runs/dataset_0/fold_2/oof.csv": "ce8b3c77c2070d0e458d9a4d5ca114986fb5b737dbc6abd86aab76ad07e800d5",
+    "TASK_007_CPU_CNN/runs/dataset_0/fold_2/complete.json": "f368b90cf704d99bc83f6da40da359137e7b756bed36ba172788f47b9a696179",
+    "TASK_007_CPU_CNN/runs/dataset_0/fold_3/loss.csv": "6c3cc4e49c65e15ed6ecc231cc7adc3fc3b520ec92b15c04f4cd323ed03febf9",
+    "TASK_007_CPU_CNN/runs/dataset_0/fold_3/oof.csv": "8868cf26fbc6471c6e05b4ff7bf4f829e0dc7813304426c5eb8e403f019012c8",
+    "TASK_007_CPU_CNN/runs/dataset_0/fold_3/complete.json": "65e385d1ac32bdb8a778336edf67202c9e9ee1db1c053d736d297ca8b1877f00",
+    "TASK_007_CPU_CNN/runs/dataset_0/fold_4/loss.csv": "7c1e36c98a3cd92050ab0d9cd0aaff5219aca32e56aefb4e9c074d14e90eb113",
+    "TASK_007_CPU_CNN/runs/dataset_0/fold_4/oof.csv": "0e9d9dd34e886ba6009a9a4c5eb544aa65cb2caf5d90593b6bcfc0d5648fa982",
+    "TASK_007_CPU_CNN/runs/dataset_0/fold_4/complete.json": "a3c1cb2e77ae602d85deed2dc3d82f74731c58fff35a52416ee05c222c47d352",
+    "TASK_007_CPU_CNN/runs/dataset_0/fold_5/loss.csv": "5f3901f834be170f88cb70bf264f68c8de1fa955259cd6445a9a48cc09dcf24f",
+    "TASK_007_CPU_CNN/runs/dataset_0/fold_5/oof.csv": "f340becf9bd8cb242a1173b00146efa39cd1b6d3de860b2ef96b72b7ec185f35",
+    "TASK_007_CPU_CNN/runs/dataset_0/fold_5/complete.json": "a398873b5241a91c369902d1a077f3fe9fa7a8f5ff9b4f89e491c10afad62119",
+    "TASK_007_CPU_CNN/predictions/dataset_2_oof.csv": "680eea63c1b5eacae89537b98b856d8e86e6e2c3ba17b3fe45cefe1366c0969c",
+    "TASK_007_CPU_CNN/runs/dataset_2/fold_1/loss.csv": "15bf3d69810851b55607f7a8798dab4ef69d3208f4308a6e347ea9f6f62ba1ae",
+    "TASK_007_CPU_CNN/runs/dataset_2/fold_1/oof.csv": "40d1923c7e94839fb08ea47a1a33f26b52ca2c978d84e20d466716ef951203d9",
+    "TASK_007_CPU_CNN/runs/dataset_2/fold_1/complete.json": "dcab8679a455aa2040b5b8388b5f72b73fc780c9f51db8eee60fc9ef9160300a",
+    "TASK_007_CPU_CNN/runs/dataset_2/fold_2/loss.csv": "d79d0a92099c6d7742c284dc5b06b00283fff4f3905f1921e508ef0a69583763",
+    "TASK_007_CPU_CNN/runs/dataset_2/fold_2/oof.csv": "b75a46a424f1763122903358907c5f3586702417bc8e499c0895584c7a7ca9d6",
+    "TASK_007_CPU_CNN/runs/dataset_2/fold_2/complete.json": "a766b2d4ff319f7169f4e16cda47a0fc2850f350305dc016d8ff88f0a0e61ff7",
+    "TASK_007_CPU_CNN/runs/dataset_2/fold_3/loss.csv": "f3b3b3db4e9c3d20ab341133c7465be3e2b2512558959bcfb3dce0eb34d5847f",
+    "TASK_007_CPU_CNN/runs/dataset_2/fold_3/oof.csv": "8765a8623584445231db1e97378bbb87e5ec70242a0095a7506a1b81c01d1b79",
+    "TASK_007_CPU_CNN/runs/dataset_2/fold_3/complete.json": "9d750ce000e8a8b82aa9d679938c9e2a54a0e9efa8576e5f5525e58cf7009eca",
+    "TASK_007_CPU_CNN/runs/dataset_2/fold_4/loss.csv": "bb9cfea5fdc94aaa79f716e35df193ae12118756998990fabddb8c71a9f2186b",
+    "TASK_007_CPU_CNN/runs/dataset_2/fold_4/oof.csv": "2e1b0f666bc1158491907149593e2aea675198583e9466664b20f576f748e091",
+    "TASK_007_CPU_CNN/runs/dataset_2/fold_4/complete.json": "6508b69847fe509bde837efa46cd58d9fcd3034289614748b07a04ee7b956d58",
+    "TASK_007_CPU_CNN/runs/dataset_2/fold_5/loss.csv": "af560b292b61a2d0bff340fb558a55e4c422213038230b954c7b0c2f5848829c",
+    "TASK_007_CPU_CNN/runs/dataset_2/fold_5/oof.csv": "ca49bd6427fb87d6594d518dc20e4bcec9fd8c68a4bd7e201d04b51c20803e60",
+    "TASK_007_CPU_CNN/runs/dataset_2/fold_5/complete.json": "cd70549ff96a90e170eaa8b8a16dc239e86fd32b12c9fade9e4e9a7047e01ec5"
+  },
+  "driver_sha256": "09553ec56bcedaa4f607945e70bcce84cb303d84aaf71a4d3875275981db705b",
+  "protocol_sha256": "6cda9340b8a996fbb29104f0977e15865e83b590f4e40862d8c47a07f8d20c7a"
+}

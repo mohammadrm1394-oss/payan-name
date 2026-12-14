@@ -26,3 +26,12 @@ Thumbs.db
 /primery_yolo/runs/detect/*/*
 !/primery_yolo/runs/detect/train-5/results.csv
 !/primery_yolo/runs/detect/train-5/results.png
+
+# Local experiment environments and caches; keep reports and fold metadata visible.
+/TASK_007_CPU_CNN/.venv/
+/TASK_007_CPU_CNN/tmp/
+/TASK_008_CNN_STABILITY/tmp/
+/TASK_008_CNN_STABILITY/pycache/
+/TASK_008_CNN_STABILITY/torch_cache/
+/TASK_008_CNN_STABILITY/cache/
+/TASK_007_CPU_CNN/install.log

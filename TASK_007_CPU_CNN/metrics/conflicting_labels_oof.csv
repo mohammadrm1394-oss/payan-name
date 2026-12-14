@@ -1,0 +1,3 @@
+dataset,image_id,fold,cv_group,original_label,mapped_label,true_class,predicted_class,p_Healthy,p_CellFamily,p_HotSpotFamily,p_OtherAnomaly
+2,3915,2,3915,Cell-Multi,CellFamily,CellFamily,OtherAnomaly,0.0002544648596085608,0.04175639897584915,0.03010987862944603,0.9278793334960938
+2,7027,2,3915,Cracking,OtherAnomaly,OtherAnomaly,OtherAnomaly,0.0002544648596085608,0.04175639897584915,0.03010987862944603,0.9278793334960938

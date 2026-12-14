@@ -1,0 +1,13 @@
+image_id,fold,seed,procedure,original_label,true_class,predicted_class
+3915,2,42,R,Cell-Multi,CellFamily,OtherAnomaly
+7027,2,42,R,Cracking,OtherAnomaly,OtherAnomaly
+3915,2,42,S,Cell-Multi,CellFamily,OtherAnomaly
+7027,2,42,S,Cracking,OtherAnomaly,OtherAnomaly
+3915,2,123,R,Cell-Multi,CellFamily,CellFamily
+7027,2,123,R,Cracking,OtherAnomaly,CellFamily
+3915,2,123,S,Cell-Multi,CellFamily,OtherAnomaly
+7027,2,123,S,Cracking,OtherAnomaly,OtherAnomaly
+3915,2,2026,R,Cell-Multi,CellFamily,OtherAnomaly
+7027,2,2026,R,Cracking,OtherAnomaly,OtherAnomaly
+3915,2,2026,S,Cell-Multi,CellFamily,OtherAnomaly
+7027,2,2026,S,Cracking,OtherAnomaly,OtherAnomaly

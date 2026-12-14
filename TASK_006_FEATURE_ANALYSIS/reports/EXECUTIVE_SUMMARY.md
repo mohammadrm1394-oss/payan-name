@@ -1,0 +1,7 @@
+# TASK-006: statistical features and classical hotspot feasibility
+
+Dataset 0 (5,025 images): hot_cell_vs_healthy — gray_raw/max_local3_minus_median; f1=0.840, precision=0.829, recall=0.852, specificity=0.890, fpr=0.110, roc_auc=0.947, pr_auc=0.936; TN/FP/FN/TP=1218/150/126/726. Leading marginal feature: gray_raw/max_local3_minus_median (higher, AUC 0.948, Cliff’s delta +0.895). Most difficult pairs: hot cell vs bottom dirt: ceiling among screened features 0.876 (gray_raw/compactness_k2); hot cell vs string short circuit: ceiling among screened features 0.879 (gray_raw/gradient_mean); hot cell vs Debris cover: ceiling among screened features 0.900 (gray_raw/max_local5_minus_median).
+
+Dataset 2 (6,000 images): A_hotspot_vs_healthy — gray_raw/max_local3_minus_median; f1=0.230, precision=0.338, recall=0.174, specificity=0.983, fpr=0.017, roc_auc=0.736, pr_auc=0.158; TN/FP/FN/TP=2949/51/123/26. Leading marginal feature: gray_raw/max (higher, AUC 0.743, Cliff’s delta +0.487). Most difficult pairs: Cell vs Vegetation: ceiling among screened features 0.667 (gray_raw/p99); Hot-Spot vs Shadowing: ceiling among screened features 0.696 (gray_raw/skewness); Cell-Multi vs Soiling: ceiling among screened features 0.728 (gray_robust/entropy).
+
+The rule can serve as a lightweight comparator against healthy reference labels. Trigger rates and class overlap show where it cannot establish hotspot specificity. The two datasets were handled independently and no deployment threshold was selected.

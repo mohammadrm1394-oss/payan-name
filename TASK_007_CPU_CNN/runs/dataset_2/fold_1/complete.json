@@ -1,0 +1,26 @@
+{
+  "experiment_hash": "01ec0e4dd5a698a8f20c2f94c68466db24dbf2afe014b79c444d6ace25b70503",
+  "trainable_parameters": 97908,
+  "state_dict_bytes": 402133,
+  "training_seconds": 7.552948999999899,
+  "n_training": 4800,
+  "n_held": 1200,
+  "class_weights": {
+    "Healthy": 0.4692170023918152,
+    "CellFamily": 0.8343695998191833,
+    "HotSpotFamily": 2.1072006225585938,
+    "OtherAnomaly": 0.5892125964164734
+  },
+  "training_counts": {
+    "Healthy": 2400,
+    "CellFamily": 759,
+    "HotSpotFamily": 119,
+    "OtherAnomaly": 1522
+  },
+  "inference": null,
+  "sha256": {
+    "final_state.pt": "1debf15fb16652daeef7bdd95f0192616620a58b177e917a1bc672d9313cd9ef",
+    "oof.csv": "40d1923c7e94839fb08ea47a1a33f26b52ca2c978d84e20d466716ef951203d9",
+    "loss.csv": "15bf3d69810851b55607f7a8798dab4ef69d3208f4308a6e347ea9f6f62ba1ae"
+  }
+}

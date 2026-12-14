@@ -1,0 +1,49 @@
+﻿dataset,comparison,representation,feature,image_id,label,example_type,held_fold,oof_score
+0,hot_cell_vs_healthy,gray_raw,max_local3_minus_median,DJI_20231114150636_0145_T_000007,hot cell,missed candidate,1,0.11592571750140687
+0,hot_cell_vs_healthy,gray_raw,max_local3_minus_median,DJI_20231114114808_0031_T_000002,hot cell,missed candidate,3,0.1277433877321328
+0,hot_cell_vs_healthy,gray_raw,max_local3_minus_median,DJI_20231114114811_0032_T_000002,hot cell,missed candidate,3,0.16150815981992123
+0,hot_cell_vs_healthy,gray_raw,max_local3_minus_median,DJI_20230223104106_0184_T_000001,hot cell,missed candidate,5,0.16732394366197184
+0,hot_cell_vs_healthy,gray_raw,max_local3_minus_median,DJI_20230228134045_0749_T_000009,healthy panel,healthy trigger,2,0.8248873873873874
+0,hot_cell_vs_healthy,gray_raw,max_local3_minus_median,DJI_20230228141827_0287_T_000004,healthy panel,healthy trigger,4,0.8236619718309859
+0,hot_cell_vs_healthy,gray_raw,max_local3_minus_median,DJI_20230228134949_0926_T_000004,healthy panel,healthy trigger,1,0.8131682611142375
+0,hot_cell_vs_healthy,gray_raw,max_local3_minus_median,DJI_20230228134045_0749_T_000010,healthy panel,healthy trigger,2,0.8001126126126126
+0,hot_cell_vs_healthy,gray_raw,max_local3_minus_median,DJI_20230222131739_0687_T_000006,string short circuit,competing fault trigger,4,0.9994366197183099
+0,hot_cell_vs_healthy,gray_raw,max_local3_minus_median,DJI_20230223105002_0435_T_000001,shadow,competing fault trigger,4,0.9977464788732394
+0,hot_cell_vs_healthy,gray_raw,max_local3_minus_median,DJI_20230222131634_0660_T_000005,string short circuit,competing fault trigger,4,0.9966197183098592
+0,hot_cell_vs_healthy,gray_raw,max_local3_minus_median,DJI_20231121165214_0587_T_000001,shadow,competing fault trigger,3,0.996060776589758
+2,A_hotspot_vs_healthy,gray_raw,max_local3_minus_median,6788,Hot-Spot,missed candidate,2,0.050595238095238096
+2,A_hotspot_vs_healthy,gray_raw,max_local3_minus_median,6728,Hot-Spot,missed candidate,3,0.10321556173084558
+2,A_hotspot_vs_healthy,gray_raw,max_local3_minus_median,6942,Hot-Spot,missed candidate,4,0.19491861849940453
+2,A_hotspot_vs_healthy,gray_raw,max_local3_minus_median,7993,Hot-Spot-Multi,missed candidate,1,0.2127828503374355
+2,A_hotspot_vs_healthy,gray_raw,max_local3_minus_median,11174,No-Anomaly,healthy trigger,1,1.0
+2,A_hotspot_vs_healthy,gray_raw,max_local3_minus_median,18607,No-Anomaly,healthy trigger,1,1.0
+2,A_hotspot_vs_healthy,gray_raw,max_local3_minus_median,10940,No-Anomaly,healthy trigger,1,0.999206034140532
+2,A_hotspot_vs_healthy,gray_raw,max_local3_minus_median,13807,No-Anomaly,healthy trigger,5,0.9988090512107979
+2,A_hotspot_vs_healthy,gray_raw,max_local3_minus_median,1726,Diode,competing fault trigger,1,1.0
+2,A_hotspot_vs_healthy,gray_raw,max_local3_minus_median,2651,Shadowing,competing fault trigger,1,1.0
+2,A_hotspot_vs_healthy,gray_raw,max_local3_minus_median,2741,Shadowing,competing fault trigger,1,1.0
+2,A_hotspot_vs_healthy,gray_raw,max_local3_minus_median,3212,Shadowing,competing fault trigger,1,1.0
+2,B_cell_vs_healthy,gray_raw,max_minus_median,6170,Cell,missed candidate,3,0.08895220006331117
+2,B_cell_vs_healthy,gray_raw,max_minus_median,6028,Cell,missed candidate,4,0.09069325735992402
+2,B_cell_vs_healthy,gray_raw,max_minus_median,4259,Cell-Multi,missed candidate,4,0.12408990186767964
+2,B_cell_vs_healthy,gray_raw,max_minus_median,6576,Cell,missed candidate,4,0.12408990186767964
+2,B_cell_vs_healthy,gray_raw,max_minus_median,18607,No-Anomaly,healthy trigger,1,0.9946185501741057
+2,B_cell_vs_healthy,gray_raw,max_minus_median,11174,No-Anomaly,healthy trigger,1,0.9879708768597657
+2,B_cell_vs_healthy,gray_raw,max_minus_median,14987,No-Anomaly,healthy trigger,3,0.9829059829059829
+2,B_cell_vs_healthy,gray_raw,max_minus_median,11131,No-Anomaly,healthy trigger,5,0.977366255144033
+2,B_cell_vs_healthy,gray_raw,max_minus_median,7446,Cracking,competing fault trigger,5,0.9993668882557771
+2,B_cell_vs_healthy,gray_raw,max_minus_median,7903,Cracking,competing fault trigger,2,0.9957278481012658
+2,B_cell_vs_healthy,gray_raw,max_minus_median,9553,Vegetation,competing fault trigger,4,0.9957264957264957
+2,B_cell_vs_healthy,gray_raw,max_minus_median,9010,Vegetation,competing fault trigger,2,0.9954113924050633
+2,C_all_four_vs_healthy,gray_raw,max_minus_median,6728,Hot-Spot,missed candidate,3,0.05841976815131177
+2,C_all_four_vs_healthy,gray_raw,max_minus_median,6788,Hot-Spot,missed candidate,2,0.06067073170731707
+2,C_all_four_vs_healthy,gray_raw,max_minus_median,6170,Cell,missed candidate,3,0.0860280658938377
+2,C_all_four_vs_healthy,gray_raw,max_minus_median,6028,Cell,missed candidate,4,0.08801098230628432
+2,C_all_four_vs_healthy,gray_raw,max_minus_median,18607,No-Anomaly,healthy trigger,1,0.9948139109212935
+2,C_all_four_vs_healthy,gray_raw,max_minus_median,11174,No-Anomaly,healthy trigger,1,0.9884075655887736
+2,C_all_four_vs_healthy,gray_raw,max_minus_median,14987,No-Anomaly,healthy trigger,3,0.9835265405735204
+2,C_all_four_vs_healthy,gray_raw,max_minus_median,11131,No-Anomaly,healthy trigger,5,0.9781879194630873
+2,C_all_four_vs_healthy,gray_raw,max_minus_median,7446,Cracking,competing fault trigger,5,0.9993898718730934
+2,C_all_four_vs_healthy,gray_raw,max_minus_median,7903,Cracking,competing fault trigger,2,0.9958841463414634
+2,C_all_four_vs_healthy,gray_raw,max_minus_median,9553,Vegetation,competing fault trigger,4,0.9958816351433801
+2,C_all_four_vs_healthy,gray_raw,max_minus_median,9010,Vegetation,competing fault trigger,2,0.995579268292683
