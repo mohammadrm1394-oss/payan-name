@@ -1,0 +1,20 @@
+[
+  {
+    "archive": "D:\\DARSI\\payan-name\\TASK_007_CPU_CNN\\TASK_007_REPORTS.zip",
+    "bytes": 196178,
+    "sha256": "f9f685153757fbfc4dc2c53973469ce4477fe6a4ec0d6c3339ec3a91016fe19d",
+    "members": 31
+  },
+  {
+    "archive": "D:\\DARSI\\payan-name\\TASK_007_CPU_CNN\\TASK_007_PREDICTIONS.zip",
+    "bytes": 483890,
+    "sha256": "46a26a600f3dcb1e4f669d4353c904d9a74adf46ea5423d6a1bc52abc4d96a40",
+    "members": 2
+  },
+  {
+    "archive": "D:\\DARSI\\payan-name\\TASK_007_CPU_CNN\\TASK_007_FIGURES.zip",
+    "bytes": 165822,
+    "sha256": "c01fc36d0d18385d882bdbf5e54025b6fba86d66f559e2f0103882ca4647f1a6",
+    "members": 4
+  }
+]

@@ -1,0 +1,6 @@
+dataset,original_label,target,support,argmax_recall,correct
+0,hot cell,HotCell,852,0.681924882629108,581
+2,Cell,CellFamily,563,0.48312611012433393,272
+2,Cell-Multi,CellFamily,386,0.4533678756476684,175
+2,Hot-Spot,HotSpotFamily,75,0.5466666666666666,41
+2,Hot-Spot-Multi,HotSpotFamily,74,0.6756756756756757,50

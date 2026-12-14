@@ -1,0 +1,20 @@
+[
+  {
+    "path": "D:\\DARSI\\payan-name\\TASK_008_CNN_STABILITY\\TASK_008_REPORTS.zip",
+    "bytes": 266748,
+    "sha256": "d4e99dd710a5b860eed90c567caea1d54281b2d47e15739f88b6a17ad955acff",
+    "members": 133
+  },
+  {
+    "path": "D:\\DARSI\\payan-name\\TASK_008_CNN_STABILITY\\TASK_008_PREDICTIONS.zip",
+    "bytes": 2987724,
+    "sha256": "b4868bdaa83775baa17ae80cf9d35cc3e64e44ba06ca80cdf2a500045ea2948e",
+    "members": 2
+  },
+  {
+    "path": "D:\\DARSI\\payan-name\\TASK_008_CNN_STABILITY\\TASK_008_FIGURES.zip",
+    "bytes": 920112,
+    "sha256": "3263efc2929be2210c38a0860267a39012ad64f1b9dee53eb33945d1e3109fec",
+    "members": 11
+  }
+]

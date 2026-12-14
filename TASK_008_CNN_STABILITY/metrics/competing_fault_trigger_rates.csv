@@ -1,0 +1,1189 @@
+dataset,procedure,seed,scope,comparison,original_label,n,argmax_triggers,argmax_rate,p05_triggers,p05_rate
+0,R,42,pooled,hot_cell_vs_healthy,Debris cover,369,49,0.13279132791327913,43,0.11653116531165311
+0,R,42,pooled,hot_cell_vs_healthy,bottom dirt,340,47,0.13823529411764707,40,0.11764705882352941
+0,R,42,pooled,hot_cell_vs_healthy,break,118,30,0.2542372881355932,30,0.2542372881355932
+0,R,42,pooled,hot_cell_vs_healthy,junction box heat,720,54,0.075,50,0.06944444444444445
+0,R,42,pooled,hot_cell_vs_healthy,shadow,273,17,0.06227106227106227,16,0.05860805860805861
+0,R,42,pooled,hot_cell_vs_healthy,short circuit panel,385,12,0.03116883116883117,12,0.03116883116883117
+0,R,42,pooled,hot_cell_vs_healthy,string short circuit,64,20,0.3125,20,0.3125
+0,R,42,pooled,hot_cell_vs_healthy,substring open circuit,536,17,0.03171641791044776,14,0.026119402985074626
+0,R,42,1,hot_cell_vs_healthy,Debris cover,74,4,0.05405405405405406,4,0.05405405405405406
+0,R,42,1,hot_cell_vs_healthy,bottom dirt,68,14,0.20588235294117646,13,0.19117647058823528
+0,R,42,1,hot_cell_vs_healthy,break,24,4,0.16666666666666666,4,0.16666666666666666
+0,R,42,1,hot_cell_vs_healthy,junction box heat,144,6,0.041666666666666664,6,0.041666666666666664
+0,R,42,1,hot_cell_vs_healthy,shadow,55,1,0.01818181818181818,1,0.01818181818181818
+0,R,42,1,hot_cell_vs_healthy,short circuit panel,77,0,0.0,0,0.0
+0,R,42,1,hot_cell_vs_healthy,string short circuit,13,5,0.38461538461538464,5,0.38461538461538464
+0,R,42,1,hot_cell_vs_healthy,substring open circuit,107,1,0.009345794392523364,1,0.009345794392523364
+0,R,42,2,hot_cell_vs_healthy,Debris cover,74,2,0.02702702702702703,2,0.02702702702702703
+0,R,42,2,hot_cell_vs_healthy,bottom dirt,68,3,0.04411764705882353,3,0.04411764705882353
+0,R,42,2,hot_cell_vs_healthy,break,24,0,0.0,0,0.0
+0,R,42,2,hot_cell_vs_healthy,junction box heat,144,0,0.0,0,0.0
+0,R,42,2,hot_cell_vs_healthy,shadow,54,1,0.018518518518518517,1,0.018518518518518517
+0,R,42,2,hot_cell_vs_healthy,short circuit panel,77,0,0.0,0,0.0
+0,R,42,2,hot_cell_vs_healthy,string short circuit,13,0,0.0,0,0.0
+0,R,42,2,hot_cell_vs_healthy,substring open circuit,107,0,0.0,0,0.0
+0,R,42,3,hot_cell_vs_healthy,Debris cover,74,25,0.33783783783783783,21,0.28378378378378377
+0,R,42,3,hot_cell_vs_healthy,bottom dirt,68,28,0.4117647058823529,22,0.3235294117647059
+0,R,42,3,hot_cell_vs_healthy,break,24,16,0.6666666666666666,16,0.6666666666666666
+0,R,42,3,hot_cell_vs_healthy,junction box heat,144,46,0.3194444444444444,42,0.2916666666666667
+0,R,42,3,hot_cell_vs_healthy,shadow,55,14,0.2545454545454545,13,0.23636363636363636
+0,R,42,3,hot_cell_vs_healthy,short circuit panel,77,9,0.11688311688311688,9,0.11688311688311688
+0,R,42,3,hot_cell_vs_healthy,string short circuit,13,8,0.6153846153846154,8,0.6153846153846154
+0,R,42,3,hot_cell_vs_healthy,substring open circuit,107,13,0.12149532710280374,11,0.102803738317757
+0,R,42,4,hot_cell_vs_healthy,Debris cover,73,11,0.1506849315068493,10,0.136986301369863
+0,R,42,4,hot_cell_vs_healthy,bottom dirt,68,2,0.029411764705882353,2,0.029411764705882353
+0,R,42,4,hot_cell_vs_healthy,break,23,6,0.2608695652173913,6,0.2608695652173913
+0,R,42,4,hot_cell_vs_healthy,junction box heat,144,2,0.013888888888888888,2,0.013888888888888888
+0,R,42,4,hot_cell_vs_healthy,shadow,55,0,0.0,0,0.0
+0,R,42,4,hot_cell_vs_healthy,short circuit panel,77,0,0.0,0,0.0
+0,R,42,4,hot_cell_vs_healthy,string short circuit,13,4,0.3076923076923077,4,0.3076923076923077
+0,R,42,4,hot_cell_vs_healthy,substring open circuit,107,3,0.028037383177570093,2,0.018691588785046728
+0,R,42,5,hot_cell_vs_healthy,Debris cover,74,7,0.0945945945945946,6,0.08108108108108109
+0,R,42,5,hot_cell_vs_healthy,bottom dirt,68,0,0.0,0,0.0
+0,R,42,5,hot_cell_vs_healthy,break,23,4,0.17391304347826086,4,0.17391304347826086
+0,R,42,5,hot_cell_vs_healthy,junction box heat,144,0,0.0,0,0.0
+0,R,42,5,hot_cell_vs_healthy,shadow,54,1,0.018518518518518517,1,0.018518518518518517
+0,R,42,5,hot_cell_vs_healthy,short circuit panel,77,3,0.03896103896103896,3,0.03896103896103896
+0,R,42,5,hot_cell_vs_healthy,string short circuit,12,3,0.25,3,0.25
+0,R,42,5,hot_cell_vs_healthy,substring open circuit,108,0,0.0,0,0.0
+0,R,123,pooled,hot_cell_vs_healthy,Debris cover,369,13,0.03523035230352303,12,0.032520325203252036
+0,R,123,pooled,hot_cell_vs_healthy,bottom dirt,340,13,0.03823529411764706,12,0.03529411764705882
+0,R,123,pooled,hot_cell_vs_healthy,break,118,15,0.1271186440677966,15,0.1271186440677966
+0,R,123,pooled,hot_cell_vs_healthy,junction box heat,720,3,0.004166666666666667,3,0.004166666666666667
+0,R,123,pooled,hot_cell_vs_healthy,shadow,273,5,0.018315018315018316,5,0.018315018315018316
+0,R,123,pooled,hot_cell_vs_healthy,short circuit panel,385,9,0.023376623376623377,9,0.023376623376623377
+0,R,123,pooled,hot_cell_vs_healthy,string short circuit,64,11,0.171875,10,0.15625
+0,R,123,pooled,hot_cell_vs_healthy,substring open circuit,536,5,0.009328358208955223,3,0.005597014925373134
+0,R,123,1,hot_cell_vs_healthy,Debris cover,74,7,0.0945945945945946,6,0.08108108108108109
+0,R,123,1,hot_cell_vs_healthy,bottom dirt,68,2,0.029411764705882353,2,0.029411764705882353
+0,R,123,1,hot_cell_vs_healthy,break,24,3,0.125,3,0.125
+0,R,123,1,hot_cell_vs_healthy,junction box heat,144,0,0.0,0,0.0
+0,R,123,1,hot_cell_vs_healthy,shadow,55,1,0.01818181818181818,1,0.01818181818181818
+0,R,123,1,hot_cell_vs_healthy,short circuit panel,77,3,0.03896103896103896,3,0.03896103896103896
+0,R,123,1,hot_cell_vs_healthy,string short circuit,13,4,0.3076923076923077,4,0.3076923076923077
+0,R,123,1,hot_cell_vs_healthy,substring open circuit,107,0,0.0,0,0.0
+0,R,123,2,hot_cell_vs_healthy,Debris cover,74,4,0.05405405405405406,4,0.05405405405405406
+0,R,123,2,hot_cell_vs_healthy,bottom dirt,68,8,0.11764705882352941,7,0.10294117647058823
+0,R,123,2,hot_cell_vs_healthy,break,24,7,0.2916666666666667,7,0.2916666666666667
+0,R,123,2,hot_cell_vs_healthy,junction box heat,144,2,0.013888888888888888,2,0.013888888888888888
+0,R,123,2,hot_cell_vs_healthy,shadow,54,4,0.07407407407407407,4,0.07407407407407407
+0,R,123,2,hot_cell_vs_healthy,short circuit panel,77,4,0.05194805194805195,4,0.05194805194805195
+0,R,123,2,hot_cell_vs_healthy,string short circuit,13,5,0.38461538461538464,4,0.3076923076923077
+0,R,123,2,hot_cell_vs_healthy,substring open circuit,107,3,0.028037383177570093,3,0.028037383177570093
+0,R,123,3,hot_cell_vs_healthy,Debris cover,74,0,0.0,0,0.0
+0,R,123,3,hot_cell_vs_healthy,bottom dirt,68,0,0.0,0,0.0
+0,R,123,3,hot_cell_vs_healthy,break,24,2,0.08333333333333333,2,0.08333333333333333
+0,R,123,3,hot_cell_vs_healthy,junction box heat,144,1,0.006944444444444444,1,0.006944444444444444
+0,R,123,3,hot_cell_vs_healthy,shadow,55,0,0.0,0,0.0
+0,R,123,3,hot_cell_vs_healthy,short circuit panel,77,1,0.012987012987012988,1,0.012987012987012988
+0,R,123,3,hot_cell_vs_healthy,string short circuit,13,2,0.15384615384615385,2,0.15384615384615385
+0,R,123,3,hot_cell_vs_healthy,substring open circuit,107,0,0.0,0,0.0
+0,R,123,4,hot_cell_vs_healthy,Debris cover,73,0,0.0,0,0.0
+0,R,123,4,hot_cell_vs_healthy,bottom dirt,68,1,0.014705882352941176,1,0.014705882352941176
+0,R,123,4,hot_cell_vs_healthy,break,23,0,0.0,0,0.0
+0,R,123,4,hot_cell_vs_healthy,junction box heat,144,0,0.0,0,0.0
+0,R,123,4,hot_cell_vs_healthy,shadow,55,0,0.0,0,0.0
+0,R,123,4,hot_cell_vs_healthy,short circuit panel,77,0,0.0,0,0.0
+0,R,123,4,hot_cell_vs_healthy,string short circuit,13,0,0.0,0,0.0
+0,R,123,4,hot_cell_vs_healthy,substring open circuit,107,2,0.018691588785046728,0,0.0
+0,R,123,5,hot_cell_vs_healthy,Debris cover,74,2,0.02702702702702703,2,0.02702702702702703
+0,R,123,5,hot_cell_vs_healthy,bottom dirt,68,2,0.029411764705882353,2,0.029411764705882353
+0,R,123,5,hot_cell_vs_healthy,break,23,3,0.13043478260869565,3,0.13043478260869565
+0,R,123,5,hot_cell_vs_healthy,junction box heat,144,0,0.0,0,0.0
+0,R,123,5,hot_cell_vs_healthy,shadow,54,0,0.0,0,0.0
+0,R,123,5,hot_cell_vs_healthy,short circuit panel,77,1,0.012987012987012988,1,0.012987012987012988
+0,R,123,5,hot_cell_vs_healthy,string short circuit,12,0,0.0,0,0.0
+0,R,123,5,hot_cell_vs_healthy,substring open circuit,108,0,0.0,0,0.0
+0,R,2026,pooled,hot_cell_vs_healthy,Debris cover,369,35,0.0948509485094851,26,0.07046070460704607
+0,R,2026,pooled,hot_cell_vs_healthy,bottom dirt,340,33,0.09705882352941177,26,0.07647058823529412
+0,R,2026,pooled,hot_cell_vs_healthy,break,118,15,0.1271186440677966,15,0.1271186440677966
+0,R,2026,pooled,hot_cell_vs_healthy,junction box heat,720,16,0.022222222222222223,15,0.020833333333333332
+0,R,2026,pooled,hot_cell_vs_healthy,shadow,273,11,0.040293040293040296,10,0.03663003663003663
+0,R,2026,pooled,hot_cell_vs_healthy,short circuit panel,385,8,0.02077922077922078,8,0.02077922077922078
+0,R,2026,pooled,hot_cell_vs_healthy,string short circuit,64,14,0.21875,14,0.21875
+0,R,2026,pooled,hot_cell_vs_healthy,substring open circuit,536,9,0.016791044776119403,9,0.016791044776119403
+0,R,2026,1,hot_cell_vs_healthy,Debris cover,74,0,0.0,0,0.0
+0,R,2026,1,hot_cell_vs_healthy,bottom dirt,68,0,0.0,0,0.0
+0,R,2026,1,hot_cell_vs_healthy,break,24,1,0.041666666666666664,1,0.041666666666666664
+0,R,2026,1,hot_cell_vs_healthy,junction box heat,144,0,0.0,0,0.0
+0,R,2026,1,hot_cell_vs_healthy,shadow,55,0,0.0,0,0.0
+0,R,2026,1,hot_cell_vs_healthy,short circuit panel,77,0,0.0,0,0.0
+0,R,2026,1,hot_cell_vs_healthy,string short circuit,13,1,0.07692307692307693,1,0.07692307692307693
+0,R,2026,1,hot_cell_vs_healthy,substring open circuit,107,0,0.0,0,0.0
+0,R,2026,2,hot_cell_vs_healthy,Debris cover,74,9,0.12162162162162163,7,0.0945945945945946
+0,R,2026,2,hot_cell_vs_healthy,bottom dirt,68,24,0.35294117647058826,20,0.29411764705882354
+0,R,2026,2,hot_cell_vs_healthy,break,24,4,0.16666666666666666,4,0.16666666666666666
+0,R,2026,2,hot_cell_vs_healthy,junction box heat,144,7,0.04861111111111111,7,0.04861111111111111
+0,R,2026,2,hot_cell_vs_healthy,shadow,54,3,0.05555555555555555,3,0.05555555555555555
+0,R,2026,2,hot_cell_vs_healthy,short circuit panel,77,1,0.012987012987012988,1,0.012987012987012988
+0,R,2026,2,hot_cell_vs_healthy,string short circuit,13,1,0.07692307692307693,1,0.07692307692307693
+0,R,2026,2,hot_cell_vs_healthy,substring open circuit,107,1,0.009345794392523364,1,0.009345794392523364
+0,R,2026,3,hot_cell_vs_healthy,Debris cover,74,10,0.13513513513513514,7,0.0945945945945946
+0,R,2026,3,hot_cell_vs_healthy,bottom dirt,68,0,0.0,0,0.0
+0,R,2026,3,hot_cell_vs_healthy,break,24,1,0.041666666666666664,1,0.041666666666666664
+0,R,2026,3,hot_cell_vs_healthy,junction box heat,144,6,0.041666666666666664,5,0.034722222222222224
+0,R,2026,3,hot_cell_vs_healthy,shadow,55,2,0.03636363636363636,1,0.01818181818181818
+0,R,2026,3,hot_cell_vs_healthy,short circuit panel,77,0,0.0,0,0.0
+0,R,2026,3,hot_cell_vs_healthy,string short circuit,13,4,0.3076923076923077,4,0.3076923076923077
+0,R,2026,3,hot_cell_vs_healthy,substring open circuit,107,0,0.0,0,0.0
+0,R,2026,4,hot_cell_vs_healthy,Debris cover,73,6,0.0821917808219178,5,0.0684931506849315
+0,R,2026,4,hot_cell_vs_healthy,bottom dirt,68,3,0.04411764705882353,1,0.014705882352941176
+0,R,2026,4,hot_cell_vs_healthy,break,23,5,0.21739130434782608,5,0.21739130434782608
+0,R,2026,4,hot_cell_vs_healthy,junction box heat,144,0,0.0,0,0.0
+0,R,2026,4,hot_cell_vs_healthy,shadow,55,3,0.05454545454545454,3,0.05454545454545454
+0,R,2026,4,hot_cell_vs_healthy,short circuit panel,77,7,0.09090909090909091,7,0.09090909090909091
+0,R,2026,4,hot_cell_vs_healthy,string short circuit,13,6,0.46153846153846156,6,0.46153846153846156
+0,R,2026,4,hot_cell_vs_healthy,substring open circuit,107,7,0.06542056074766354,7,0.06542056074766354
+0,R,2026,5,hot_cell_vs_healthy,Debris cover,74,10,0.13513513513513514,7,0.0945945945945946
+0,R,2026,5,hot_cell_vs_healthy,bottom dirt,68,6,0.08823529411764706,5,0.07352941176470588
+0,R,2026,5,hot_cell_vs_healthy,break,23,4,0.17391304347826086,4,0.17391304347826086
+0,R,2026,5,hot_cell_vs_healthy,junction box heat,144,3,0.020833333333333332,3,0.020833333333333332
+0,R,2026,5,hot_cell_vs_healthy,shadow,54,3,0.05555555555555555,3,0.05555555555555555
+0,R,2026,5,hot_cell_vs_healthy,short circuit panel,77,0,0.0,0,0.0
+0,R,2026,5,hot_cell_vs_healthy,string short circuit,12,2,0.16666666666666666,2,0.16666666666666666
+0,R,2026,5,hot_cell_vs_healthy,substring open circuit,108,1,0.009259259259259259,1,0.009259259259259259
+0,S,42,pooled,hot_cell_vs_healthy,Debris cover,369,24,0.06504065040650407,22,0.05962059620596206
+0,S,42,pooled,hot_cell_vs_healthy,bottom dirt,340,27,0.07941176470588235,27,0.07941176470588235
+0,S,42,pooled,hot_cell_vs_healthy,break,118,21,0.17796610169491525,21,0.17796610169491525
+0,S,42,pooled,hot_cell_vs_healthy,junction box heat,720,20,0.027777777777777776,12,0.016666666666666666
+0,S,42,pooled,hot_cell_vs_healthy,shadow,273,12,0.04395604395604396,10,0.03663003663003663
+0,S,42,pooled,hot_cell_vs_healthy,short circuit panel,385,9,0.023376623376623377,9,0.023376623376623377
+0,S,42,pooled,hot_cell_vs_healthy,string short circuit,64,15,0.234375,15,0.234375
+0,S,42,pooled,hot_cell_vs_healthy,substring open circuit,536,5,0.009328358208955223,3,0.005597014925373134
+0,S,42,1,hot_cell_vs_healthy,Debris cover,74,1,0.013513513513513514,1,0.013513513513513514
+0,S,42,1,hot_cell_vs_healthy,bottom dirt,68,1,0.014705882352941176,1,0.014705882352941176
+0,S,42,1,hot_cell_vs_healthy,break,24,2,0.08333333333333333,2,0.08333333333333333
+0,S,42,1,hot_cell_vs_healthy,junction box heat,144,0,0.0,0,0.0
+0,S,42,1,hot_cell_vs_healthy,shadow,55,1,0.01818181818181818,1,0.01818181818181818
+0,S,42,1,hot_cell_vs_healthy,short circuit panel,77,0,0.0,0,0.0
+0,S,42,1,hot_cell_vs_healthy,string short circuit,13,2,0.15384615384615385,2,0.15384615384615385
+0,S,42,1,hot_cell_vs_healthy,substring open circuit,107,0,0.0,0,0.0
+0,S,42,2,hot_cell_vs_healthy,Debris cover,74,2,0.02702702702702703,2,0.02702702702702703
+0,S,42,2,hot_cell_vs_healthy,bottom dirt,68,5,0.07352941176470588,5,0.07352941176470588
+0,S,42,2,hot_cell_vs_healthy,break,24,0,0.0,0,0.0
+0,S,42,2,hot_cell_vs_healthy,junction box heat,144,3,0.020833333333333332,1,0.006944444444444444
+0,S,42,2,hot_cell_vs_healthy,shadow,54,0,0.0,0,0.0
+0,S,42,2,hot_cell_vs_healthy,short circuit panel,77,0,0.0,0,0.0
+0,S,42,2,hot_cell_vs_healthy,string short circuit,13,0,0.0,0,0.0
+0,S,42,2,hot_cell_vs_healthy,substring open circuit,107,0,0.0,0,0.0
+0,S,42,3,hot_cell_vs_healthy,Debris cover,74,3,0.04054054054054054,3,0.04054054054054054
+0,S,42,3,hot_cell_vs_healthy,bottom dirt,68,19,0.27941176470588236,19,0.27941176470588236
+0,S,42,3,hot_cell_vs_healthy,break,24,9,0.375,9,0.375
+0,S,42,3,hot_cell_vs_healthy,junction box heat,144,15,0.10416666666666667,9,0.0625
+0,S,42,3,hot_cell_vs_healthy,shadow,55,10,0.18181818181818182,8,0.14545454545454545
+0,S,42,3,hot_cell_vs_healthy,short circuit panel,77,6,0.07792207792207792,6,0.07792207792207792
+0,S,42,3,hot_cell_vs_healthy,string short circuit,13,6,0.46153846153846156,6,0.46153846153846156
+0,S,42,3,hot_cell_vs_healthy,substring open circuit,107,2,0.018691588785046728,1,0.009345794392523364
+0,S,42,4,hot_cell_vs_healthy,Debris cover,73,11,0.1506849315068493,10,0.136986301369863
+0,S,42,4,hot_cell_vs_healthy,bottom dirt,68,2,0.029411764705882353,2,0.029411764705882353
+0,S,42,4,hot_cell_vs_healthy,break,23,6,0.2608695652173913,6,0.2608695652173913
+0,S,42,4,hot_cell_vs_healthy,junction box heat,144,2,0.013888888888888888,2,0.013888888888888888
+0,S,42,4,hot_cell_vs_healthy,shadow,55,0,0.0,0,0.0
+0,S,42,4,hot_cell_vs_healthy,short circuit panel,77,0,0.0,0,0.0
+0,S,42,4,hot_cell_vs_healthy,string short circuit,13,4,0.3076923076923077,4,0.3076923076923077
+0,S,42,4,hot_cell_vs_healthy,substring open circuit,107,3,0.028037383177570093,2,0.018691588785046728
+0,S,42,5,hot_cell_vs_healthy,Debris cover,74,7,0.0945945945945946,6,0.08108108108108109
+0,S,42,5,hot_cell_vs_healthy,bottom dirt,68,0,0.0,0,0.0
+0,S,42,5,hot_cell_vs_healthy,break,23,4,0.17391304347826086,4,0.17391304347826086
+0,S,42,5,hot_cell_vs_healthy,junction box heat,144,0,0.0,0,0.0
+0,S,42,5,hot_cell_vs_healthy,shadow,54,1,0.018518518518518517,1,0.018518518518518517
+0,S,42,5,hot_cell_vs_healthy,short circuit panel,77,3,0.03896103896103896,3,0.03896103896103896
+0,S,42,5,hot_cell_vs_healthy,string short circuit,12,3,0.25,3,0.25
+0,S,42,5,hot_cell_vs_healthy,substring open circuit,108,0,0.0,0,0.0
+0,S,123,pooled,hot_cell_vs_healthy,Debris cover,369,61,0.16531165311653118,52,0.14092140921409213
+0,S,123,pooled,hot_cell_vs_healthy,bottom dirt,340,57,0.1676470588235294,50,0.14705882352941177
+0,S,123,pooled,hot_cell_vs_healthy,break,118,32,0.2711864406779661,32,0.2711864406779661
+0,S,123,pooled,hot_cell_vs_healthy,junction box heat,720,58,0.08055555555555556,53,0.07361111111111111
+0,S,123,pooled,hot_cell_vs_healthy,shadow,273,23,0.08424908424908426,23,0.08424908424908426
+0,S,123,pooled,hot_cell_vs_healthy,short circuit panel,385,29,0.07532467532467532,29,0.07532467532467532
+0,S,123,pooled,hot_cell_vs_healthy,string short circuit,64,23,0.359375,23,0.359375
+0,S,123,pooled,hot_cell_vs_healthy,substring open circuit,536,28,0.05223880597014925,24,0.04477611940298507
+0,S,123,1,hot_cell_vs_healthy,Debris cover,74,8,0.10810810810810811,6,0.08108108108108109
+0,S,123,1,hot_cell_vs_healthy,bottom dirt,68,14,0.20588235294117646,12,0.17647058823529413
+0,S,123,1,hot_cell_vs_healthy,break,24,9,0.375,9,0.375
+0,S,123,1,hot_cell_vs_healthy,junction box heat,144,5,0.034722222222222224,3,0.020833333333333332
+0,S,123,1,hot_cell_vs_healthy,shadow,55,10,0.18181818181818182,10,0.18181818181818182
+0,S,123,1,hot_cell_vs_healthy,short circuit panel,77,19,0.24675324675324675,19,0.24675324675324675
+0,S,123,1,hot_cell_vs_healthy,string short circuit,13,9,0.6923076923076923,9,0.6923076923076923
+0,S,123,1,hot_cell_vs_healthy,substring open circuit,107,1,0.009345794392523364,1,0.009345794392523364
+0,S,123,2,hot_cell_vs_healthy,Debris cover,74,11,0.14864864864864866,9,0.12162162162162163
+0,S,123,2,hot_cell_vs_healthy,bottom dirt,68,20,0.29411764705882354,17,0.25
+0,S,123,2,hot_cell_vs_healthy,break,24,5,0.20833333333333334,5,0.20833333333333334
+0,S,123,2,hot_cell_vs_healthy,junction box heat,144,7,0.04861111111111111,5,0.034722222222222224
+0,S,123,2,hot_cell_vs_healthy,shadow,54,4,0.07407407407407407,4,0.07407407407407407
+0,S,123,2,hot_cell_vs_healthy,short circuit panel,77,4,0.05194805194805195,4,0.05194805194805195
+0,S,123,2,hot_cell_vs_healthy,string short circuit,13,4,0.3076923076923077,4,0.3076923076923077
+0,S,123,2,hot_cell_vs_healthy,substring open circuit,107,2,0.018691588785046728,1,0.009345794392523364
+0,S,123,3,hot_cell_vs_healthy,Debris cover,74,40,0.5405405405405406,35,0.47297297297297297
+0,S,123,3,hot_cell_vs_healthy,bottom dirt,68,20,0.29411764705882354,18,0.2647058823529412
+0,S,123,3,hot_cell_vs_healthy,break,24,15,0.625,15,0.625
+0,S,123,3,hot_cell_vs_healthy,junction box heat,144,46,0.3194444444444444,45,0.3125
+0,S,123,3,hot_cell_vs_healthy,shadow,55,9,0.16363636363636364,9,0.16363636363636364
+0,S,123,3,hot_cell_vs_healthy,short circuit panel,77,5,0.06493506493506493,5,0.06493506493506493
+0,S,123,3,hot_cell_vs_healthy,string short circuit,13,10,0.7692307692307693,10,0.7692307692307693
+0,S,123,3,hot_cell_vs_healthy,substring open circuit,107,23,0.21495327102803738,22,0.205607476635514
+0,S,123,4,hot_cell_vs_healthy,Debris cover,73,0,0.0,0,0.0
+0,S,123,4,hot_cell_vs_healthy,bottom dirt,68,1,0.014705882352941176,1,0.014705882352941176
+0,S,123,4,hot_cell_vs_healthy,break,23,0,0.0,0,0.0
+0,S,123,4,hot_cell_vs_healthy,junction box heat,144,0,0.0,0,0.0
+0,S,123,4,hot_cell_vs_healthy,shadow,55,0,0.0,0,0.0
+0,S,123,4,hot_cell_vs_healthy,short circuit panel,77,0,0.0,0,0.0
+0,S,123,4,hot_cell_vs_healthy,string short circuit,13,0,0.0,0,0.0
+0,S,123,4,hot_cell_vs_healthy,substring open circuit,107,2,0.018691588785046728,0,0.0
+0,S,123,5,hot_cell_vs_healthy,Debris cover,74,2,0.02702702702702703,2,0.02702702702702703
+0,S,123,5,hot_cell_vs_healthy,bottom dirt,68,2,0.029411764705882353,2,0.029411764705882353
+0,S,123,5,hot_cell_vs_healthy,break,23,3,0.13043478260869565,3,0.13043478260869565
+0,S,123,5,hot_cell_vs_healthy,junction box heat,144,0,0.0,0,0.0
+0,S,123,5,hot_cell_vs_healthy,shadow,54,0,0.0,0,0.0
+0,S,123,5,hot_cell_vs_healthy,short circuit panel,77,1,0.012987012987012988,1,0.012987012987012988
+0,S,123,5,hot_cell_vs_healthy,string short circuit,12,0,0.0,0,0.0
+0,S,123,5,hot_cell_vs_healthy,substring open circuit,108,0,0.0,0,0.0
+0,S,2026,pooled,hot_cell_vs_healthy,Debris cover,369,46,0.12466124661246612,39,0.10569105691056911
+0,S,2026,pooled,hot_cell_vs_healthy,bottom dirt,340,74,0.21764705882352942,64,0.18823529411764706
+0,S,2026,pooled,hot_cell_vs_healthy,break,118,26,0.22033898305084745,26,0.22033898305084745
+0,S,2026,pooled,hot_cell_vs_healthy,junction box heat,720,70,0.09722222222222222,66,0.09166666666666666
+0,S,2026,pooled,hot_cell_vs_healthy,shadow,273,25,0.09157509157509157,24,0.08791208791208792
+0,S,2026,pooled,hot_cell_vs_healthy,short circuit panel,385,24,0.06233766233766234,24,0.06233766233766234
+0,S,2026,pooled,hot_cell_vs_healthy,string short circuit,64,23,0.359375,23,0.359375
+0,S,2026,pooled,hot_cell_vs_healthy,substring open circuit,536,26,0.048507462686567165,23,0.04291044776119403
+0,S,2026,1,hot_cell_vs_healthy,Debris cover,74,3,0.04054054054054054,2,0.02702702702702703
+0,S,2026,1,hot_cell_vs_healthy,bottom dirt,68,2,0.029411764705882353,2,0.029411764705882353
+0,S,2026,1,hot_cell_vs_healthy,break,24,2,0.08333333333333333,2,0.08333333333333333
+0,S,2026,1,hot_cell_vs_healthy,junction box heat,144,0,0.0,0,0.0
+0,S,2026,1,hot_cell_vs_healthy,shadow,55,2,0.03636363636363636,2,0.03636363636363636
+0,S,2026,1,hot_cell_vs_healthy,short circuit panel,77,2,0.025974025974025976,2,0.025974025974025976
+0,S,2026,1,hot_cell_vs_healthy,string short circuit,13,5,0.38461538461538464,5,0.38461538461538464
+0,S,2026,1,hot_cell_vs_healthy,substring open circuit,107,0,0.0,0,0.0
+0,S,2026,2,hot_cell_vs_healthy,Debris cover,74,6,0.08108108108108109,6,0.08108108108108109
+0,S,2026,2,hot_cell_vs_healthy,bottom dirt,68,14,0.20588235294117646,8,0.11764705882352941
+0,S,2026,2,hot_cell_vs_healthy,break,24,1,0.041666666666666664,1,0.041666666666666664
+0,S,2026,2,hot_cell_vs_healthy,junction box heat,144,1,0.006944444444444444,1,0.006944444444444444
+0,S,2026,2,hot_cell_vs_healthy,shadow,54,3,0.05555555555555555,3,0.05555555555555555
+0,S,2026,2,hot_cell_vs_healthy,short circuit panel,77,2,0.025974025974025976,2,0.025974025974025976
+0,S,2026,2,hot_cell_vs_healthy,string short circuit,13,1,0.07692307692307693,1,0.07692307692307693
+0,S,2026,2,hot_cell_vs_healthy,substring open circuit,107,2,0.018691588785046728,1,0.009345794392523364
+0,S,2026,3,hot_cell_vs_healthy,Debris cover,74,21,0.28378378378378377,19,0.25675675675675674
+0,S,2026,3,hot_cell_vs_healthy,bottom dirt,68,49,0.7205882352941176,48,0.7058823529411765
+0,S,2026,3,hot_cell_vs_healthy,break,24,14,0.5833333333333334,14,0.5833333333333334
+0,S,2026,3,hot_cell_vs_healthy,junction box heat,144,66,0.4583333333333333,62,0.4305555555555556
+0,S,2026,3,hot_cell_vs_healthy,shadow,55,14,0.2545454545454545,13,0.23636363636363636
+0,S,2026,3,hot_cell_vs_healthy,short circuit panel,77,13,0.16883116883116883,13,0.16883116883116883
+0,S,2026,3,hot_cell_vs_healthy,string short circuit,13,9,0.6923076923076923,9,0.6923076923076923
+0,S,2026,3,hot_cell_vs_healthy,substring open circuit,107,16,0.14953271028037382,14,0.1308411214953271
+0,S,2026,4,hot_cell_vs_healthy,Debris cover,73,6,0.0821917808219178,5,0.0684931506849315
+0,S,2026,4,hot_cell_vs_healthy,bottom dirt,68,3,0.04411764705882353,1,0.014705882352941176
+0,S,2026,4,hot_cell_vs_healthy,break,23,5,0.21739130434782608,5,0.21739130434782608
+0,S,2026,4,hot_cell_vs_healthy,junction box heat,144,0,0.0,0,0.0
+0,S,2026,4,hot_cell_vs_healthy,shadow,55,3,0.05454545454545454,3,0.05454545454545454
+0,S,2026,4,hot_cell_vs_healthy,short circuit panel,77,7,0.09090909090909091,7,0.09090909090909091
+0,S,2026,4,hot_cell_vs_healthy,string short circuit,13,6,0.46153846153846156,6,0.46153846153846156
+0,S,2026,4,hot_cell_vs_healthy,substring open circuit,107,7,0.06542056074766354,7,0.06542056074766354
+0,S,2026,5,hot_cell_vs_healthy,Debris cover,74,10,0.13513513513513514,7,0.0945945945945946
+0,S,2026,5,hot_cell_vs_healthy,bottom dirt,68,6,0.08823529411764706,5,0.07352941176470588
+0,S,2026,5,hot_cell_vs_healthy,break,23,4,0.17391304347826086,4,0.17391304347826086
+0,S,2026,5,hot_cell_vs_healthy,junction box heat,144,3,0.020833333333333332,3,0.020833333333333332
+0,S,2026,5,hot_cell_vs_healthy,shadow,54,3,0.05555555555555555,3,0.05555555555555555
+0,S,2026,5,hot_cell_vs_healthy,short circuit panel,77,0,0.0,0,0.0
+0,S,2026,5,hot_cell_vs_healthy,string short circuit,12,2,0.16666666666666666,2,0.16666666666666666
+0,S,2026,5,hot_cell_vs_healthy,substring open circuit,108,1,0.009259259259259259,1,0.009259259259259259
+2,R,42,pooled,A_hotspot_vs_healthy,Cell,563,20,0.035523978685612786,13,0.023090586145648313
+2,R,42,pooled,A_hotspot_vs_healthy,Cell-Multi,386,16,0.04145077720207254,9,0.023316062176165803
+2,R,42,pooled,A_hotspot_vs_healthy,Cracking,282,12,0.0425531914893617,11,0.03900709219858156
+2,R,42,pooled,A_hotspot_vs_healthy,Diode,450,7,0.015555555555555555,6,0.013333333333333334
+2,R,42,pooled,A_hotspot_vs_healthy,Diode-Multi,52,0,0.0,0,0.0
+2,R,42,pooled,A_hotspot_vs_healthy,Offline-Module,248,27,0.10887096774193548,16,0.06451612903225806
+2,R,42,pooled,A_hotspot_vs_healthy,Shadowing,317,40,0.12618296529968454,29,0.0914826498422713
+2,R,42,pooled,A_hotspot_vs_healthy,Soiling,61,5,0.08196721311475409,5,0.08196721311475409
+2,R,42,pooled,A_hotspot_vs_healthy,Vegetation,492,18,0.036585365853658534,14,0.028455284552845527
+2,R,42,pooled,B_cell_vs_healthy,Cracking,282,66,0.23404255319148937,64,0.22695035460992907
+2,R,42,pooled,B_cell_vs_healthy,Diode,450,7,0.015555555555555555,3,0.006666666666666667
+2,R,42,pooled,B_cell_vs_healthy,Diode-Multi,52,3,0.057692307692307696,2,0.038461538461538464
+2,R,42,pooled,B_cell_vs_healthy,Hot-Spot,75,0,0.0,0,0.0
+2,R,42,pooled,B_cell_vs_healthy,Hot-Spot-Multi,74,0,0.0,0,0.0
+2,R,42,pooled,B_cell_vs_healthy,Offline-Module,248,12,0.04838709677419355,8,0.03225806451612903
+2,R,42,pooled,B_cell_vs_healthy,Shadowing,317,26,0.08201892744479496,18,0.056782334384858045
+2,R,42,pooled,B_cell_vs_healthy,Soiling,61,15,0.2459016393442623,14,0.22950819672131148
+2,R,42,pooled,B_cell_vs_healthy,Vegetation,492,130,0.26422764227642276,125,0.2540650406504065
+2,R,42,pooled,C_all_four_vs_healthy,Cracking,282,78,0.2765957446808511,80,0.28368794326241137
+2,R,42,pooled,C_all_four_vs_healthy,Diode,450,14,0.03111111111111111,13,0.028888888888888888
+2,R,42,pooled,C_all_four_vs_healthy,Diode-Multi,52,3,0.057692307692307696,2,0.038461538461538464
+2,R,42,pooled,C_all_four_vs_healthy,Offline-Module,248,39,0.15725806451612903,29,0.11693548387096774
+2,R,42,pooled,C_all_four_vs_healthy,Shadowing,317,66,0.2082018927444795,62,0.19558359621451105
+2,R,42,pooled,C_all_four_vs_healthy,Soiling,61,20,0.32786885245901637,20,0.32786885245901637
+2,R,42,pooled,C_all_four_vs_healthy,Vegetation,492,148,0.3008130081300813,148,0.3008130081300813
+2,R,42,1,A_hotspot_vs_healthy,Cell,112,4,0.03571428571428571,1,0.008928571428571428
+2,R,42,1,A_hotspot_vs_healthy,Cell-Multi,78,4,0.05128205128205128,2,0.02564102564102564
+2,R,42,1,A_hotspot_vs_healthy,Cracking,56,4,0.07142857142857142,3,0.05357142857142857
+2,R,42,1,A_hotspot_vs_healthy,Diode,90,1,0.011111111111111112,1,0.011111111111111112
+2,R,42,1,A_hotspot_vs_healthy,Diode-Multi,10,0,0.0,0,0.0
+2,R,42,1,A_hotspot_vs_healthy,Offline-Module,49,14,0.2857142857142857,10,0.20408163265306123
+2,R,42,1,A_hotspot_vs_healthy,Shadowing,64,12,0.1875,8,0.125
+2,R,42,1,A_hotspot_vs_healthy,Soiling,12,0,0.0,0,0.0
+2,R,42,1,A_hotspot_vs_healthy,Vegetation,99,13,0.13131313131313133,11,0.1111111111111111
+2,R,42,1,B_cell_vs_healthy,Cracking,56,12,0.21428571428571427,12,0.21428571428571427
+2,R,42,1,B_cell_vs_healthy,Diode,90,1,0.011111111111111112,0,0.0
+2,R,42,1,B_cell_vs_healthy,Diode-Multi,10,1,0.1,1,0.1
+2,R,42,1,B_cell_vs_healthy,Hot-Spot,15,0,0.0,0,0.0
+2,R,42,1,B_cell_vs_healthy,Hot-Spot-Multi,15,0,0.0,0,0.0
+2,R,42,1,B_cell_vs_healthy,Offline-Module,49,3,0.061224489795918366,3,0.061224489795918366
+2,R,42,1,B_cell_vs_healthy,Shadowing,64,9,0.140625,6,0.09375
+2,R,42,1,B_cell_vs_healthy,Soiling,12,5,0.4166666666666667,4,0.3333333333333333
+2,R,42,1,B_cell_vs_healthy,Vegetation,99,30,0.30303030303030304,26,0.26262626262626265
+2,R,42,1,C_all_four_vs_healthy,Cracking,56,16,0.2857142857142857,16,0.2857142857142857
+2,R,42,1,C_all_four_vs_healthy,Diode,90,2,0.022222222222222223,2,0.022222222222222223
+2,R,42,1,C_all_four_vs_healthy,Diode-Multi,10,1,0.1,1,0.1
+2,R,42,1,C_all_four_vs_healthy,Offline-Module,49,17,0.3469387755102041,16,0.32653061224489793
+2,R,42,1,C_all_four_vs_healthy,Shadowing,64,21,0.328125,18,0.28125
+2,R,42,1,C_all_four_vs_healthy,Soiling,12,5,0.4166666666666667,5,0.4166666666666667
+2,R,42,1,C_all_four_vs_healthy,Vegetation,99,43,0.43434343434343436,42,0.42424242424242425
+2,R,42,2,A_hotspot_vs_healthy,Cell,112,5,0.044642857142857144,4,0.03571428571428571
+2,R,42,2,A_hotspot_vs_healthy,Cell-Multi,77,0,0.0,0,0.0
+2,R,42,2,A_hotspot_vs_healthy,Cracking,57,0,0.0,0,0.0
+2,R,42,2,A_hotspot_vs_healthy,Diode,90,1,0.011111111111111112,1,0.011111111111111112
+2,R,42,2,A_hotspot_vs_healthy,Diode-Multi,10,0,0.0,0,0.0
+2,R,42,2,A_hotspot_vs_healthy,Offline-Module,50,1,0.02,0,0.0
+2,R,42,2,A_hotspot_vs_healthy,Shadowing,64,2,0.03125,2,0.03125
+2,R,42,2,A_hotspot_vs_healthy,Soiling,12,1,0.08333333333333333,1,0.08333333333333333
+2,R,42,2,A_hotspot_vs_healthy,Vegetation,99,0,0.0,0,0.0
+2,R,42,2,B_cell_vs_healthy,Cracking,57,1,0.017543859649122806,1,0.017543859649122806
+2,R,42,2,B_cell_vs_healthy,Diode,90,0,0.0,0,0.0
+2,R,42,2,B_cell_vs_healthy,Diode-Multi,10,0,0.0,0,0.0
+2,R,42,2,B_cell_vs_healthy,Hot-Spot,15,0,0.0,0,0.0
+2,R,42,2,B_cell_vs_healthy,Hot-Spot-Multi,14,0,0.0,0,0.0
+2,R,42,2,B_cell_vs_healthy,Offline-Module,50,0,0.0,0,0.0
+2,R,42,2,B_cell_vs_healthy,Shadowing,64,0,0.0,0,0.0
+2,R,42,2,B_cell_vs_healthy,Soiling,12,0,0.0,0,0.0
+2,R,42,2,B_cell_vs_healthy,Vegetation,99,4,0.04040404040404041,4,0.04040404040404041
+2,R,42,2,C_all_four_vs_healthy,Cracking,57,1,0.017543859649122806,1,0.017543859649122806
+2,R,42,2,C_all_four_vs_healthy,Diode,90,1,0.011111111111111112,1,0.011111111111111112
+2,R,42,2,C_all_four_vs_healthy,Diode-Multi,10,0,0.0,0,0.0
+2,R,42,2,C_all_four_vs_healthy,Offline-Module,50,1,0.02,0,0.0
+2,R,42,2,C_all_four_vs_healthy,Shadowing,64,2,0.03125,3,0.046875
+2,R,42,2,C_all_four_vs_healthy,Soiling,12,1,0.08333333333333333,1,0.08333333333333333
+2,R,42,2,C_all_four_vs_healthy,Vegetation,99,4,0.04040404040404041,4,0.04040404040404041
+2,R,42,3,A_hotspot_vs_healthy,Cell,113,7,0.061946902654867256,6,0.05309734513274336
+2,R,42,3,A_hotspot_vs_healthy,Cell-Multi,77,5,0.06493506493506493,3,0.03896103896103896
+2,R,42,3,A_hotspot_vs_healthy,Cracking,56,3,0.05357142857142857,3,0.05357142857142857
+2,R,42,3,A_hotspot_vs_healthy,Diode,90,2,0.022222222222222223,2,0.022222222222222223
+2,R,42,3,A_hotspot_vs_healthy,Diode-Multi,11,0,0.0,0,0.0
+2,R,42,3,A_hotspot_vs_healthy,Offline-Module,50,4,0.08,2,0.04
+2,R,42,3,A_hotspot_vs_healthy,Shadowing,63,10,0.15873015873015872,8,0.12698412698412698
+2,R,42,3,A_hotspot_vs_healthy,Soiling,12,1,0.08333333333333333,1,0.08333333333333333
+2,R,42,3,A_hotspot_vs_healthy,Vegetation,98,3,0.030612244897959183,3,0.030612244897959183
+2,R,42,3,B_cell_vs_healthy,Cracking,56,1,0.017857142857142856,1,0.017857142857142856
+2,R,42,3,B_cell_vs_healthy,Diode,90,0,0.0,0,0.0
+2,R,42,3,B_cell_vs_healthy,Diode-Multi,11,0,0.0,0,0.0
+2,R,42,3,B_cell_vs_healthy,Hot-Spot,15,0,0.0,0,0.0
+2,R,42,3,B_cell_vs_healthy,Hot-Spot-Multi,15,0,0.0,0,0.0
+2,R,42,3,B_cell_vs_healthy,Offline-Module,50,0,0.0,0,0.0
+2,R,42,3,B_cell_vs_healthy,Shadowing,63,1,0.015873015873015872,1,0.015873015873015872
+2,R,42,3,B_cell_vs_healthy,Soiling,12,0,0.0,0,0.0
+2,R,42,3,B_cell_vs_healthy,Vegetation,98,2,0.02040816326530612,2,0.02040816326530612
+2,R,42,3,C_all_four_vs_healthy,Cracking,56,4,0.07142857142857142,4,0.07142857142857142
+2,R,42,3,C_all_four_vs_healthy,Diode,90,2,0.022222222222222223,2,0.022222222222222223
+2,R,42,3,C_all_four_vs_healthy,Diode-Multi,11,0,0.0,0,0.0
+2,R,42,3,C_all_four_vs_healthy,Offline-Module,50,4,0.08,2,0.04
+2,R,42,3,C_all_four_vs_healthy,Shadowing,63,11,0.1746031746031746,10,0.15873015873015872
+2,R,42,3,C_all_four_vs_healthy,Soiling,12,1,0.08333333333333333,1,0.08333333333333333
+2,R,42,3,C_all_four_vs_healthy,Vegetation,98,5,0.05102040816326531,6,0.061224489795918366
+2,R,42,4,A_hotspot_vs_healthy,Cell,113,2,0.017699115044247787,1,0.008849557522123894
+2,R,42,4,A_hotspot_vs_healthy,Cell-Multi,77,5,0.06493506493506493,2,0.025974025974025976
+2,R,42,4,A_hotspot_vs_healthy,Cracking,56,4,0.07142857142857142,4,0.07142857142857142
+2,R,42,4,A_hotspot_vs_healthy,Diode,90,2,0.022222222222222223,1,0.011111111111111112
+2,R,42,4,A_hotspot_vs_healthy,Diode-Multi,11,0,0.0,0,0.0
+2,R,42,4,A_hotspot_vs_healthy,Offline-Module,50,8,0.16,4,0.08
+2,R,42,4,A_hotspot_vs_healthy,Shadowing,63,8,0.12698412698412698,6,0.09523809523809523
+2,R,42,4,A_hotspot_vs_healthy,Soiling,12,1,0.08333333333333333,1,0.08333333333333333
+2,R,42,4,A_hotspot_vs_healthy,Vegetation,98,2,0.02040816326530612,0,0.0
+2,R,42,4,B_cell_vs_healthy,Cracking,56,19,0.3392857142857143,18,0.32142857142857145
+2,R,42,4,B_cell_vs_healthy,Diode,90,4,0.044444444444444446,3,0.03333333333333333
+2,R,42,4,B_cell_vs_healthy,Diode-Multi,11,0,0.0,0,0.0
+2,R,42,4,B_cell_vs_healthy,Hot-Spot,15,0,0.0,0,0.0
+2,R,42,4,B_cell_vs_healthy,Hot-Spot-Multi,15,0,0.0,0,0.0
+2,R,42,4,B_cell_vs_healthy,Offline-Module,50,8,0.16,4,0.08
+2,R,42,4,B_cell_vs_healthy,Shadowing,63,12,0.19047619047619047,9,0.14285714285714285
+2,R,42,4,B_cell_vs_healthy,Soiling,12,6,0.5,6,0.5
+2,R,42,4,B_cell_vs_healthy,Vegetation,98,43,0.4387755102040816,43,0.4387755102040816
+2,R,42,4,C_all_four_vs_healthy,Cracking,56,23,0.4107142857142857,24,0.42857142857142855
+2,R,42,4,C_all_four_vs_healthy,Diode,90,6,0.06666666666666667,5,0.05555555555555555
+2,R,42,4,C_all_four_vs_healthy,Diode-Multi,11,0,0.0,0,0.0
+2,R,42,4,C_all_four_vs_healthy,Offline-Module,50,16,0.32,10,0.2
+2,R,42,4,C_all_four_vs_healthy,Shadowing,63,20,0.31746031746031744,19,0.30158730158730157
+2,R,42,4,C_all_four_vs_healthy,Soiling,12,7,0.5833333333333334,7,0.5833333333333334
+2,R,42,4,C_all_four_vs_healthy,Vegetation,98,45,0.45918367346938777,45,0.45918367346938777
+2,R,42,5,A_hotspot_vs_healthy,Cell,113,2,0.017699115044247787,1,0.008849557522123894
+2,R,42,5,A_hotspot_vs_healthy,Cell-Multi,77,2,0.025974025974025976,2,0.025974025974025976
+2,R,42,5,A_hotspot_vs_healthy,Cracking,57,1,0.017543859649122806,1,0.017543859649122806
+2,R,42,5,A_hotspot_vs_healthy,Diode,90,1,0.011111111111111112,1,0.011111111111111112
+2,R,42,5,A_hotspot_vs_healthy,Diode-Multi,10,0,0.0,0,0.0
+2,R,42,5,A_hotspot_vs_healthy,Offline-Module,49,0,0.0,0,0.0
+2,R,42,5,A_hotspot_vs_healthy,Shadowing,63,8,0.12698412698412698,5,0.07936507936507936
+2,R,42,5,A_hotspot_vs_healthy,Soiling,13,2,0.15384615384615385,2,0.15384615384615385
+2,R,42,5,A_hotspot_vs_healthy,Vegetation,98,0,0.0,0,0.0
+2,R,42,5,B_cell_vs_healthy,Cracking,57,33,0.5789473684210527,32,0.5614035087719298
+2,R,42,5,B_cell_vs_healthy,Diode,90,2,0.022222222222222223,0,0.0
+2,R,42,5,B_cell_vs_healthy,Diode-Multi,10,2,0.2,1,0.1
+2,R,42,5,B_cell_vs_healthy,Hot-Spot,15,0,0.0,0,0.0
+2,R,42,5,B_cell_vs_healthy,Hot-Spot-Multi,15,0,0.0,0,0.0
+2,R,42,5,B_cell_vs_healthy,Offline-Module,49,1,0.02040816326530612,1,0.02040816326530612
+2,R,42,5,B_cell_vs_healthy,Shadowing,63,4,0.06349206349206349,2,0.031746031746031744
+2,R,42,5,B_cell_vs_healthy,Soiling,13,4,0.3076923076923077,4,0.3076923076923077
+2,R,42,5,B_cell_vs_healthy,Vegetation,98,51,0.5204081632653061,50,0.5102040816326531
+2,R,42,5,C_all_four_vs_healthy,Cracking,57,34,0.5964912280701754,35,0.6140350877192983
+2,R,42,5,C_all_four_vs_healthy,Diode,90,3,0.03333333333333333,3,0.03333333333333333
+2,R,42,5,C_all_four_vs_healthy,Diode-Multi,10,2,0.2,1,0.1
+2,R,42,5,C_all_four_vs_healthy,Offline-Module,49,1,0.02040816326530612,1,0.02040816326530612
+2,R,42,5,C_all_four_vs_healthy,Shadowing,63,12,0.19047619047619047,12,0.19047619047619047
+2,R,42,5,C_all_four_vs_healthy,Soiling,13,6,0.46153846153846156,6,0.46153846153846156
+2,R,42,5,C_all_four_vs_healthy,Vegetation,98,51,0.5204081632653061,51,0.5204081632653061
+2,R,123,pooled,A_hotspot_vs_healthy,Cell,563,16,0.028419182948490232,9,0.015985790408525755
+2,R,123,pooled,A_hotspot_vs_healthy,Cell-Multi,386,11,0.02849740932642487,7,0.018134715025906734
+2,R,123,pooled,A_hotspot_vs_healthy,Cracking,282,10,0.03546099290780142,9,0.031914893617021274
+2,R,123,pooled,A_hotspot_vs_healthy,Diode,450,14,0.03111111111111111,10,0.022222222222222223
+2,R,123,pooled,A_hotspot_vs_healthy,Diode-Multi,52,1,0.019230769230769232,1,0.019230769230769232
+2,R,123,pooled,A_hotspot_vs_healthy,Offline-Module,248,26,0.10483870967741936,20,0.08064516129032258
+2,R,123,pooled,A_hotspot_vs_healthy,Shadowing,317,35,0.11041009463722397,28,0.08832807570977919
+2,R,123,pooled,A_hotspot_vs_healthy,Soiling,61,6,0.09836065573770492,6,0.09836065573770492
+2,R,123,pooled,A_hotspot_vs_healthy,Vegetation,492,10,0.02032520325203252,7,0.014227642276422764
+2,R,123,pooled,B_cell_vs_healthy,Cracking,282,92,0.3262411347517731,87,0.30851063829787234
+2,R,123,pooled,B_cell_vs_healthy,Diode,450,9,0.02,5,0.011111111111111112
+2,R,123,pooled,B_cell_vs_healthy,Diode-Multi,52,2,0.038461538461538464,2,0.038461538461538464
+2,R,123,pooled,B_cell_vs_healthy,Hot-Spot,75,3,0.04,2,0.02666666666666667
+2,R,123,pooled,B_cell_vs_healthy,Hot-Spot-Multi,74,2,0.02702702702702703,2,0.02702702702702703
+2,R,123,pooled,B_cell_vs_healthy,Offline-Module,248,9,0.036290322580645164,8,0.03225806451612903
+2,R,123,pooled,B_cell_vs_healthy,Shadowing,317,32,0.10094637223974763,28,0.08832807570977919
+2,R,123,pooled,B_cell_vs_healthy,Soiling,61,25,0.4098360655737705,21,0.3442622950819672
+2,R,123,pooled,B_cell_vs_healthy,Vegetation,492,168,0.34146341463414637,160,0.3252032520325203
+2,R,123,pooled,C_all_four_vs_healthy,Cracking,282,102,0.3617021276595745,99,0.35106382978723405
+2,R,123,pooled,C_all_four_vs_healthy,Diode,450,23,0.051111111111111114,19,0.042222222222222223
+2,R,123,pooled,C_all_four_vs_healthy,Diode-Multi,52,3,0.057692307692307696,4,0.07692307692307693
+2,R,123,pooled,C_all_four_vs_healthy,Offline-Module,248,35,0.14112903225806453,30,0.12096774193548387
+2,R,123,pooled,C_all_four_vs_healthy,Shadowing,317,67,0.2113564668769716,60,0.1892744479495268
+2,R,123,pooled,C_all_four_vs_healthy,Soiling,61,31,0.5081967213114754,29,0.47540983606557374
+2,R,123,pooled,C_all_four_vs_healthy,Vegetation,492,178,0.3617886178861789,171,0.3475609756097561
+2,R,123,1,A_hotspot_vs_healthy,Cell,112,0,0.0,0,0.0
+2,R,123,1,A_hotspot_vs_healthy,Cell-Multi,78,2,0.02564102564102564,0,0.0
+2,R,123,1,A_hotspot_vs_healthy,Cracking,56,2,0.03571428571428571,2,0.03571428571428571
+2,R,123,1,A_hotspot_vs_healthy,Diode,90,2,0.022222222222222223,1,0.011111111111111112
+2,R,123,1,A_hotspot_vs_healthy,Diode-Multi,10,0,0.0,0,0.0
+2,R,123,1,A_hotspot_vs_healthy,Offline-Module,49,10,0.20408163265306123,7,0.14285714285714285
+2,R,123,1,A_hotspot_vs_healthy,Shadowing,64,5,0.078125,4,0.0625
+2,R,123,1,A_hotspot_vs_healthy,Soiling,12,0,0.0,0,0.0
+2,R,123,1,A_hotspot_vs_healthy,Vegetation,99,2,0.020202020202020204,2,0.020202020202020204
+2,R,123,1,B_cell_vs_healthy,Cracking,56,19,0.3392857142857143,19,0.3392857142857143
+2,R,123,1,B_cell_vs_healthy,Diode,90,2,0.022222222222222223,1,0.011111111111111112
+2,R,123,1,B_cell_vs_healthy,Diode-Multi,10,1,0.1,1,0.1
+2,R,123,1,B_cell_vs_healthy,Hot-Spot,15,1,0.06666666666666667,1,0.06666666666666667
+2,R,123,1,B_cell_vs_healthy,Hot-Spot-Multi,15,1,0.06666666666666667,1,0.06666666666666667
+2,R,123,1,B_cell_vs_healthy,Offline-Module,49,1,0.02040816326530612,1,0.02040816326530612
+2,R,123,1,B_cell_vs_healthy,Shadowing,64,7,0.109375,6,0.09375
+2,R,123,1,B_cell_vs_healthy,Soiling,12,6,0.5,6,0.5
+2,R,123,1,B_cell_vs_healthy,Vegetation,99,26,0.26262626262626265,25,0.25252525252525254
+2,R,123,1,C_all_four_vs_healthy,Cracking,56,21,0.375,21,0.375
+2,R,123,1,C_all_four_vs_healthy,Diode,90,4,0.044444444444444446,3,0.03333333333333333
+2,R,123,1,C_all_four_vs_healthy,Diode-Multi,10,1,0.1,1,0.1
+2,R,123,1,C_all_four_vs_healthy,Offline-Module,49,11,0.22448979591836735,8,0.16326530612244897
+2,R,123,1,C_all_four_vs_healthy,Shadowing,64,12,0.1875,10,0.15625
+2,R,123,1,C_all_four_vs_healthy,Soiling,12,6,0.5,6,0.5
+2,R,123,1,C_all_four_vs_healthy,Vegetation,99,28,0.2828282828282828,27,0.2727272727272727
+2,R,123,2,A_hotspot_vs_healthy,Cell,112,0,0.0,0,0.0
+2,R,123,2,A_hotspot_vs_healthy,Cell-Multi,77,0,0.0,0,0.0
+2,R,123,2,A_hotspot_vs_healthy,Cracking,57,2,0.03508771929824561,2,0.03508771929824561
+2,R,123,2,A_hotspot_vs_healthy,Diode,90,1,0.011111111111111112,1,0.011111111111111112
+2,R,123,2,A_hotspot_vs_healthy,Diode-Multi,10,0,0.0,0,0.0
+2,R,123,2,A_hotspot_vs_healthy,Offline-Module,50,0,0.0,0,0.0
+2,R,123,2,A_hotspot_vs_healthy,Shadowing,64,2,0.03125,2,0.03125
+2,R,123,2,A_hotspot_vs_healthy,Soiling,12,1,0.08333333333333333,1,0.08333333333333333
+2,R,123,2,A_hotspot_vs_healthy,Vegetation,99,2,0.020202020202020204,1,0.010101010101010102
+2,R,123,2,B_cell_vs_healthy,Cracking,57,27,0.47368421052631576,25,0.43859649122807015
+2,R,123,2,B_cell_vs_healthy,Diode,90,2,0.022222222222222223,2,0.022222222222222223
+2,R,123,2,B_cell_vs_healthy,Diode-Multi,10,0,0.0,0,0.0
+2,R,123,2,B_cell_vs_healthy,Hot-Spot,15,2,0.13333333333333333,1,0.06666666666666667
+2,R,123,2,B_cell_vs_healthy,Hot-Spot-Multi,14,1,0.07142857142857142,1,0.07142857142857142
+2,R,123,2,B_cell_vs_healthy,Offline-Module,50,1,0.02,1,0.02
+2,R,123,2,B_cell_vs_healthy,Shadowing,64,7,0.109375,7,0.109375
+2,R,123,2,B_cell_vs_healthy,Soiling,12,6,0.5,4,0.3333333333333333
+2,R,123,2,B_cell_vs_healthy,Vegetation,99,38,0.3838383838383838,35,0.35353535353535354
+2,R,123,2,C_all_four_vs_healthy,Cracking,57,29,0.5087719298245614,27,0.47368421052631576
+2,R,123,2,C_all_four_vs_healthy,Diode,90,3,0.03333333333333333,3,0.03333333333333333
+2,R,123,2,C_all_four_vs_healthy,Diode-Multi,10,0,0.0,0,0.0
+2,R,123,2,C_all_four_vs_healthy,Offline-Module,50,1,0.02,1,0.02
+2,R,123,2,C_all_four_vs_healthy,Shadowing,64,9,0.140625,9,0.140625
+2,R,123,2,C_all_four_vs_healthy,Soiling,12,7,0.5833333333333334,5,0.4166666666666667
+2,R,123,2,C_all_four_vs_healthy,Vegetation,99,40,0.40404040404040403,36,0.36363636363636365
+2,R,123,3,A_hotspot_vs_healthy,Cell,113,1,0.008849557522123894,0,0.0
+2,R,123,3,A_hotspot_vs_healthy,Cell-Multi,77,0,0.0,0,0.0
+2,R,123,3,A_hotspot_vs_healthy,Cracking,56,4,0.07142857142857142,3,0.05357142857142857
+2,R,123,3,A_hotspot_vs_healthy,Diode,90,3,0.03333333333333333,3,0.03333333333333333
+2,R,123,3,A_hotspot_vs_healthy,Diode-Multi,11,0,0.0,0,0.0
+2,R,123,3,A_hotspot_vs_healthy,Offline-Module,50,2,0.04,2,0.04
+2,R,123,3,A_hotspot_vs_healthy,Shadowing,63,6,0.09523809523809523,6,0.09523809523809523
+2,R,123,3,A_hotspot_vs_healthy,Soiling,12,1,0.08333333333333333,1,0.08333333333333333
+2,R,123,3,A_hotspot_vs_healthy,Vegetation,98,3,0.030612244897959183,2,0.02040816326530612
+2,R,123,3,B_cell_vs_healthy,Cracking,56,20,0.35714285714285715,19,0.3392857142857143
+2,R,123,3,B_cell_vs_healthy,Diode,90,3,0.03333333333333333,1,0.011111111111111112
+2,R,123,3,B_cell_vs_healthy,Diode-Multi,11,0,0.0,0,0.0
+2,R,123,3,B_cell_vs_healthy,Hot-Spot,15,0,0.0,0,0.0
+2,R,123,3,B_cell_vs_healthy,Hot-Spot-Multi,15,0,0.0,0,0.0
+2,R,123,3,B_cell_vs_healthy,Offline-Module,50,1,0.02,1,0.02
+2,R,123,3,B_cell_vs_healthy,Shadowing,63,9,0.14285714285714285,7,0.1111111111111111
+2,R,123,3,B_cell_vs_healthy,Soiling,12,6,0.5,5,0.4166666666666667
+2,R,123,3,B_cell_vs_healthy,Vegetation,98,51,0.5204081632653061,51,0.5204081632653061
+2,R,123,3,C_all_four_vs_healthy,Cracking,56,24,0.42857142857142855,24,0.42857142857142855
+2,R,123,3,C_all_four_vs_healthy,Diode,90,6,0.06666666666666667,5,0.05555555555555555
+2,R,123,3,C_all_four_vs_healthy,Diode-Multi,11,0,0.0,0,0.0
+2,R,123,3,C_all_four_vs_healthy,Offline-Module,50,3,0.06,3,0.06
+2,R,123,3,C_all_four_vs_healthy,Shadowing,63,15,0.23809523809523808,13,0.20634920634920634
+2,R,123,3,C_all_four_vs_healthy,Soiling,12,7,0.5833333333333334,7,0.5833333333333334
+2,R,123,3,C_all_four_vs_healthy,Vegetation,98,54,0.5510204081632653,54,0.5510204081632653
+2,R,123,4,A_hotspot_vs_healthy,Cell,113,1,0.008849557522123894,1,0.008849557522123894
+2,R,123,4,A_hotspot_vs_healthy,Cell-Multi,77,1,0.012987012987012988,0,0.0
+2,R,123,4,A_hotspot_vs_healthy,Cracking,56,1,0.017857142857142856,1,0.017857142857142856
+2,R,123,4,A_hotspot_vs_healthy,Diode,90,1,0.011111111111111112,1,0.011111111111111112
+2,R,123,4,A_hotspot_vs_healthy,Diode-Multi,11,0,0.0,0,0.0
+2,R,123,4,A_hotspot_vs_healthy,Offline-Module,50,2,0.04,1,0.02
+2,R,123,4,A_hotspot_vs_healthy,Shadowing,63,5,0.07936507936507936,5,0.07936507936507936
+2,R,123,4,A_hotspot_vs_healthy,Soiling,12,0,0.0,0,0.0
+2,R,123,4,A_hotspot_vs_healthy,Vegetation,98,0,0.0,0,0.0
+2,R,123,4,B_cell_vs_healthy,Cracking,56,20,0.35714285714285715,18,0.32142857142857145
+2,R,123,4,B_cell_vs_healthy,Diode,90,0,0.0,0,0.0
+2,R,123,4,B_cell_vs_healthy,Diode-Multi,11,0,0.0,0,0.0
+2,R,123,4,B_cell_vs_healthy,Hot-Spot,15,0,0.0,0,0.0
+2,R,123,4,B_cell_vs_healthy,Hot-Spot-Multi,15,0,0.0,0,0.0
+2,R,123,4,B_cell_vs_healthy,Offline-Module,50,4,0.08,3,0.06
+2,R,123,4,B_cell_vs_healthy,Shadowing,63,8,0.12698412698412698,7,0.1111111111111111
+2,R,123,4,B_cell_vs_healthy,Soiling,12,5,0.4166666666666667,5,0.4166666666666667
+2,R,123,4,B_cell_vs_healthy,Vegetation,98,45,0.45918367346938777,42,0.42857142857142855
+2,R,123,4,C_all_four_vs_healthy,Cracking,56,21,0.375,20,0.35714285714285715
+2,R,123,4,C_all_four_vs_healthy,Diode,90,1,0.011111111111111112,1,0.011111111111111112
+2,R,123,4,C_all_four_vs_healthy,Diode-Multi,11,0,0.0,0,0.0
+2,R,123,4,C_all_four_vs_healthy,Offline-Module,50,6,0.12,4,0.08
+2,R,123,4,C_all_four_vs_healthy,Shadowing,63,13,0.20634920634920634,13,0.20634920634920634
+2,R,123,4,C_all_four_vs_healthy,Soiling,12,5,0.4166666666666667,5,0.4166666666666667
+2,R,123,4,C_all_four_vs_healthy,Vegetation,98,45,0.45918367346938777,43,0.4387755102040816
+2,R,123,5,A_hotspot_vs_healthy,Cell,113,14,0.12389380530973451,8,0.07079646017699115
+2,R,123,5,A_hotspot_vs_healthy,Cell-Multi,77,8,0.1038961038961039,7,0.09090909090909091
+2,R,123,5,A_hotspot_vs_healthy,Cracking,57,1,0.017543859649122806,1,0.017543859649122806
+2,R,123,5,A_hotspot_vs_healthy,Diode,90,7,0.07777777777777778,4,0.044444444444444446
+2,R,123,5,A_hotspot_vs_healthy,Diode-Multi,10,1,0.1,1,0.1
+2,R,123,5,A_hotspot_vs_healthy,Offline-Module,49,12,0.24489795918367346,10,0.20408163265306123
+2,R,123,5,A_hotspot_vs_healthy,Shadowing,63,17,0.2698412698412698,11,0.1746031746031746
+2,R,123,5,A_hotspot_vs_healthy,Soiling,13,4,0.3076923076923077,4,0.3076923076923077
+2,R,123,5,A_hotspot_vs_healthy,Vegetation,98,3,0.030612244897959183,2,0.02040816326530612
+2,R,123,5,B_cell_vs_healthy,Cracking,57,6,0.10526315789473684,6,0.10526315789473684
+2,R,123,5,B_cell_vs_healthy,Diode,90,2,0.022222222222222223,1,0.011111111111111112
+2,R,123,5,B_cell_vs_healthy,Diode-Multi,10,1,0.1,1,0.1
+2,R,123,5,B_cell_vs_healthy,Hot-Spot,15,0,0.0,0,0.0
+2,R,123,5,B_cell_vs_healthy,Hot-Spot-Multi,15,0,0.0,0,0.0
+2,R,123,5,B_cell_vs_healthy,Offline-Module,49,2,0.04081632653061224,2,0.04081632653061224
+2,R,123,5,B_cell_vs_healthy,Shadowing,63,1,0.015873015873015872,1,0.015873015873015872
+2,R,123,5,B_cell_vs_healthy,Soiling,13,2,0.15384615384615385,1,0.07692307692307693
+2,R,123,5,B_cell_vs_healthy,Vegetation,98,8,0.08163265306122448,7,0.07142857142857142
+2,R,123,5,C_all_four_vs_healthy,Cracking,57,7,0.12280701754385964,7,0.12280701754385964
+2,R,123,5,C_all_four_vs_healthy,Diode,90,9,0.1,7,0.07777777777777778
+2,R,123,5,C_all_four_vs_healthy,Diode-Multi,10,2,0.2,3,0.3
+2,R,123,5,C_all_four_vs_healthy,Offline-Module,49,14,0.2857142857142857,14,0.2857142857142857
+2,R,123,5,C_all_four_vs_healthy,Shadowing,63,18,0.2857142857142857,15,0.23809523809523808
+2,R,123,5,C_all_four_vs_healthy,Soiling,13,6,0.46153846153846156,6,0.46153846153846156
+2,R,123,5,C_all_four_vs_healthy,Vegetation,98,11,0.11224489795918367,11,0.11224489795918367
+2,R,2026,pooled,A_hotspot_vs_healthy,Cell,563,44,0.07815275310834814,31,0.055062166962699825
+2,R,2026,pooled,A_hotspot_vs_healthy,Cell-Multi,386,42,0.10880829015544041,32,0.08290155440414508
+2,R,2026,pooled,A_hotspot_vs_healthy,Cracking,282,20,0.07092198581560284,18,0.06382978723404255
+2,R,2026,pooled,A_hotspot_vs_healthy,Diode,450,39,0.08666666666666667,29,0.06444444444444444
+2,R,2026,pooled,A_hotspot_vs_healthy,Diode-Multi,52,3,0.057692307692307696,3,0.057692307692307696
+2,R,2026,pooled,A_hotspot_vs_healthy,Offline-Module,248,50,0.20161290322580644,46,0.18548387096774194
+2,R,2026,pooled,A_hotspot_vs_healthy,Shadowing,317,55,0.17350157728706625,44,0.138801261829653
+2,R,2026,pooled,A_hotspot_vs_healthy,Soiling,61,10,0.16393442622950818,10,0.16393442622950818
+2,R,2026,pooled,A_hotspot_vs_healthy,Vegetation,492,26,0.052845528455284556,23,0.046747967479674794
+2,R,2026,pooled,B_cell_vs_healthy,Cracking,282,69,0.24468085106382978,68,0.24113475177304963
+2,R,2026,pooled,B_cell_vs_healthy,Diode,450,14,0.03111111111111111,8,0.017777777777777778
+2,R,2026,pooled,B_cell_vs_healthy,Diode-Multi,52,2,0.038461538461538464,1,0.019230769230769232
+2,R,2026,pooled,B_cell_vs_healthy,Hot-Spot,75,3,0.04,2,0.02666666666666667
+2,R,2026,pooled,B_cell_vs_healthy,Hot-Spot-Multi,74,3,0.04054054054054054,2,0.02702702702702703
+2,R,2026,pooled,B_cell_vs_healthy,Offline-Module,248,18,0.07258064516129033,14,0.056451612903225805
+2,R,2026,pooled,B_cell_vs_healthy,Shadowing,317,26,0.08201892744479496,20,0.06309148264984227
+2,R,2026,pooled,B_cell_vs_healthy,Soiling,61,19,0.3114754098360656,18,0.29508196721311475
+2,R,2026,pooled,B_cell_vs_healthy,Vegetation,492,139,0.28252032520325204,126,0.25609756097560976
+2,R,2026,pooled,C_all_four_vs_healthy,Cracking,282,89,0.31560283687943264,89,0.31560283687943264
+2,R,2026,pooled,C_all_four_vs_healthy,Diode,450,53,0.11777777777777777,47,0.10444444444444445
+2,R,2026,pooled,C_all_four_vs_healthy,Diode-Multi,52,5,0.09615384615384616,7,0.1346153846153846
+2,R,2026,pooled,C_all_four_vs_healthy,Offline-Module,248,68,0.27419354838709675,65,0.2620967741935484
+2,R,2026,pooled,C_all_four_vs_healthy,Shadowing,317,81,0.2555205047318612,79,0.24921135646687698
+2,R,2026,pooled,C_all_four_vs_healthy,Soiling,61,29,0.47540983606557374,29,0.47540983606557374
+2,R,2026,pooled,C_all_four_vs_healthy,Vegetation,492,165,0.3353658536585366,159,0.3231707317073171
+2,R,2026,1,A_hotspot_vs_healthy,Cell,112,5,0.044642857142857144,4,0.03571428571428571
+2,R,2026,1,A_hotspot_vs_healthy,Cell-Multi,78,8,0.10256410256410256,6,0.07692307692307693
+2,R,2026,1,A_hotspot_vs_healthy,Cracking,56,3,0.05357142857142857,3,0.05357142857142857
+2,R,2026,1,A_hotspot_vs_healthy,Diode,90,5,0.05555555555555555,4,0.044444444444444446
+2,R,2026,1,A_hotspot_vs_healthy,Diode-Multi,10,0,0.0,0,0.0
+2,R,2026,1,A_hotspot_vs_healthy,Offline-Module,49,13,0.2653061224489796,12,0.24489795918367346
+2,R,2026,1,A_hotspot_vs_healthy,Shadowing,64,14,0.21875,11,0.171875
+2,R,2026,1,A_hotspot_vs_healthy,Soiling,12,1,0.08333333333333333,1,0.08333333333333333
+2,R,2026,1,A_hotspot_vs_healthy,Vegetation,99,7,0.0707070707070707,6,0.06060606060606061
+2,R,2026,1,B_cell_vs_healthy,Cracking,56,19,0.3392857142857143,19,0.3392857142857143
+2,R,2026,1,B_cell_vs_healthy,Diode,90,1,0.011111111111111112,1,0.011111111111111112
+2,R,2026,1,B_cell_vs_healthy,Diode-Multi,10,0,0.0,0,0.0
+2,R,2026,1,B_cell_vs_healthy,Hot-Spot,15,0,0.0,0,0.0
+2,R,2026,1,B_cell_vs_healthy,Hot-Spot-Multi,15,1,0.06666666666666667,0,0.0
+2,R,2026,1,B_cell_vs_healthy,Offline-Module,49,4,0.08163265306122448,3,0.061224489795918366
+2,R,2026,1,B_cell_vs_healthy,Shadowing,64,5,0.078125,3,0.046875
+2,R,2026,1,B_cell_vs_healthy,Soiling,12,3,0.25,3,0.25
+2,R,2026,1,B_cell_vs_healthy,Vegetation,99,26,0.26262626262626265,25,0.25252525252525254
+2,R,2026,1,C_all_four_vs_healthy,Cracking,56,22,0.39285714285714285,22,0.39285714285714285
+2,R,2026,1,C_all_four_vs_healthy,Diode,90,6,0.06666666666666667,6,0.06666666666666667
+2,R,2026,1,C_all_four_vs_healthy,Diode-Multi,10,0,0.0,0,0.0
+2,R,2026,1,C_all_four_vs_healthy,Offline-Module,49,17,0.3469387755102041,16,0.32653061224489793
+2,R,2026,1,C_all_four_vs_healthy,Shadowing,64,19,0.296875,17,0.265625
+2,R,2026,1,C_all_four_vs_healthy,Soiling,12,4,0.3333333333333333,4,0.3333333333333333
+2,R,2026,1,C_all_four_vs_healthy,Vegetation,99,33,0.3333333333333333,34,0.3434343434343434
+2,R,2026,2,A_hotspot_vs_healthy,Cell,112,3,0.026785714285714284,2,0.017857142857142856
+2,R,2026,2,A_hotspot_vs_healthy,Cell-Multi,77,0,0.0,0,0.0
+2,R,2026,2,A_hotspot_vs_healthy,Cracking,57,2,0.03508771929824561,2,0.03508771929824561
+2,R,2026,2,A_hotspot_vs_healthy,Diode,90,2,0.022222222222222223,0,0.0
+2,R,2026,2,A_hotspot_vs_healthy,Diode-Multi,10,0,0.0,0,0.0
+2,R,2026,2,A_hotspot_vs_healthy,Offline-Module,50,4,0.08,3,0.06
+2,R,2026,2,A_hotspot_vs_healthy,Shadowing,64,5,0.078125,4,0.0625
+2,R,2026,2,A_hotspot_vs_healthy,Soiling,12,2,0.16666666666666666,2,0.16666666666666666
+2,R,2026,2,A_hotspot_vs_healthy,Vegetation,99,1,0.010101010101010102,1,0.010101010101010102
+2,R,2026,2,B_cell_vs_healthy,Cracking,57,0,0.0,0,0.0
+2,R,2026,2,B_cell_vs_healthy,Diode,90,0,0.0,0,0.0
+2,R,2026,2,B_cell_vs_healthy,Diode-Multi,10,0,0.0,0,0.0
+2,R,2026,2,B_cell_vs_healthy,Hot-Spot,15,1,0.06666666666666667,0,0.0
+2,R,2026,2,B_cell_vs_healthy,Hot-Spot-Multi,14,2,0.14285714285714285,2,0.14285714285714285
+2,R,2026,2,B_cell_vs_healthy,Offline-Module,50,0,0.0,0,0.0
+2,R,2026,2,B_cell_vs_healthy,Shadowing,64,1,0.015625,1,0.015625
+2,R,2026,2,B_cell_vs_healthy,Soiling,12,0,0.0,0,0.0
+2,R,2026,2,B_cell_vs_healthy,Vegetation,99,3,0.030303030303030304,2,0.020202020202020204
+2,R,2026,2,C_all_four_vs_healthy,Cracking,57,2,0.03508771929824561,2,0.03508771929824561
+2,R,2026,2,C_all_four_vs_healthy,Diode,90,2,0.022222222222222223,1,0.011111111111111112
+2,R,2026,2,C_all_four_vs_healthy,Diode-Multi,10,0,0.0,0,0.0
+2,R,2026,2,C_all_four_vs_healthy,Offline-Module,50,4,0.08,3,0.06
+2,R,2026,2,C_all_four_vs_healthy,Shadowing,64,6,0.09375,6,0.09375
+2,R,2026,2,C_all_four_vs_healthy,Soiling,12,2,0.16666666666666666,2,0.16666666666666666
+2,R,2026,2,C_all_four_vs_healthy,Vegetation,99,4,0.04040404040404041,3,0.030303030303030304
+2,R,2026,3,A_hotspot_vs_healthy,Cell,113,29,0.25663716814159293,22,0.19469026548672566
+2,R,2026,3,A_hotspot_vs_healthy,Cell-Multi,77,22,0.2857142857142857,17,0.22077922077922077
+2,R,2026,3,A_hotspot_vs_healthy,Cracking,56,14,0.25,12,0.21428571428571427
+2,R,2026,3,A_hotspot_vs_healthy,Diode,90,27,0.3,23,0.25555555555555554
+2,R,2026,3,A_hotspot_vs_healthy,Diode-Multi,11,2,0.18181818181818182,2,0.18181818181818182
+2,R,2026,3,A_hotspot_vs_healthy,Offline-Module,50,22,0.44,21,0.42
+2,R,2026,3,A_hotspot_vs_healthy,Shadowing,63,21,0.3333333333333333,19,0.30158730158730157
+2,R,2026,3,A_hotspot_vs_healthy,Soiling,12,3,0.25,3,0.25
+2,R,2026,3,A_hotspot_vs_healthy,Vegetation,98,16,0.16326530612244897,15,0.15306122448979592
+2,R,2026,3,B_cell_vs_healthy,Cracking,56,7,0.125,7,0.125
+2,R,2026,3,B_cell_vs_healthy,Diode,90,0,0.0,0,0.0
+2,R,2026,3,B_cell_vs_healthy,Diode-Multi,11,0,0.0,0,0.0
+2,R,2026,3,B_cell_vs_healthy,Hot-Spot,15,0,0.0,0,0.0
+2,R,2026,3,B_cell_vs_healthy,Hot-Spot-Multi,15,0,0.0,0,0.0
+2,R,2026,3,B_cell_vs_healthy,Offline-Module,50,0,0.0,0,0.0
+2,R,2026,3,B_cell_vs_healthy,Shadowing,63,6,0.09523809523809523,3,0.047619047619047616
+2,R,2026,3,B_cell_vs_healthy,Soiling,12,1,0.08333333333333333,1,0.08333333333333333
+2,R,2026,3,B_cell_vs_healthy,Vegetation,98,13,0.1326530612244898,9,0.09183673469387756
+2,R,2026,3,C_all_four_vs_healthy,Cracking,56,21,0.375,22,0.39285714285714285
+2,R,2026,3,C_all_four_vs_healthy,Diode,90,27,0.3,25,0.2777777777777778
+2,R,2026,3,C_all_four_vs_healthy,Diode-Multi,11,2,0.18181818181818182,4,0.36363636363636365
+2,R,2026,3,C_all_four_vs_healthy,Offline-Module,50,22,0.44,21,0.42
+2,R,2026,3,C_all_four_vs_healthy,Shadowing,63,27,0.42857142857142855,28,0.4444444444444444
+2,R,2026,3,C_all_four_vs_healthy,Soiling,12,4,0.3333333333333333,5,0.4166666666666667
+2,R,2026,3,C_all_four_vs_healthy,Vegetation,98,29,0.29591836734693877,29,0.29591836734693877
+2,R,2026,4,A_hotspot_vs_healthy,Cell,113,0,0.0,0,0.0
+2,R,2026,4,A_hotspot_vs_healthy,Cell-Multi,77,0,0.0,0,0.0
+2,R,2026,4,A_hotspot_vs_healthy,Cracking,56,0,0.0,0,0.0
+2,R,2026,4,A_hotspot_vs_healthy,Diode,90,1,0.011111111111111112,0,0.0
+2,R,2026,4,A_hotspot_vs_healthy,Diode-Multi,11,0,0.0,0,0.0
+2,R,2026,4,A_hotspot_vs_healthy,Offline-Module,50,3,0.06,2,0.04
+2,R,2026,4,A_hotspot_vs_healthy,Shadowing,63,3,0.047619047619047616,2,0.031746031746031744
+2,R,2026,4,A_hotspot_vs_healthy,Soiling,12,1,0.08333333333333333,1,0.08333333333333333
+2,R,2026,4,A_hotspot_vs_healthy,Vegetation,98,0,0.0,0,0.0
+2,R,2026,4,B_cell_vs_healthy,Cracking,56,16,0.2857142857142857,16,0.2857142857142857
+2,R,2026,4,B_cell_vs_healthy,Diode,90,7,0.07777777777777778,5,0.05555555555555555
+2,R,2026,4,B_cell_vs_healthy,Diode-Multi,11,0,0.0,0,0.0
+2,R,2026,4,B_cell_vs_healthy,Hot-Spot,15,1,0.06666666666666667,1,0.06666666666666667
+2,R,2026,4,B_cell_vs_healthy,Hot-Spot-Multi,15,0,0.0,0,0.0
+2,R,2026,4,B_cell_vs_healthy,Offline-Module,50,7,0.14,6,0.12
+2,R,2026,4,B_cell_vs_healthy,Shadowing,63,9,0.14285714285714285,9,0.14285714285714285
+2,R,2026,4,B_cell_vs_healthy,Soiling,12,10,0.8333333333333334,9,0.75
+2,R,2026,4,B_cell_vs_healthy,Vegetation,98,48,0.4897959183673469,44,0.4489795918367347
+2,R,2026,4,C_all_four_vs_healthy,Cracking,56,16,0.2857142857142857,16,0.2857142857142857
+2,R,2026,4,C_all_four_vs_healthy,Diode,90,8,0.08888888888888889,5,0.05555555555555555
+2,R,2026,4,C_all_four_vs_healthy,Diode-Multi,11,0,0.0,0,0.0
+2,R,2026,4,C_all_four_vs_healthy,Offline-Module,50,10,0.2,9,0.18
+2,R,2026,4,C_all_four_vs_healthy,Shadowing,63,12,0.19047619047619047,12,0.19047619047619047
+2,R,2026,4,C_all_four_vs_healthy,Soiling,12,11,0.9166666666666666,10,0.8333333333333334
+2,R,2026,4,C_all_four_vs_healthy,Vegetation,98,48,0.4897959183673469,44,0.4489795918367347
+2,R,2026,5,A_hotspot_vs_healthy,Cell,113,7,0.061946902654867256,3,0.02654867256637168
+2,R,2026,5,A_hotspot_vs_healthy,Cell-Multi,77,12,0.15584415584415584,9,0.11688311688311688
+2,R,2026,5,A_hotspot_vs_healthy,Cracking,57,1,0.017543859649122806,1,0.017543859649122806
+2,R,2026,5,A_hotspot_vs_healthy,Diode,90,4,0.044444444444444446,2,0.022222222222222223
+2,R,2026,5,A_hotspot_vs_healthy,Diode-Multi,10,1,0.1,1,0.1
+2,R,2026,5,A_hotspot_vs_healthy,Offline-Module,49,8,0.16326530612244897,8,0.16326530612244897
+2,R,2026,5,A_hotspot_vs_healthy,Shadowing,63,12,0.19047619047619047,8,0.12698412698412698
+2,R,2026,5,A_hotspot_vs_healthy,Soiling,13,3,0.23076923076923078,3,0.23076923076923078
+2,R,2026,5,A_hotspot_vs_healthy,Vegetation,98,2,0.02040816326530612,1,0.01020408163265306
+2,R,2026,5,B_cell_vs_healthy,Cracking,57,27,0.47368421052631576,26,0.45614035087719296
+2,R,2026,5,B_cell_vs_healthy,Diode,90,6,0.06666666666666667,2,0.022222222222222223
+2,R,2026,5,B_cell_vs_healthy,Diode-Multi,10,2,0.2,1,0.1
+2,R,2026,5,B_cell_vs_healthy,Hot-Spot,15,1,0.06666666666666667,1,0.06666666666666667
+2,R,2026,5,B_cell_vs_healthy,Hot-Spot-Multi,15,0,0.0,0,0.0
+2,R,2026,5,B_cell_vs_healthy,Offline-Module,49,7,0.14285714285714285,5,0.10204081632653061
+2,R,2026,5,B_cell_vs_healthy,Shadowing,63,5,0.07936507936507936,4,0.06349206349206349
+2,R,2026,5,B_cell_vs_healthy,Soiling,13,5,0.38461538461538464,5,0.38461538461538464
+2,R,2026,5,B_cell_vs_healthy,Vegetation,98,49,0.5,46,0.46938775510204084
+2,R,2026,5,C_all_four_vs_healthy,Cracking,57,28,0.49122807017543857,27,0.47368421052631576
+2,R,2026,5,C_all_four_vs_healthy,Diode,90,10,0.1111111111111111,10,0.1111111111111111
+2,R,2026,5,C_all_four_vs_healthy,Diode-Multi,10,3,0.3,3,0.3
+2,R,2026,5,C_all_four_vs_healthy,Offline-Module,49,15,0.30612244897959184,16,0.32653061224489793
+2,R,2026,5,C_all_four_vs_healthy,Shadowing,63,17,0.2698412698412698,16,0.25396825396825395
+2,R,2026,5,C_all_four_vs_healthy,Soiling,13,8,0.6153846153846154,8,0.6153846153846154
+2,R,2026,5,C_all_four_vs_healthy,Vegetation,98,51,0.5204081632653061,49,0.5
+2,S,42,pooled,A_hotspot_vs_healthy,Cell,563,5,0.008880994671403197,3,0.0053285968028419185
+2,S,42,pooled,A_hotspot_vs_healthy,Cell-Multi,386,0,0.0,0,0.0
+2,S,42,pooled,A_hotspot_vs_healthy,Cracking,282,3,0.010638297872340425,2,0.0070921985815602835
+2,S,42,pooled,A_hotspot_vs_healthy,Diode,450,3,0.006666666666666667,1,0.0022222222222222222
+2,S,42,pooled,A_hotspot_vs_healthy,Diode-Multi,52,0,0.0,0,0.0
+2,S,42,pooled,A_hotspot_vs_healthy,Offline-Module,248,9,0.036290322580645164,6,0.024193548387096774
+2,S,42,pooled,A_hotspot_vs_healthy,Shadowing,317,11,0.03470031545741325,5,0.015772870662460567
+2,S,42,pooled,A_hotspot_vs_healthy,Soiling,61,2,0.03278688524590164,2,0.03278688524590164
+2,S,42,pooled,A_hotspot_vs_healthy,Vegetation,492,5,0.01016260162601626,3,0.006097560975609756
+2,S,42,pooled,B_cell_vs_healthy,Cracking,282,78,0.2765957446808511,74,0.2624113475177305
+2,S,42,pooled,B_cell_vs_healthy,Diode,450,22,0.04888888888888889,18,0.04
+2,S,42,pooled,B_cell_vs_healthy,Diode-Multi,52,5,0.09615384615384616,5,0.09615384615384616
+2,S,42,pooled,B_cell_vs_healthy,Hot-Spot,75,9,0.12,7,0.09333333333333334
+2,S,42,pooled,B_cell_vs_healthy,Hot-Spot-Multi,74,3,0.04054054054054054,3,0.04054054054054054
+2,S,42,pooled,B_cell_vs_healthy,Offline-Module,248,28,0.11290322580645161,23,0.09274193548387097
+2,S,42,pooled,B_cell_vs_healthy,Shadowing,317,47,0.14826498422712933,41,0.12933753943217666
+2,S,42,pooled,B_cell_vs_healthy,Soiling,61,18,0.29508196721311475,18,0.29508196721311475
+2,S,42,pooled,B_cell_vs_healthy,Vegetation,492,158,0.32113821138211385,155,0.3150406504065041
+2,S,42,pooled,C_all_four_vs_healthy,Cracking,282,81,0.2872340425531915,79,0.2801418439716312
+2,S,42,pooled,C_all_four_vs_healthy,Diode,450,25,0.05555555555555555,22,0.04888888888888889
+2,S,42,pooled,C_all_four_vs_healthy,Diode-Multi,52,5,0.09615384615384616,5,0.09615384615384616
+2,S,42,pooled,C_all_four_vs_healthy,Offline-Module,248,37,0.14919354838709678,32,0.12903225806451613
+2,S,42,pooled,C_all_four_vs_healthy,Shadowing,317,58,0.1829652996845426,55,0.17350157728706625
+2,S,42,pooled,C_all_four_vs_healthy,Soiling,61,20,0.32786885245901637,20,0.32786885245901637
+2,S,42,pooled,C_all_four_vs_healthy,Vegetation,492,163,0.3313008130081301,162,0.32926829268292684
+2,S,42,1,A_hotspot_vs_healthy,Cell,112,0,0.0,0,0.0
+2,S,42,1,A_hotspot_vs_healthy,Cell-Multi,78,0,0.0,0,0.0
+2,S,42,1,A_hotspot_vs_healthy,Cracking,56,0,0.0,0,0.0
+2,S,42,1,A_hotspot_vs_healthy,Diode,90,0,0.0,0,0.0
+2,S,42,1,A_hotspot_vs_healthy,Diode-Multi,10,0,0.0,0,0.0
+2,S,42,1,A_hotspot_vs_healthy,Offline-Module,49,1,0.02040816326530612,1,0.02040816326530612
+2,S,42,1,A_hotspot_vs_healthy,Shadowing,64,2,0.03125,1,0.015625
+2,S,42,1,A_hotspot_vs_healthy,Soiling,12,0,0.0,0,0.0
+2,S,42,1,A_hotspot_vs_healthy,Vegetation,99,0,0.0,0,0.0
+2,S,42,1,B_cell_vs_healthy,Cracking,56,23,0.4107142857142857,21,0.375
+2,S,42,1,B_cell_vs_healthy,Diode,90,2,0.022222222222222223,1,0.011111111111111112
+2,S,42,1,B_cell_vs_healthy,Diode-Multi,10,1,0.1,1,0.1
+2,S,42,1,B_cell_vs_healthy,Hot-Spot,15,1,0.06666666666666667,0,0.0
+2,S,42,1,B_cell_vs_healthy,Hot-Spot-Multi,15,1,0.06666666666666667,1,0.06666666666666667
+2,S,42,1,B_cell_vs_healthy,Offline-Module,49,3,0.061224489795918366,3,0.061224489795918366
+2,S,42,1,B_cell_vs_healthy,Shadowing,64,6,0.09375,5,0.078125
+2,S,42,1,B_cell_vs_healthy,Soiling,12,4,0.3333333333333333,4,0.3333333333333333
+2,S,42,1,B_cell_vs_healthy,Vegetation,99,33,0.3333333333333333,33,0.3333333333333333
+2,S,42,1,C_all_four_vs_healthy,Cracking,56,23,0.4107142857142857,23,0.4107142857142857
+2,S,42,1,C_all_four_vs_healthy,Diode,90,2,0.022222222222222223,1,0.011111111111111112
+2,S,42,1,C_all_four_vs_healthy,Diode-Multi,10,1,0.1,1,0.1
+2,S,42,1,C_all_four_vs_healthy,Offline-Module,49,4,0.08163265306122448,4,0.08163265306122448
+2,S,42,1,C_all_four_vs_healthy,Shadowing,64,8,0.125,7,0.109375
+2,S,42,1,C_all_four_vs_healthy,Soiling,12,4,0.3333333333333333,4,0.3333333333333333
+2,S,42,1,C_all_four_vs_healthy,Vegetation,99,33,0.3333333333333333,33,0.3333333333333333
+2,S,42,2,A_hotspot_vs_healthy,Cell,112,3,0.026785714285714284,2,0.017857142857142856
+2,S,42,2,A_hotspot_vs_healthy,Cell-Multi,77,0,0.0,0,0.0
+2,S,42,2,A_hotspot_vs_healthy,Cracking,57,0,0.0,0,0.0
+2,S,42,2,A_hotspot_vs_healthy,Diode,90,0,0.0,0,0.0
+2,S,42,2,A_hotspot_vs_healthy,Diode-Multi,10,0,0.0,0,0.0
+2,S,42,2,A_hotspot_vs_healthy,Offline-Module,50,1,0.02,1,0.02
+2,S,42,2,A_hotspot_vs_healthy,Shadowing,64,2,0.03125,2,0.03125
+2,S,42,2,A_hotspot_vs_healthy,Soiling,12,0,0.0,0,0.0
+2,S,42,2,A_hotspot_vs_healthy,Vegetation,99,2,0.020202020202020204,1,0.010101010101010102
+2,S,42,2,B_cell_vs_healthy,Cracking,57,16,0.2807017543859649,15,0.2631578947368421
+2,S,42,2,B_cell_vs_healthy,Diode,90,6,0.06666666666666667,4,0.044444444444444446
+2,S,42,2,B_cell_vs_healthy,Diode-Multi,10,0,0.0,0,0.0
+2,S,42,2,B_cell_vs_healthy,Hot-Spot,15,4,0.26666666666666666,3,0.2
+2,S,42,2,B_cell_vs_healthy,Hot-Spot-Multi,14,1,0.07142857142857142,1,0.07142857142857142
+2,S,42,2,B_cell_vs_healthy,Offline-Module,50,14,0.28,13,0.26
+2,S,42,2,B_cell_vs_healthy,Shadowing,64,20,0.3125,18,0.28125
+2,S,42,2,B_cell_vs_healthy,Soiling,12,5,0.4166666666666667,5,0.4166666666666667
+2,S,42,2,B_cell_vs_healthy,Vegetation,99,42,0.42424242424242425,42,0.42424242424242425
+2,S,42,2,C_all_four_vs_healthy,Cracking,57,16,0.2807017543859649,16,0.2807017543859649
+2,S,42,2,C_all_four_vs_healthy,Diode,90,6,0.06666666666666667,5,0.05555555555555555
+2,S,42,2,C_all_four_vs_healthy,Diode-Multi,10,0,0.0,0,0.0
+2,S,42,2,C_all_four_vs_healthy,Offline-Module,50,15,0.3,16,0.32
+2,S,42,2,C_all_four_vs_healthy,Shadowing,64,22,0.34375,21,0.328125
+2,S,42,2,C_all_four_vs_healthy,Soiling,12,5,0.4166666666666667,5,0.4166666666666667
+2,S,42,2,C_all_four_vs_healthy,Vegetation,99,44,0.4444444444444444,43,0.43434343434343436
+2,S,42,3,A_hotspot_vs_healthy,Cell,113,1,0.008849557522123894,0,0.0
+2,S,42,3,A_hotspot_vs_healthy,Cell-Multi,77,0,0.0,0,0.0
+2,S,42,3,A_hotspot_vs_healthy,Cracking,56,2,0.03571428571428571,1,0.017857142857142856
+2,S,42,3,A_hotspot_vs_healthy,Diode,90,0,0.0,0,0.0
+2,S,42,3,A_hotspot_vs_healthy,Diode-Multi,11,0,0.0,0,0.0
+2,S,42,3,A_hotspot_vs_healthy,Offline-Module,50,3,0.06,2,0.04
+2,S,42,3,A_hotspot_vs_healthy,Shadowing,63,0,0.0,0,0.0
+2,S,42,3,A_hotspot_vs_healthy,Soiling,12,0,0.0,0,0.0
+2,S,42,3,A_hotspot_vs_healthy,Vegetation,98,3,0.030612244897959183,2,0.02040816326530612
+2,S,42,3,B_cell_vs_healthy,Cracking,56,12,0.21428571428571427,12,0.21428571428571427
+2,S,42,3,B_cell_vs_healthy,Diode,90,7,0.07777777777777778,6,0.06666666666666667
+2,S,42,3,B_cell_vs_healthy,Diode-Multi,11,1,0.09090909090909091,1,0.09090909090909091
+2,S,42,3,B_cell_vs_healthy,Hot-Spot,15,3,0.2,3,0.2
+2,S,42,3,B_cell_vs_healthy,Hot-Spot-Multi,15,1,0.06666666666666667,1,0.06666666666666667
+2,S,42,3,B_cell_vs_healthy,Offline-Module,50,4,0.08,3,0.06
+2,S,42,3,B_cell_vs_healthy,Shadowing,63,13,0.20634920634920634,12,0.19047619047619047
+2,S,42,3,B_cell_vs_healthy,Soiling,12,1,0.08333333333333333,1,0.08333333333333333
+2,S,42,3,B_cell_vs_healthy,Vegetation,98,31,0.3163265306122449,30,0.30612244897959184
+2,S,42,3,C_all_four_vs_healthy,Cracking,56,14,0.25,13,0.23214285714285715
+2,S,42,3,C_all_four_vs_healthy,Diode,90,7,0.07777777777777778,6,0.06666666666666667
+2,S,42,3,C_all_four_vs_healthy,Diode-Multi,11,1,0.09090909090909091,1,0.09090909090909091
+2,S,42,3,C_all_four_vs_healthy,Offline-Module,50,7,0.14,6,0.12
+2,S,42,3,C_all_four_vs_healthy,Shadowing,63,13,0.20634920634920634,12,0.19047619047619047
+2,S,42,3,C_all_four_vs_healthy,Soiling,12,1,0.08333333333333333,1,0.08333333333333333
+2,S,42,3,C_all_four_vs_healthy,Vegetation,98,34,0.3469387755102041,34,0.3469387755102041
+2,S,42,4,A_hotspot_vs_healthy,Cell,113,0,0.0,0,0.0
+2,S,42,4,A_hotspot_vs_healthy,Cell-Multi,77,0,0.0,0,0.0
+2,S,42,4,A_hotspot_vs_healthy,Cracking,56,0,0.0,0,0.0
+2,S,42,4,A_hotspot_vs_healthy,Diode,90,0,0.0,0,0.0
+2,S,42,4,A_hotspot_vs_healthy,Diode-Multi,11,0,0.0,0,0.0
+2,S,42,4,A_hotspot_vs_healthy,Offline-Module,50,0,0.0,0,0.0
+2,S,42,4,A_hotspot_vs_healthy,Shadowing,63,0,0.0,0,0.0
+2,S,42,4,A_hotspot_vs_healthy,Soiling,12,0,0.0,0,0.0
+2,S,42,4,A_hotspot_vs_healthy,Vegetation,98,0,0.0,0,0.0
+2,S,42,4,B_cell_vs_healthy,Cracking,56,0,0.0,0,0.0
+2,S,42,4,B_cell_vs_healthy,Diode,90,0,0.0,0,0.0
+2,S,42,4,B_cell_vs_healthy,Diode-Multi,11,0,0.0,0,0.0
+2,S,42,4,B_cell_vs_healthy,Hot-Spot,15,0,0.0,0,0.0
+2,S,42,4,B_cell_vs_healthy,Hot-Spot-Multi,15,0,0.0,0,0.0
+2,S,42,4,B_cell_vs_healthy,Offline-Module,50,0,0.0,0,0.0
+2,S,42,4,B_cell_vs_healthy,Shadowing,63,0,0.0,0,0.0
+2,S,42,4,B_cell_vs_healthy,Soiling,12,1,0.08333333333333333,1,0.08333333333333333
+2,S,42,4,B_cell_vs_healthy,Vegetation,98,2,0.02040816326530612,2,0.02040816326530612
+2,S,42,4,C_all_four_vs_healthy,Cracking,56,0,0.0,0,0.0
+2,S,42,4,C_all_four_vs_healthy,Diode,90,0,0.0,0,0.0
+2,S,42,4,C_all_four_vs_healthy,Diode-Multi,11,0,0.0,0,0.0
+2,S,42,4,C_all_four_vs_healthy,Offline-Module,50,0,0.0,0,0.0
+2,S,42,4,C_all_four_vs_healthy,Shadowing,63,0,0.0,0,0.0
+2,S,42,4,C_all_four_vs_healthy,Soiling,12,1,0.08333333333333333,1,0.08333333333333333
+2,S,42,4,C_all_four_vs_healthy,Vegetation,98,2,0.02040816326530612,2,0.02040816326530612
+2,S,42,5,A_hotspot_vs_healthy,Cell,113,1,0.008849557522123894,1,0.008849557522123894
+2,S,42,5,A_hotspot_vs_healthy,Cell-Multi,77,0,0.0,0,0.0
+2,S,42,5,A_hotspot_vs_healthy,Cracking,57,1,0.017543859649122806,1,0.017543859649122806
+2,S,42,5,A_hotspot_vs_healthy,Diode,90,3,0.03333333333333333,1,0.011111111111111112
+2,S,42,5,A_hotspot_vs_healthy,Diode-Multi,10,0,0.0,0,0.0
+2,S,42,5,A_hotspot_vs_healthy,Offline-Module,49,4,0.08163265306122448,2,0.04081632653061224
+2,S,42,5,A_hotspot_vs_healthy,Shadowing,63,7,0.1111111111111111,2,0.031746031746031744
+2,S,42,5,A_hotspot_vs_healthy,Soiling,13,2,0.15384615384615385,2,0.15384615384615385
+2,S,42,5,A_hotspot_vs_healthy,Vegetation,98,0,0.0,0,0.0
+2,S,42,5,B_cell_vs_healthy,Cracking,57,27,0.47368421052631576,26,0.45614035087719296
+2,S,42,5,B_cell_vs_healthy,Diode,90,7,0.07777777777777778,7,0.07777777777777778
+2,S,42,5,B_cell_vs_healthy,Diode-Multi,10,3,0.3,3,0.3
+2,S,42,5,B_cell_vs_healthy,Hot-Spot,15,1,0.06666666666666667,1,0.06666666666666667
+2,S,42,5,B_cell_vs_healthy,Hot-Spot-Multi,15,0,0.0,0,0.0
+2,S,42,5,B_cell_vs_healthy,Offline-Module,49,7,0.14285714285714285,4,0.08163265306122448
+2,S,42,5,B_cell_vs_healthy,Shadowing,63,8,0.12698412698412698,6,0.09523809523809523
+2,S,42,5,B_cell_vs_healthy,Soiling,13,7,0.5384615384615384,7,0.5384615384615384
+2,S,42,5,B_cell_vs_healthy,Vegetation,98,50,0.5102040816326531,48,0.4897959183673469
+2,S,42,5,C_all_four_vs_healthy,Cracking,57,28,0.49122807017543857,27,0.47368421052631576
+2,S,42,5,C_all_four_vs_healthy,Diode,90,10,0.1111111111111111,10,0.1111111111111111
+2,S,42,5,C_all_four_vs_healthy,Diode-Multi,10,3,0.3,3,0.3
+2,S,42,5,C_all_four_vs_healthy,Offline-Module,49,11,0.22448979591836735,6,0.12244897959183673
+2,S,42,5,C_all_four_vs_healthy,Shadowing,63,15,0.23809523809523808,15,0.23809523809523808
+2,S,42,5,C_all_four_vs_healthy,Soiling,13,9,0.6923076923076923,9,0.6923076923076923
+2,S,42,5,C_all_four_vs_healthy,Vegetation,98,50,0.5102040816326531,50,0.5102040816326531
+2,S,123,pooled,A_hotspot_vs_healthy,Cell,563,7,0.012433392539964476,6,0.010657193605683837
+2,S,123,pooled,A_hotspot_vs_healthy,Cell-Multi,386,4,0.010362694300518135,3,0.007772020725388601
+2,S,123,pooled,A_hotspot_vs_healthy,Cracking,282,7,0.024822695035460994,7,0.024822695035460994
+2,S,123,pooled,A_hotspot_vs_healthy,Diode,450,4,0.008888888888888889,3,0.006666666666666667
+2,S,123,pooled,A_hotspot_vs_healthy,Diode-Multi,52,1,0.019230769230769232,1,0.019230769230769232
+2,S,123,pooled,A_hotspot_vs_healthy,Offline-Module,248,24,0.0967741935483871,14,0.056451612903225805
+2,S,123,pooled,A_hotspot_vs_healthy,Shadowing,317,20,0.06309148264984227,17,0.05362776025236593
+2,S,123,pooled,A_hotspot_vs_healthy,Soiling,61,3,0.04918032786885246,3,0.04918032786885246
+2,S,123,pooled,A_hotspot_vs_healthy,Vegetation,492,5,0.01016260162601626,5,0.01016260162601626
+2,S,123,pooled,B_cell_vs_healthy,Cracking,282,71,0.25177304964539005,71,0.25177304964539005
+2,S,123,pooled,B_cell_vs_healthy,Diode,450,16,0.035555555555555556,10,0.022222222222222223
+2,S,123,pooled,B_cell_vs_healthy,Diode-Multi,52,4,0.07692307692307693,4,0.07692307692307693
+2,S,123,pooled,B_cell_vs_healthy,Hot-Spot,75,2,0.02666666666666667,2,0.02666666666666667
+2,S,123,pooled,B_cell_vs_healthy,Hot-Spot-Multi,74,4,0.05405405405405406,2,0.02702702702702703
+2,S,123,pooled,B_cell_vs_healthy,Offline-Module,248,11,0.04435483870967742,8,0.03225806451612903
+2,S,123,pooled,B_cell_vs_healthy,Shadowing,317,31,0.09779179810725552,27,0.08517350157728706
+2,S,123,pooled,B_cell_vs_healthy,Soiling,61,21,0.3442622950819672,20,0.32786885245901637
+2,S,123,pooled,B_cell_vs_healthy,Vegetation,492,98,0.1991869918699187,95,0.19308943089430894
+2,S,123,pooled,C_all_four_vs_healthy,Cracking,282,78,0.2765957446808511,78,0.2765957446808511
+2,S,123,pooled,C_all_four_vs_healthy,Diode,450,20,0.044444444444444446,15,0.03333333333333333
+2,S,123,pooled,C_all_four_vs_healthy,Diode-Multi,52,5,0.09615384615384616,5,0.09615384615384616
+2,S,123,pooled,C_all_four_vs_healthy,Offline-Module,248,35,0.14112903225806453,27,0.10887096774193548
+2,S,123,pooled,C_all_four_vs_healthy,Shadowing,317,51,0.1608832807570978,48,0.15141955835962145
+2,S,123,pooled,C_all_four_vs_healthy,Soiling,61,24,0.39344262295081966,23,0.3770491803278688
+2,S,123,pooled,C_all_four_vs_healthy,Vegetation,492,103,0.20934959349593496,101,0.20528455284552846
+2,S,123,1,A_hotspot_vs_healthy,Cell,112,1,0.008928571428571428,1,0.008928571428571428
+2,S,123,1,A_hotspot_vs_healthy,Cell-Multi,78,0,0.0,0,0.0
+2,S,123,1,A_hotspot_vs_healthy,Cracking,56,2,0.03571428571428571,2,0.03571428571428571
+2,S,123,1,A_hotspot_vs_healthy,Diode,90,2,0.022222222222222223,2,0.022222222222222223
+2,S,123,1,A_hotspot_vs_healthy,Diode-Multi,10,0,0.0,0,0.0
+2,S,123,1,A_hotspot_vs_healthy,Offline-Module,49,9,0.1836734693877551,5,0.10204081632653061
+2,S,123,1,A_hotspot_vs_healthy,Shadowing,64,4,0.0625,3,0.046875
+2,S,123,1,A_hotspot_vs_healthy,Soiling,12,0,0.0,0,0.0
+2,S,123,1,A_hotspot_vs_healthy,Vegetation,99,2,0.020202020202020204,2,0.020202020202020204
+2,S,123,1,B_cell_vs_healthy,Cracking,56,31,0.5535714285714286,31,0.5535714285714286
+2,S,123,1,B_cell_vs_healthy,Diode,90,7,0.07777777777777778,4,0.044444444444444446
+2,S,123,1,B_cell_vs_healthy,Diode-Multi,10,1,0.1,1,0.1
+2,S,123,1,B_cell_vs_healthy,Hot-Spot,15,1,0.06666666666666667,1,0.06666666666666667
+2,S,123,1,B_cell_vs_healthy,Hot-Spot-Multi,15,1,0.06666666666666667,1,0.06666666666666667
+2,S,123,1,B_cell_vs_healthy,Offline-Module,49,5,0.10204081632653061,4,0.08163265306122448
+2,S,123,1,B_cell_vs_healthy,Shadowing,64,18,0.28125,16,0.25
+2,S,123,1,B_cell_vs_healthy,Soiling,12,10,0.8333333333333334,10,0.8333333333333334
+2,S,123,1,B_cell_vs_healthy,Vegetation,99,56,0.5656565656565656,54,0.5454545454545454
+2,S,123,1,C_all_four_vs_healthy,Cracking,56,33,0.5892857142857143,33,0.5892857142857143
+2,S,123,1,C_all_four_vs_healthy,Diode,90,9,0.1,6,0.06666666666666667
+2,S,123,1,C_all_four_vs_healthy,Diode-Multi,10,1,0.1,1,0.1
+2,S,123,1,C_all_four_vs_healthy,Offline-Module,49,14,0.2857142857142857,11,0.22448979591836735
+2,S,123,1,C_all_four_vs_healthy,Shadowing,64,22,0.34375,22,0.34375
+2,S,123,1,C_all_four_vs_healthy,Soiling,12,10,0.8333333333333334,10,0.8333333333333334
+2,S,123,1,C_all_four_vs_healthy,Vegetation,99,58,0.5858585858585859,56,0.5656565656565656
+2,S,123,2,A_hotspot_vs_healthy,Cell,112,0,0.0,0,0.0
+2,S,123,2,A_hotspot_vs_healthy,Cell-Multi,77,0,0.0,0,0.0
+2,S,123,2,A_hotspot_vs_healthy,Cracking,57,0,0.0,0,0.0
+2,S,123,2,A_hotspot_vs_healthy,Diode,90,0,0.0,0,0.0
+2,S,123,2,A_hotspot_vs_healthy,Diode-Multi,10,0,0.0,0,0.0
+2,S,123,2,A_hotspot_vs_healthy,Offline-Module,50,0,0.0,0,0.0
+2,S,123,2,A_hotspot_vs_healthy,Shadowing,64,1,0.015625,1,0.015625
+2,S,123,2,A_hotspot_vs_healthy,Soiling,12,0,0.0,0,0.0
+2,S,123,2,A_hotspot_vs_healthy,Vegetation,99,0,0.0,0,0.0
+2,S,123,2,B_cell_vs_healthy,Cracking,57,3,0.05263157894736842,3,0.05263157894736842
+2,S,123,2,B_cell_vs_healthy,Diode,90,1,0.011111111111111112,1,0.011111111111111112
+2,S,123,2,B_cell_vs_healthy,Diode-Multi,10,0,0.0,0,0.0
+2,S,123,2,B_cell_vs_healthy,Hot-Spot,15,0,0.0,0,0.0
+2,S,123,2,B_cell_vs_healthy,Hot-Spot-Multi,14,2,0.14285714285714285,0,0.0
+2,S,123,2,B_cell_vs_healthy,Offline-Module,50,2,0.04,2,0.04
+2,S,123,2,B_cell_vs_healthy,Shadowing,64,1,0.015625,0,0.0
+2,S,123,2,B_cell_vs_healthy,Soiling,12,2,0.16666666666666666,1,0.08333333333333333
+2,S,123,2,B_cell_vs_healthy,Vegetation,99,5,0.050505050505050504,5,0.050505050505050504
+2,S,123,2,C_all_four_vs_healthy,Cracking,57,3,0.05263157894736842,3,0.05263157894736842
+2,S,123,2,C_all_four_vs_healthy,Diode,90,1,0.011111111111111112,1,0.011111111111111112
+2,S,123,2,C_all_four_vs_healthy,Diode-Multi,10,0,0.0,0,0.0
+2,S,123,2,C_all_four_vs_healthy,Offline-Module,50,2,0.04,2,0.04
+2,S,123,2,C_all_four_vs_healthy,Shadowing,64,2,0.03125,1,0.015625
+2,S,123,2,C_all_four_vs_healthy,Soiling,12,2,0.16666666666666666,1,0.08333333333333333
+2,S,123,2,C_all_four_vs_healthy,Vegetation,99,5,0.050505050505050504,5,0.050505050505050504
+2,S,123,3,A_hotspot_vs_healthy,Cell,113,5,0.04424778761061947,5,0.04424778761061947
+2,S,123,3,A_hotspot_vs_healthy,Cell-Multi,77,1,0.012987012987012988,1,0.012987012987012988
+2,S,123,3,A_hotspot_vs_healthy,Cracking,56,4,0.07142857142857142,4,0.07142857142857142
+2,S,123,3,A_hotspot_vs_healthy,Diode,90,1,0.011111111111111112,0,0.0
+2,S,123,3,A_hotspot_vs_healthy,Diode-Multi,11,0,0.0,0,0.0
+2,S,123,3,A_hotspot_vs_healthy,Offline-Module,50,7,0.14,4,0.08
+2,S,123,3,A_hotspot_vs_healthy,Shadowing,63,8,0.12698412698412698,8,0.12698412698412698
+2,S,123,3,A_hotspot_vs_healthy,Soiling,12,1,0.08333333333333333,1,0.08333333333333333
+2,S,123,3,A_hotspot_vs_healthy,Vegetation,98,3,0.030612244897959183,3,0.030612244897959183
+2,S,123,3,B_cell_vs_healthy,Cracking,56,29,0.5178571428571429,29,0.5178571428571429
+2,S,123,3,B_cell_vs_healthy,Diode,90,7,0.07777777777777778,4,0.044444444444444446
+2,S,123,3,B_cell_vs_healthy,Diode-Multi,11,2,0.18181818181818182,2,0.18181818181818182
+2,S,123,3,B_cell_vs_healthy,Hot-Spot,15,0,0.0,0,0.0
+2,S,123,3,B_cell_vs_healthy,Hot-Spot-Multi,15,1,0.06666666666666667,1,0.06666666666666667
+2,S,123,3,B_cell_vs_healthy,Offline-Module,50,3,0.06,2,0.04
+2,S,123,3,B_cell_vs_healthy,Shadowing,63,9,0.14285714285714285,8,0.12698412698412698
+2,S,123,3,B_cell_vs_healthy,Soiling,12,4,0.3333333333333333,4,0.3333333333333333
+2,S,123,3,B_cell_vs_healthy,Vegetation,98,21,0.21428571428571427,20,0.20408163265306123
+2,S,123,3,C_all_four_vs_healthy,Cracking,56,33,0.5892857142857143,33,0.5892857142857143
+2,S,123,3,C_all_four_vs_healthy,Diode,90,8,0.08888888888888889,6,0.06666666666666667
+2,S,123,3,C_all_four_vs_healthy,Diode-Multi,11,2,0.18181818181818182,2,0.18181818181818182
+2,S,123,3,C_all_four_vs_healthy,Offline-Module,50,10,0.2,8,0.16
+2,S,123,3,C_all_four_vs_healthy,Shadowing,63,17,0.2698412698412698,16,0.25396825396825395
+2,S,123,3,C_all_four_vs_healthy,Soiling,12,5,0.4166666666666667,5,0.4166666666666667
+2,S,123,3,C_all_four_vs_healthy,Vegetation,98,24,0.24489795918367346,24,0.24489795918367346
+2,S,123,4,A_hotspot_vs_healthy,Cell,113,0,0.0,0,0.0
+2,S,123,4,A_hotspot_vs_healthy,Cell-Multi,77,0,0.0,0,0.0
+2,S,123,4,A_hotspot_vs_healthy,Cracking,56,0,0.0,0,0.0
+2,S,123,4,A_hotspot_vs_healthy,Diode,90,0,0.0,0,0.0
+2,S,123,4,A_hotspot_vs_healthy,Diode-Multi,11,0,0.0,0,0.0
+2,S,123,4,A_hotspot_vs_healthy,Offline-Module,50,0,0.0,0,0.0
+2,S,123,4,A_hotspot_vs_healthy,Shadowing,63,2,0.031746031746031744,1,0.015873015873015872
+2,S,123,4,A_hotspot_vs_healthy,Soiling,12,0,0.0,0,0.0
+2,S,123,4,A_hotspot_vs_healthy,Vegetation,98,0,0.0,0,0.0
+2,S,123,4,B_cell_vs_healthy,Cracking,56,2,0.03571428571428571,2,0.03571428571428571
+2,S,123,4,B_cell_vs_healthy,Diode,90,0,0.0,0,0.0
+2,S,123,4,B_cell_vs_healthy,Diode-Multi,11,0,0.0,0,0.0
+2,S,123,4,B_cell_vs_healthy,Hot-Spot,15,1,0.06666666666666667,1,0.06666666666666667
+2,S,123,4,B_cell_vs_healthy,Hot-Spot-Multi,15,0,0.0,0,0.0
+2,S,123,4,B_cell_vs_healthy,Offline-Module,50,0,0.0,0,0.0
+2,S,123,4,B_cell_vs_healthy,Shadowing,63,2,0.031746031746031744,2,0.031746031746031744
+2,S,123,4,B_cell_vs_healthy,Soiling,12,3,0.25,3,0.25
+2,S,123,4,B_cell_vs_healthy,Vegetation,98,6,0.061224489795918366,6,0.061224489795918366
+2,S,123,4,C_all_four_vs_healthy,Cracking,56,2,0.03571428571428571,2,0.03571428571428571
+2,S,123,4,C_all_four_vs_healthy,Diode,90,0,0.0,0,0.0
+2,S,123,4,C_all_four_vs_healthy,Diode-Multi,11,0,0.0,0,0.0
+2,S,123,4,C_all_four_vs_healthy,Offline-Module,50,0,0.0,0,0.0
+2,S,123,4,C_all_four_vs_healthy,Shadowing,63,4,0.06349206349206349,3,0.047619047619047616
+2,S,123,4,C_all_four_vs_healthy,Soiling,12,3,0.25,3,0.25
+2,S,123,4,C_all_four_vs_healthy,Vegetation,98,6,0.061224489795918366,6,0.061224489795918366
+2,S,123,5,A_hotspot_vs_healthy,Cell,113,1,0.008849557522123894,0,0.0
+2,S,123,5,A_hotspot_vs_healthy,Cell-Multi,77,3,0.03896103896103896,2,0.025974025974025976
+2,S,123,5,A_hotspot_vs_healthy,Cracking,57,1,0.017543859649122806,1,0.017543859649122806
+2,S,123,5,A_hotspot_vs_healthy,Diode,90,1,0.011111111111111112,1,0.011111111111111112
+2,S,123,5,A_hotspot_vs_healthy,Diode-Multi,10,1,0.1,1,0.1
+2,S,123,5,A_hotspot_vs_healthy,Offline-Module,49,8,0.16326530612244897,5,0.10204081632653061
+2,S,123,5,A_hotspot_vs_healthy,Shadowing,63,5,0.07936507936507936,4,0.06349206349206349
+2,S,123,5,A_hotspot_vs_healthy,Soiling,13,2,0.15384615384615385,2,0.15384615384615385
+2,S,123,5,A_hotspot_vs_healthy,Vegetation,98,0,0.0,0,0.0
+2,S,123,5,B_cell_vs_healthy,Cracking,57,6,0.10526315789473684,6,0.10526315789473684
+2,S,123,5,B_cell_vs_healthy,Diode,90,1,0.011111111111111112,1,0.011111111111111112
+2,S,123,5,B_cell_vs_healthy,Diode-Multi,10,1,0.1,1,0.1
+2,S,123,5,B_cell_vs_healthy,Hot-Spot,15,0,0.0,0,0.0
+2,S,123,5,B_cell_vs_healthy,Hot-Spot-Multi,15,0,0.0,0,0.0
+2,S,123,5,B_cell_vs_healthy,Offline-Module,49,1,0.02040816326530612,0,0.0
+2,S,123,5,B_cell_vs_healthy,Shadowing,63,1,0.015873015873015872,1,0.015873015873015872
+2,S,123,5,B_cell_vs_healthy,Soiling,13,2,0.15384615384615385,2,0.15384615384615385
+2,S,123,5,B_cell_vs_healthy,Vegetation,98,10,0.10204081632653061,10,0.10204081632653061
+2,S,123,5,C_all_four_vs_healthy,Cracking,57,7,0.12280701754385964,7,0.12280701754385964
+2,S,123,5,C_all_four_vs_healthy,Diode,90,2,0.022222222222222223,2,0.022222222222222223
+2,S,123,5,C_all_four_vs_healthy,Diode-Multi,10,2,0.2,2,0.2
+2,S,123,5,C_all_four_vs_healthy,Offline-Module,49,9,0.1836734693877551,6,0.12244897959183673
+2,S,123,5,C_all_four_vs_healthy,Shadowing,63,6,0.09523809523809523,6,0.09523809523809523
+2,S,123,5,C_all_four_vs_healthy,Soiling,13,4,0.3076923076923077,4,0.3076923076923077
+2,S,123,5,C_all_four_vs_healthy,Vegetation,98,10,0.10204081632653061,10,0.10204081632653061
+2,S,2026,pooled,A_hotspot_vs_healthy,Cell,563,4,0.007104795737122558,2,0.003552397868561279
+2,S,2026,pooled,A_hotspot_vs_healthy,Cell-Multi,386,6,0.015544041450777202,5,0.012953367875647668
+2,S,2026,pooled,A_hotspot_vs_healthy,Cracking,282,6,0.02127659574468085,5,0.01773049645390071
+2,S,2026,pooled,A_hotspot_vs_healthy,Diode,450,3,0.006666666666666667,2,0.0044444444444444444
+2,S,2026,pooled,A_hotspot_vs_healthy,Diode-Multi,52,0,0.0,0,0.0
+2,S,2026,pooled,A_hotspot_vs_healthy,Offline-Module,248,9,0.036290322580645164,7,0.028225806451612902
+2,S,2026,pooled,A_hotspot_vs_healthy,Shadowing,317,14,0.04416403785488959,10,0.031545741324921134
+2,S,2026,pooled,A_hotspot_vs_healthy,Soiling,61,4,0.06557377049180328,4,0.06557377049180328
+2,S,2026,pooled,A_hotspot_vs_healthy,Vegetation,492,4,0.008130081300813009,2,0.0040650406504065045
+2,S,2026,pooled,B_cell_vs_healthy,Cracking,282,48,0.1702127659574468,46,0.16312056737588654
+2,S,2026,pooled,B_cell_vs_healthy,Diode,450,4,0.008888888888888889,3,0.006666666666666667
+2,S,2026,pooled,B_cell_vs_healthy,Diode-Multi,52,1,0.019230769230769232,0,0.0
+2,S,2026,pooled,B_cell_vs_healthy,Hot-Spot,75,1,0.013333333333333334,1,0.013333333333333334
+2,S,2026,pooled,B_cell_vs_healthy,Hot-Spot-Multi,74,2,0.02702702702702703,1,0.013513513513513514
+2,S,2026,pooled,B_cell_vs_healthy,Offline-Module,248,8,0.03225806451612903,7,0.028225806451612902
+2,S,2026,pooled,B_cell_vs_healthy,Shadowing,317,30,0.0946372239747634,24,0.07570977917981073
+2,S,2026,pooled,B_cell_vs_healthy,Soiling,61,10,0.16393442622950818,10,0.16393442622950818
+2,S,2026,pooled,B_cell_vs_healthy,Vegetation,492,98,0.1991869918699187,92,0.18699186991869918
+2,S,2026,pooled,C_all_four_vs_healthy,Cracking,282,54,0.19148936170212766,52,0.18439716312056736
+2,S,2026,pooled,C_all_four_vs_healthy,Diode,450,7,0.015555555555555555,7,0.015555555555555555
+2,S,2026,pooled,C_all_four_vs_healthy,Diode-Multi,52,1,0.019230769230769232,0,0.0
+2,S,2026,pooled,C_all_four_vs_healthy,Offline-Module,248,17,0.06854838709677419,15,0.06048387096774194
+2,S,2026,pooled,C_all_four_vs_healthy,Shadowing,317,44,0.138801261829653,37,0.1167192429022082
+2,S,2026,pooled,C_all_four_vs_healthy,Soiling,61,14,0.22950819672131148,14,0.22950819672131148
+2,S,2026,pooled,C_all_four_vs_healthy,Vegetation,492,102,0.2073170731707317,95,0.19308943089430894
+2,S,2026,1,A_hotspot_vs_healthy,Cell,112,2,0.017857142857142856,1,0.008928571428571428
+2,S,2026,1,A_hotspot_vs_healthy,Cell-Multi,78,2,0.02564102564102564,1,0.01282051282051282
+2,S,2026,1,A_hotspot_vs_healthy,Cracking,56,3,0.05357142857142857,2,0.03571428571428571
+2,S,2026,1,A_hotspot_vs_healthy,Diode,90,1,0.011111111111111112,1,0.011111111111111112
+2,S,2026,1,A_hotspot_vs_healthy,Diode-Multi,10,0,0.0,0,0.0
+2,S,2026,1,A_hotspot_vs_healthy,Offline-Module,49,6,0.12244897959183673,5,0.10204081632653061
+2,S,2026,1,A_hotspot_vs_healthy,Shadowing,64,5,0.078125,5,0.078125
+2,S,2026,1,A_hotspot_vs_healthy,Soiling,12,0,0.0,0,0.0
+2,S,2026,1,A_hotspot_vs_healthy,Vegetation,99,4,0.04040404040404041,2,0.020202020202020204
+2,S,2026,1,B_cell_vs_healthy,Cracking,56,13,0.23214285714285715,13,0.23214285714285715
+2,S,2026,1,B_cell_vs_healthy,Diode,90,3,0.03333333333333333,3,0.03333333333333333
+2,S,2026,1,B_cell_vs_healthy,Diode-Multi,10,0,0.0,0,0.0
+2,S,2026,1,B_cell_vs_healthy,Hot-Spot,15,0,0.0,0,0.0
+2,S,2026,1,B_cell_vs_healthy,Hot-Spot-Multi,15,0,0.0,0,0.0
+2,S,2026,1,B_cell_vs_healthy,Offline-Module,49,3,0.061224489795918366,2,0.04081632653061224
+2,S,2026,1,B_cell_vs_healthy,Shadowing,64,11,0.171875,10,0.15625
+2,S,2026,1,B_cell_vs_healthy,Soiling,12,3,0.25,3,0.25
+2,S,2026,1,B_cell_vs_healthy,Vegetation,99,34,0.3434343434343434,33,0.3333333333333333
+2,S,2026,1,C_all_four_vs_healthy,Cracking,56,16,0.2857142857142857,16,0.2857142857142857
+2,S,2026,1,C_all_four_vs_healthy,Diode,90,4,0.044444444444444446,4,0.044444444444444446
+2,S,2026,1,C_all_four_vs_healthy,Diode-Multi,10,0,0.0,0,0.0
+2,S,2026,1,C_all_four_vs_healthy,Offline-Module,49,9,0.1836734693877551,8,0.16326530612244897
+2,S,2026,1,C_all_four_vs_healthy,Shadowing,64,16,0.25,15,0.234375
+2,S,2026,1,C_all_four_vs_healthy,Soiling,12,3,0.25,3,0.25
+2,S,2026,1,C_all_four_vs_healthy,Vegetation,99,38,0.3838383838383838,36,0.36363636363636365
+2,S,2026,2,A_hotspot_vs_healthy,Cell,112,0,0.0,0,0.0
+2,S,2026,2,A_hotspot_vs_healthy,Cell-Multi,77,0,0.0,0,0.0
+2,S,2026,2,A_hotspot_vs_healthy,Cracking,57,0,0.0,0,0.0
+2,S,2026,2,A_hotspot_vs_healthy,Diode,90,0,0.0,0,0.0
+2,S,2026,2,A_hotspot_vs_healthy,Diode-Multi,10,0,0.0,0,0.0
+2,S,2026,2,A_hotspot_vs_healthy,Offline-Module,50,0,0.0,0,0.0
+2,S,2026,2,A_hotspot_vs_healthy,Shadowing,64,0,0.0,0,0.0
+2,S,2026,2,A_hotspot_vs_healthy,Soiling,12,0,0.0,0,0.0
+2,S,2026,2,A_hotspot_vs_healthy,Vegetation,99,0,0.0,0,0.0
+2,S,2026,2,B_cell_vs_healthy,Cracking,57,0,0.0,0,0.0
+2,S,2026,2,B_cell_vs_healthy,Diode,90,0,0.0,0,0.0
+2,S,2026,2,B_cell_vs_healthy,Diode-Multi,10,0,0.0,0,0.0
+2,S,2026,2,B_cell_vs_healthy,Hot-Spot,15,0,0.0,0,0.0
+2,S,2026,2,B_cell_vs_healthy,Hot-Spot-Multi,14,1,0.07142857142857142,1,0.07142857142857142
+2,S,2026,2,B_cell_vs_healthy,Offline-Module,50,1,0.02,1,0.02
+2,S,2026,2,B_cell_vs_healthy,Shadowing,64,1,0.015625,1,0.015625
+2,S,2026,2,B_cell_vs_healthy,Soiling,12,0,0.0,0,0.0
+2,S,2026,2,B_cell_vs_healthy,Vegetation,99,5,0.050505050505050504,4,0.04040404040404041
+2,S,2026,2,C_all_four_vs_healthy,Cracking,57,0,0.0,0,0.0
+2,S,2026,2,C_all_four_vs_healthy,Diode,90,0,0.0,0,0.0
+2,S,2026,2,C_all_four_vs_healthy,Diode-Multi,10,0,0.0,0,0.0
+2,S,2026,2,C_all_four_vs_healthy,Offline-Module,50,1,0.02,1,0.02
+2,S,2026,2,C_all_four_vs_healthy,Shadowing,64,1,0.015625,1,0.015625
+2,S,2026,2,C_all_four_vs_healthy,Soiling,12,0,0.0,0,0.0
+2,S,2026,2,C_all_four_vs_healthy,Vegetation,99,5,0.050505050505050504,4,0.04040404040404041
+2,S,2026,3,A_hotspot_vs_healthy,Cell,113,0,0.0,0,0.0
+2,S,2026,3,A_hotspot_vs_healthy,Cell-Multi,77,0,0.0,0,0.0
+2,S,2026,3,A_hotspot_vs_healthy,Cracking,56,2,0.03571428571428571,2,0.03571428571428571
+2,S,2026,3,A_hotspot_vs_healthy,Diode,90,0,0.0,0,0.0
+2,S,2026,3,A_hotspot_vs_healthy,Diode-Multi,11,0,0.0,0,0.0
+2,S,2026,3,A_hotspot_vs_healthy,Offline-Module,50,1,0.02,1,0.02
+2,S,2026,3,A_hotspot_vs_healthy,Shadowing,63,0,0.0,0,0.0
+2,S,2026,3,A_hotspot_vs_healthy,Soiling,12,1,0.08333333333333333,1,0.08333333333333333
+2,S,2026,3,A_hotspot_vs_healthy,Vegetation,98,0,0.0,0,0.0
+2,S,2026,3,B_cell_vs_healthy,Cracking,56,29,0.5178571428571429,28,0.5
+2,S,2026,3,B_cell_vs_healthy,Diode,90,0,0.0,0,0.0
+2,S,2026,3,B_cell_vs_healthy,Diode-Multi,11,0,0.0,0,0.0
+2,S,2026,3,B_cell_vs_healthy,Hot-Spot,15,1,0.06666666666666667,1,0.06666666666666667
+2,S,2026,3,B_cell_vs_healthy,Hot-Spot-Multi,15,1,0.06666666666666667,0,0.0
+2,S,2026,3,B_cell_vs_healthy,Offline-Module,50,4,0.08,4,0.08
+2,S,2026,3,B_cell_vs_healthy,Shadowing,63,16,0.25396825396825395,11,0.1746031746031746
+2,S,2026,3,B_cell_vs_healthy,Soiling,12,5,0.4166666666666667,5,0.4166666666666667
+2,S,2026,3,B_cell_vs_healthy,Vegetation,98,44,0.4489795918367347,42,0.42857142857142855
+2,S,2026,3,C_all_four_vs_healthy,Cracking,56,31,0.5535714285714286,30,0.5357142857142857
+2,S,2026,3,C_all_four_vs_healthy,Diode,90,0,0.0,0,0.0
+2,S,2026,3,C_all_four_vs_healthy,Diode-Multi,11,0,0.0,0,0.0
+2,S,2026,3,C_all_four_vs_healthy,Offline-Module,50,5,0.1,5,0.1
+2,S,2026,3,C_all_four_vs_healthy,Shadowing,63,16,0.25396825396825395,12,0.19047619047619047
+2,S,2026,3,C_all_four_vs_healthy,Soiling,12,6,0.5,6,0.5
+2,S,2026,3,C_all_four_vs_healthy,Vegetation,98,44,0.4489795918367347,42,0.42857142857142855
+2,S,2026,4,A_hotspot_vs_healthy,Cell,113,0,0.0,0,0.0
+2,S,2026,4,A_hotspot_vs_healthy,Cell-Multi,77,0,0.0,0,0.0
+2,S,2026,4,A_hotspot_vs_healthy,Cracking,56,0,0.0,0,0.0
+2,S,2026,4,A_hotspot_vs_healthy,Diode,90,0,0.0,0,0.0
+2,S,2026,4,A_hotspot_vs_healthy,Diode-Multi,11,0,0.0,0,0.0
+2,S,2026,4,A_hotspot_vs_healthy,Offline-Module,50,0,0.0,0,0.0
+2,S,2026,4,A_hotspot_vs_healthy,Shadowing,63,1,0.015873015873015872,1,0.015873015873015872
+2,S,2026,4,A_hotspot_vs_healthy,Soiling,12,0,0.0,0,0.0
+2,S,2026,4,A_hotspot_vs_healthy,Vegetation,98,0,0.0,0,0.0
+2,S,2026,4,B_cell_vs_healthy,Cracking,56,1,0.017857142857142856,0,0.0
+2,S,2026,4,B_cell_vs_healthy,Diode,90,0,0.0,0,0.0
+2,S,2026,4,B_cell_vs_healthy,Diode-Multi,11,0,0.0,0,0.0
+2,S,2026,4,B_cell_vs_healthy,Hot-Spot,15,0,0.0,0,0.0
+2,S,2026,4,B_cell_vs_healthy,Hot-Spot-Multi,15,0,0.0,0,0.0
+2,S,2026,4,B_cell_vs_healthy,Offline-Module,50,0,0.0,0,0.0
+2,S,2026,4,B_cell_vs_healthy,Shadowing,63,1,0.015873015873015872,1,0.015873015873015872
+2,S,2026,4,B_cell_vs_healthy,Soiling,12,1,0.08333333333333333,1,0.08333333333333333
+2,S,2026,4,B_cell_vs_healthy,Vegetation,98,1,0.01020408163265306,0,0.0
+2,S,2026,4,C_all_four_vs_healthy,Cracking,56,1,0.017857142857142856,0,0.0
+2,S,2026,4,C_all_four_vs_healthy,Diode,90,0,0.0,0,0.0
+2,S,2026,4,C_all_four_vs_healthy,Diode-Multi,11,0,0.0,0,0.0
+2,S,2026,4,C_all_four_vs_healthy,Offline-Module,50,0,0.0,0,0.0
+2,S,2026,4,C_all_four_vs_healthy,Shadowing,63,2,0.031746031746031744,2,0.031746031746031744
+2,S,2026,4,C_all_four_vs_healthy,Soiling,12,1,0.08333333333333333,1,0.08333333333333333
+2,S,2026,4,C_all_four_vs_healthy,Vegetation,98,1,0.01020408163265306,0,0.0
+2,S,2026,5,A_hotspot_vs_healthy,Cell,113,2,0.017699115044247787,1,0.008849557522123894
+2,S,2026,5,A_hotspot_vs_healthy,Cell-Multi,77,4,0.05194805194805195,4,0.05194805194805195
+2,S,2026,5,A_hotspot_vs_healthy,Cracking,57,1,0.017543859649122806,1,0.017543859649122806
+2,S,2026,5,A_hotspot_vs_healthy,Diode,90,2,0.022222222222222223,1,0.011111111111111112
+2,S,2026,5,A_hotspot_vs_healthy,Diode-Multi,10,0,0.0,0,0.0
+2,S,2026,5,A_hotspot_vs_healthy,Offline-Module,49,2,0.04081632653061224,1,0.02040816326530612
+2,S,2026,5,A_hotspot_vs_healthy,Shadowing,63,8,0.12698412698412698,4,0.06349206349206349
+2,S,2026,5,A_hotspot_vs_healthy,Soiling,13,3,0.23076923076923078,3,0.23076923076923078
+2,S,2026,5,A_hotspot_vs_healthy,Vegetation,98,0,0.0,0,0.0
+2,S,2026,5,B_cell_vs_healthy,Cracking,57,5,0.08771929824561403,5,0.08771929824561403
+2,S,2026,5,B_cell_vs_healthy,Diode,90,1,0.011111111111111112,0,0.0
+2,S,2026,5,B_cell_vs_healthy,Diode-Multi,10,1,0.1,0,0.0
+2,S,2026,5,B_cell_vs_healthy,Hot-Spot,15,0,0.0,0,0.0
+2,S,2026,5,B_cell_vs_healthy,Hot-Spot-Multi,15,0,0.0,0,0.0
+2,S,2026,5,B_cell_vs_healthy,Offline-Module,49,0,0.0,0,0.0
+2,S,2026,5,B_cell_vs_healthy,Shadowing,63,1,0.015873015873015872,1,0.015873015873015872
+2,S,2026,5,B_cell_vs_healthy,Soiling,13,1,0.07692307692307693,1,0.07692307692307693
+2,S,2026,5,B_cell_vs_healthy,Vegetation,98,14,0.14285714285714285,13,0.1326530612244898
+2,S,2026,5,C_all_four_vs_healthy,Cracking,57,6,0.10526315789473684,6,0.10526315789473684
+2,S,2026,5,C_all_four_vs_healthy,Diode,90,3,0.03333333333333333,3,0.03333333333333333
+2,S,2026,5,C_all_four_vs_healthy,Diode-Multi,10,1,0.1,0,0.0
+2,S,2026,5,C_all_four_vs_healthy,Offline-Module,49,2,0.04081632653061224,1,0.02040816326530612
+2,S,2026,5,C_all_four_vs_healthy,Shadowing,63,9,0.14285714285714285,7,0.1111111111111111
+2,S,2026,5,C_all_four_vs_healthy,Soiling,13,4,0.3076923076923077,4,0.3076923076923077
+2,S,2026,5,C_all_four_vs_healthy,Vegetation,98,14,0.14285714285714285,13,0.1326530612244898

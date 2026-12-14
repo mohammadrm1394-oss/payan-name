@@ -1,0 +1,86 @@
+{
+  "0": {
+    "trainable_parameters": 97779,
+    "conv_linear_macs": 14745984,
+    "layers": [
+      {
+        "name": "conv_1",
+        "output_hw": [
+          64,
+          64
+        ],
+        "macs": 589824
+      },
+      {
+        "name": "conv_2",
+        "output_hw": [
+          32,
+          32
+        ],
+        "macs": 4718592
+      },
+      {
+        "name": "conv_3",
+        "output_hw": [
+          16,
+          16
+        ],
+        "macs": 4718592
+      },
+      {
+        "name": "conv_4",
+        "output_hw": [
+          8,
+          8
+        ],
+        "macs": 4718592
+      },
+      {
+        "name": "linear",
+        "macs": 384
+      }
+    ]
+  },
+  "2": {
+    "trainable_parameters": 97908,
+    "conv_linear_macs": 3456512,
+    "layers": [
+      {
+        "name": "conv_1",
+        "output_hw": [
+          40,
+          24
+        ],
+        "macs": 138240
+      },
+      {
+        "name": "conv_2",
+        "output_hw": [
+          20,
+          12
+        ],
+        "macs": 1105920
+      },
+      {
+        "name": "conv_3",
+        "output_hw": [
+          10,
+          6
+        ],
+        "macs": 1105920
+      },
+      {
+        "name": "conv_4",
+        "output_hw": [
+          5,
+          3
+        ],
+        "macs": 1105920
+      },
+      {
+        "name": "linear",
+        "macs": 512
+      }
+    ]
+  }
+}

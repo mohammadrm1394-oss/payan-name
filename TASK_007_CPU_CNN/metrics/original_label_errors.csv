@@ -1,0 +1,57 @@
+dataset,original_label,mapped_label,predicted_class,count,support,rate
+0,Debris cover,OtherFault,Healthy,142,369,0.38482384823848237
+0,Debris cover,OtherFault,HotCell,49,369,0.13279132791327913
+0,bottom dirt,OtherFault,Healthy,84,340,0.24705882352941178
+0,bottom dirt,OtherFault,HotCell,47,340,0.13823529411764707
+0,break,OtherFault,Healthy,0,118,0.0
+0,break,OtherFault,HotCell,30,118,0.2542372881355932
+0,healthy panel,Healthy,HotCell,37,1368,0.027046783625730993
+0,healthy panel,Healthy,OtherFault,144,1368,0.10526315789473684
+0,hot cell,HotCell,Healthy,106,852,0.12441314553990611
+0,hot cell,HotCell,OtherFault,165,852,0.1936619718309859
+0,junction box heat,OtherFault,Healthy,65,720,0.09027777777777778
+0,junction box heat,OtherFault,HotCell,54,720,0.075
+0,shadow,OtherFault,Healthy,27,273,0.0989010989010989
+0,shadow,OtherFault,HotCell,17,273,0.06227106227106227
+0,short circuit panel,OtherFault,Healthy,0,385,0.0
+0,short circuit panel,OtherFault,HotCell,12,385,0.03116883116883117
+0,string short circuit,OtherFault,Healthy,1,64,0.015625
+0,string short circuit,OtherFault,HotCell,20,64,0.3125
+0,substring open circuit,OtherFault,Healthy,34,536,0.06343283582089553
+0,substring open circuit,OtherFault,HotCell,17,536,0.03171641791044776
+2,Cell,CellFamily,Healthy,98,563,0.17406749555950266
+2,Cell,CellFamily,HotSpotFamily,20,563,0.035523978685612786
+2,Cell,CellFamily,OtherAnomaly,173,563,0.30728241563055064
+2,Cell-Multi,CellFamily,Healthy,31,386,0.08031088082901554
+2,Cell-Multi,CellFamily,HotSpotFamily,16,386,0.04145077720207254
+2,Cell-Multi,CellFamily,OtherAnomaly,164,386,0.42487046632124353
+2,Cracking,OtherAnomaly,Healthy,5,282,0.01773049645390071
+2,Cracking,OtherAnomaly,CellFamily,66,282,0.23404255319148937
+2,Cracking,OtherAnomaly,HotSpotFamily,12,282,0.0425531914893617
+2,Diode,OtherAnomaly,Healthy,76,450,0.1688888888888889
+2,Diode,OtherAnomaly,CellFamily,7,450,0.015555555555555555
+2,Diode,OtherAnomaly,HotSpotFamily,7,450,0.015555555555555555
+2,Diode-Multi,OtherAnomaly,Healthy,5,52,0.09615384615384616
+2,Diode-Multi,OtherAnomaly,CellFamily,3,52,0.057692307692307696
+2,Diode-Multi,OtherAnomaly,HotSpotFamily,0,52,0.0
+2,Hot-Spot,HotSpotFamily,Healthy,24,75,0.32
+2,Hot-Spot,HotSpotFamily,CellFamily,0,75,0.0
+2,Hot-Spot,HotSpotFamily,OtherAnomaly,10,75,0.13333333333333333
+2,Hot-Spot-Multi,HotSpotFamily,Healthy,12,74,0.16216216216216217
+2,Hot-Spot-Multi,HotSpotFamily,CellFamily,0,74,0.0
+2,Hot-Spot-Multi,HotSpotFamily,OtherAnomaly,12,74,0.16216216216216217
+2,No-Anomaly,Healthy,CellFamily,41,3000,0.013666666666666667
+2,No-Anomaly,Healthy,HotSpotFamily,129,3000,0.043
+2,No-Anomaly,Healthy,OtherAnomaly,185,3000,0.06166666666666667
+2,Offline-Module,OtherAnomaly,Healthy,132,248,0.532258064516129
+2,Offline-Module,OtherAnomaly,CellFamily,12,248,0.04838709677419355
+2,Offline-Module,OtherAnomaly,HotSpotFamily,27,248,0.10887096774193548
+2,Shadowing,OtherAnomaly,Healthy,131,317,0.41324921135646686
+2,Shadowing,OtherAnomaly,CellFamily,26,317,0.08201892744479496
+2,Shadowing,OtherAnomaly,HotSpotFamily,40,317,0.12618296529968454
+2,Soiling,OtherAnomaly,Healthy,9,61,0.14754098360655737
+2,Soiling,OtherAnomaly,CellFamily,15,61,0.2459016393442623
+2,Soiling,OtherAnomaly,HotSpotFamily,5,61,0.08196721311475409
+2,Vegetation,OtherAnomaly,Healthy,57,492,0.11585365853658537
+2,Vegetation,OtherAnomaly,CellFamily,130,492,0.26422764227642276
+2,Vegetation,OtherAnomaly,HotSpotFamily,18,492,0.036585365853658534

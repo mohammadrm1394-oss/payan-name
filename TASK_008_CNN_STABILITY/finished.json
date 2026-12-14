@@ -1,0 +1,18 @@
+{
+  "protocol_sha256": "6cda9340b8a996fbb29104f0977e15865e83b590f4e40862d8c47a07f8d20c7a",
+  "selection_sha256": "6f0bbb17877ed2f47f0f6f80630ac3abe53c0ad7e5b2a6aecaf69c81ffc68552",
+  "completed_counts": {
+    "inner": 60,
+    "R_reused_TASK007": 10,
+    "S_refit": 24,
+    "R_refit": 20,
+    "S_reused_R": 6
+  },
+  "cumulative_run_seconds": {
+    "inner": 1316.165217600008,
+    "S_refit": 613.8593238000049,
+    "R_refit": 291.62345930000447
+  },
+  "this_invocation_seconds": 2236.2352260000007,
+  "desktop_peak_working_set_bytes": 797282304
+}
