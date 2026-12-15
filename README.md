@@ -2,7 +2,11 @@
 
 دامنهٔ فعلی پروژه عکس حرارتی ذخیره‌شده است. YOLO فقط جعبهٔ پنل را تشخیص می‌دهد. آزمایش‌های نقطهٔ داغ تا TASK‑008 در سطح برش و اکتشافی‌اند؛ ارزیابی محلیابی روی عکس کامل و بنچمارک Raspberry Pi 4 هنوز انجام نشده‌اند. [گزارش پیشرفت](THESIS_PROGRESS.md)، [نقشهٔ راه](THESIS_ROADMAP.md) و [راهنمای بازتولید آزمایش‌ها](EXPERIMENTS.md) وضعیت پروژه را توضیح می‌دهند. این مخزن برای استفادهٔ خصوصی در نظر گرفته شده است.
 
-مسیر پژوهشی پیشنهادی، **Lightweight Hybrid CNN with Thermal Feature Fusion**، با موافقت دانشجو در انتظار نظر استاد راهنماست. **TASK‑009: Feature Complementarity and Fusion Feasibility — PLANNED, NOT STARTED.**
+## وضعیت پژوهش
+
+TASK‑006 تا TASK‑008 به‌عنوان مطالعات اکتشافی سطح برش کامل شده‌اند. مرور هدفمند ادبیات به‌روز شده و گزارش رسمی پیشرفت آماده است. پیشنهاد فعلی برای TASK‑009، مقایسهٔ کنترل‌شدهٔ تصویر کامل و ناحیهٔ مورد علاقه (ROI) در دو وضوح ورودی است. TASK‑009 و ارزیابی Raspberry Pi هنوز شروع نشده‌اند و مسیر پیشنهادی در انتظار نظر استاد راهنماست.
+
+برای منابع به [فهرست مستندات](docs/README.md)، [غربالگری ادبیات](docs/literature/PV_Literature_Screening.xlsx)، [مرور هوش مصنوعی نهفته](docs/literature/PV_Embedded_AI_19.xlsx)، [خلاصهٔ فارسی](docs/literature/PV_Embedded_Brief_FA.pdf) و [جست‌وجوی تکمیلی](docs/literature/PV_Edge_Search_02.xlsx) مراجعه کن.
 
 ## راه‌اندازی روی دو سیستم
 
